@@ -10,7 +10,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from fix_libanius_foerster_numbering import ROOT, PACKET, apply
+from fix_libanius_foerster_numbering import ROOT, PACKET, apply, body_without_address, read_csv
 
 BASE = "25cc258f8565dbed3db5c1faf359346e038ae103"
 
@@ -39,7 +39,19 @@ class LibaniusMigrationTest(unittest.TestCase):
         xi = self.rows("SELECT id,ref_id,latin_text,english_text,modern_english FROM letters "
                        "WHERE collection='libanius' AND source_url LIKE '%2011_djvu.xml' ORDER BY id")
         self.assertEqual(len(xi), 186)
+        original = {r[0]: r[1:] for r in self.rows("SELECT id,latin_text,modern_english FROM letters "
+                                                   "WHERE source_url LIKE '%libanius_10.xml'")}
         self.assertTrue(apply(self.path))
+        updated = {r[0]: r[1:] for r in self.rows("SELECT id,letter_number,latin_text,modern_english "
+                                                  "FROM letters WHERE collection='libanius'")}
+        checked = 0
+        for row in read_csv("concordance.csv"):
+            old_id = int(row["local_id"])
+            if old_id in original and row["foerster"].isdigit():
+                greek, modern = original[old_id]
+                self.assertEqual(updated[old_id], (int(row["foerster"]), greek, body_without_address(modern)))
+                checked += 1
+        self.assertEqual(checked, 814)
         self.assertFalse(apply(self.path))
         self.assertEqual(xi, self.rows("SELECT id,ref_id,latin_text,english_text,modern_english FROM letters "
                                       "WHERE collection='libanius' AND source_url LIKE '%2011_djvu.xml' ORDER BY id"))
