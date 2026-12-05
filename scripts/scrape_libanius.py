@@ -15,8 +15,8 @@ Note on the larger corpus:
 - Bradbury TTH vol.41 (2004): 183 letters from 355-365 AD - not freely available online
 - Bradbury & Moncur TTH vol.82 (2023): letters 388-393 AD - not freely available online
 
-The 16 Julian letters from Tertullian.org are the only free English text available online.
-Letter numbers used are Foerster numbering (the standard critical edition).
+Historical importer of Duncombe’s printed Wolf labels and two Zambicari letters.
+For the audited concordance use fix_libanius_foerster_numbering.py.
 """
 
 import sqlite3
@@ -28,12 +28,6 @@ from html.parser import HTMLParser
 
 DB_PATH = os.path.join(os.path.dirname(__file__), '..', 'data', 'roman_letters.db')
 DELAY = 0.5
-
-# Foerster letter numbers for the 16 Julian letters (from the page itself)
-# Note: "Letter 3 of Book 2" and "Letter 14 of Book 2" are Zambicari's Wolf edition refs
-# The Foerster numbers are provided in the page
-JULIAN_LETTERS_FOERSTER = [33, 224, 372, 525, 586, 591, 602, 670, 712, 622, 1035, 1125, 1392, 1490]
-# The last two are from Wolf's Book 2 — we'll assign pseudo-numbers W2.3 and W2.14
 
 TERTULLIAN_URL = 'https://www.tertullian.org/fathers/libanius_02_16_letters_to_julian.htm'
 
@@ -336,7 +330,7 @@ def scrape_libanius(conn):
             year,
             year,
             year,
-            f'Letter {fn} to Julian (Foerster numbering)',
+            f'Duncombe, printed reference {fn}, in the collection addressed to Julian',
             letter['text'],
             'existing_tertullian',
             TERTULLIAN_URL

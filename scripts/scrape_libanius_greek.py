@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Scraper for Libanius Greek letters from OpenGreekAndLatin/First1KGreek.
-Source: volume_xml/libanius_10.xml — Epistulae 1-839 in Greek (Foerster 1963 edition).
+Historical source: volume_xml/libanius_10.xml, with eight missing letter boundaries.
+For the audited numbering use fix_libanius_foerster_numbering.py.
 
 Downloads the XML, parses all Greek letters, inserts into roman_letters.db,
 then generates modern English translations using the Anthropic API.
@@ -16,7 +17,7 @@ import urllib.error
 import json
 import time
 
-DB_PATH = "/Users/drillerdbmacmini/Documents/GitHub/roman-letters-network/data/roman_letters.db"
+DB_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "roman_letters.db")
 XML_URL = "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/volume_xml/libanius_10.xml"
 XML_CACHE = "/tmp/libanius_10.xml"
 SOURCE_URL = "https://github.com/OpenGreekAndLatin/First1KGreek/blob/master/volume_xml/libanius_10.xml"
@@ -367,6 +368,14 @@ def translate_batch(conn, batch_size=50):
 # ---------------------------------------------------------------------------
 
 def main():
+    if os.path.isfile(DB_PATH):
+        db = sqlite3.connect(DB_PATH)
+        try:
+            if db.execute("SELECT 1 FROM letters WHERE ref_id='libanius.foerster.ep.1'").fetchone():
+                print("Volume X is already migrated. The legacy XML cannot supply its numbering.")
+                return
+        finally:
+            db.close()
     print("=" * 60)
     print("Libanius Greek Letters Scraper")
     print("Source: OpenGreekAndLatin/First1KGreek — Epistulae 1-839")
