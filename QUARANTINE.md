@@ -135,3 +135,7 @@ The static export is local. The orchestrator’s release commands run from the r
 rsync -avz --delete site/out/ cvg-primary:/var/www/lateromanletters.org/public_html/
 rsync -avz --delete site/out/ cvg-primary:/var/www/scholarly.romanletters.org/public_html/
 ```
+
+## Phase 2ABC release exception
+
+After the audited source recovery and realignment, the Step 5 untranslated-with-source count is 998. The original quarantine accounts for 566 of those IDs and the ABC queue accounts for the other 432. The query outside their union returns zero. The original queue remains the ledger for the earlier quarantine. The ABC queue includes new translation assignments, surviving translations requiring comparison, and canonical or editorial dispositions. [Phase 2ABC import and verification](data/source_maps/phase2abc/APPLIED.md) · [ABC queue](data/source_maps/phase2abc/retranslation_queue.csv)

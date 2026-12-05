@@ -1,0 +1,397 @@
+[
+  {
+    "cache_file": "alcen",
+    "url": "https://www.gutenberg.org/cache/epub/71904/pg71904-images.html",
+    "sha256": "aa4273a949680dba5e2fda291cc26b0fea37fb5a1e5774191479d3e8f52ffa0c"
+  },
+  {
+    "cache_file": "alcuin",
+    "url": "https://la.wikisource.org/wiki/Epistolae_(Alcuinus)",
+    "sha256": "b243586a2f0e43c72e344fc1c3053fbb4eb4ca66f91f96af37a7f822d1cdd77e"
+  },
+  {
+    "cache_file": "amb1",
+    "url": "https://la.wikisource.org/wiki/Epistolarum_classis_I_(Ambrosius)",
+    "sha256": "fe5935a1e4b4aa4ffcd1f84bce011968f79d2664ed49eff1231be6abb97fe75a"
+  },
+  {
+    "cache_file": "amb1_1",
+    "url": "https://la.wikisource.org/wiki/Epistolarum_classis_I_(Ambrosius)/1",
+    "sha256": "54f0743350c142bd7b35dbc8cadb5b9dda1e8bff769326d5b29c413e7d855a14"
+  },
+  {
+    "cache_file": "amb1_2",
+    "url": "https://la.wikisource.org/wiki/Epistolarum_classis_I_(Ambrosius)/2",
+    "sha256": "cbbf5873092e6e974b10865565cec81e5f495bcb97c8bde8f71faa813c50d844"
+  },
+  {
+    "cache_file": "amb1_3",
+    "url": "https://la.wikisource.org/wiki/Epistolarum_classis_I_(Ambrosius)/3",
+    "sha256": "dcc4d9fdb432aa93482a0aa75342c1a9555528e40cad5b247a05af4446fab14f"
+  },
+  {
+    "cache_file": "amb1_4",
+    "url": "https://la.wikisource.org/wiki/Epistolarum_classis_I_(Ambrosius)/4",
+    "sha256": "a4be1005a8e62a69c61b922c31a8dbd57e5e23b4b4ba329eff713fca86af7aaa"
+  },
+  {
+    "cache_file": "amb1_5",
+    "url": "https://la.wikisource.org/wiki/Epistolarum_classis_I_(Ambrosius)/5",
+    "sha256": "41fa2aeff05ad6fe0f49685f0dd0813dca3cddde5861d6916930b444fe4e8ac2"
+  },
+  {
+    "cache_file": "amb1_6",
+    "url": "https://la.wikisource.org/wiki/Epistolarum_classis_I_(Ambrosius)/6",
+    "sha256": "0d33c350a4fdb39e084e850951f6c527084e0cdea86b604a7c3165b889faf97f"
+  },
+  {
+    "cache_file": "amb1_7",
+    "url": "https://la.wikisource.org/wiki/Epistolarum_classis_I_(Ambrosius)/7",
+    "sha256": "65e22925780010b8afd592f5f2dd91f057d5b0542ff0dc0b3f44cc5d8812e421"
+  },
+  {
+    "cache_file": "amb2",
+    "url": "https://la.wikisource.org/wiki/Epistolarum_classis_II_(Ambrosius)",
+    "sha256": "f4e01748d9462c0ef9f749087c455de2e279e50f1c0a5a05925e490168926414"
+  },
+  {
+    "cache_file": "amb_en1",
+    "url": "https://www.tertullian.org/fathers/ambrose_letters_01_letters01_10.htm",
+    "sha256": "c11fdced5bfd344881554f39ee19b17fe50ed8fa28336852dcbd8914ddf5ecee"
+  },
+  {
+    "cache_file": "amb_en2",
+    "url": "https://www.tertullian.org/fathers/ambrose_letters_02_letters11_20.htm",
+    "sha256": "78f6b68b6416aa654e687ad934ccadddd4a3867bfba3a04212f91fa5f5f4d632"
+  },
+  {
+    "cache_file": "amb_en3",
+    "url": "https://www.tertullian.org/fathers/ambrose_letters_03_letters21_30.htm",
+    "sha256": "a068eddd1524e9f6b4bb030ad8941dc98790894a988fef2d5ce514a9e03ad7da"
+  },
+  {
+    "cache_file": "amb_en4",
+    "url": "https://www.tertullian.org/fathers/ambrose_letters_04_letters31_40.htm",
+    "sha256": "3fbb58209876efada290150a67d7df06884d2ff8c7577394efc06ce12d8d0063"
+  },
+  {
+    "cache_file": "amb_en5",
+    "url": "https://www.tertullian.org/fathers/ambrose_letters_05_letters41_50.htm",
+    "sha256": "5d537a764d900eded1250aa88d4ed139d02a2a4fea0d756a5653f1cfd5ab26fd"
+  },
+  {
+    "cache_file": "amb_en6",
+    "url": "https://www.tertullian.org/fathers/ambrose_letters_06_letters51_60.htm",
+    "sha256": "06cab8c0605b5835a2efaa4a0bd4af4727713a7eb516efa60057dc7ee06cbcab"
+  },
+  {
+    "cache_file": "amb_en7",
+    "url": "https://www.tertullian.org/fathers/ambrose_letters_07_letters61_70.htm",
+    "sha256": "75f5129630529246e389545033bee475acef2858ee8c7606c2abeb85d87dd794"
+  },
+  {
+    "cache_file": "amb_en8",
+    "url": "https://www.tertullian.org/fathers/ambrose_letters_08_letters71_80.htm",
+    "sha256": "99cd5afe5c67c959ad8cfeffabd7681094818a85f651855183f4b1781320d069"
+  },
+  {
+    "cache_file": "amb_en9",
+    "url": "https://www.tertullian.org/fathers/ambrose_letters_09_letters81_91.htm",
+    "sha256": "d36db0fb9055a63d1c480731eb45775b026f7879a9e9398824c93082deb4b7ce"
+  },
+  {
+    "cache_file": "anf05",
+    "url": "https://ccel.org/ccel/s/schaff/anf05.xml",
+    "sha256": "a0623805b4c825198bf4542a4976c58f755808a531fb72b7cb481633ebb59744"
+  },
+  {
+    "cache_file": "aurel",
+    "url": "https://la.wikisource.org/wiki/Excerpta_ex_epistola_ad_Theodebertum_(Aurelianus)",
+    "sha256": "a17c2c4345fefe2e7de60feb2d2994be8affc83117dc99fefd6548de28a28c6e"
+  },
+  {
+    "cache_file": "austras",
+    "url": "https://la.wikisource.org/wiki/Epistulae_Austrasicae",
+    "sha256": "1faae5a914a3fd29d17c94a4a920d55d1057d818c23e9aff65ff5ad11c6258aa"
+  },
+  {
+    "cache_file": "bedalb",
+    "url": "https://www.elfinspell.com/MedievalMatter/Bede/Giles-MinorHistoricalWorks/Epistle1-ToAlbinus.html",
+    "sha256": "67c7a397d03eb7e507290d08492b83cff611c68e1f0420c976f016f45ddbce1f"
+  },
+  {
+    "cache_file": "bedeeng",
+    "url": "https://www.elfinspell.com/MedievalMatter/Bede/Giles-MinorHistoricalWorks/Epistle2-ToEgbert.html",
+    "sha256": "5b6651a9e1c032c74176c6d7b54e5c00e32457c76e5ab386afe9b6402d251289"
+  },
+  {
+    "cache_file": "bedletters",
+    "url": "https://la.wikisource.org/wiki/Epistolae_(Beda)",
+    "sha256": "692ab1e1a5dc82a5329062c7e5efb47b445c66ed453c50de4f0ffe374eec793f"
+  },
+  {
+    "cache_file": "bedluke",
+    "url": "https://la.wikisource.org/wiki/In_Evangelium_S._Lucae_(Beda)",
+    "sha256": "f468d58d56e436a7885ea6c7a4580fee8e9d75a6798858075087811e8d93ea43"
+  },
+  {
+    "cache_file": "bedmark",
+    "url": "https://la.wikisource.org/wiki/In_Evangelium_S._Marci_(Beda)",
+    "sha256": "081856bf2c4444a0e10ba7ff96564442a11ba273b1c928639332db4ba230b6b3"
+  },
+  {
+    "cache_file": "bedpref",
+    "url": "https://la.wikisource.org/wiki/Historia_Ecclesiastica_gentis_Anglorum/Praefatio",
+    "sha256": "602e2b897f20bfce3eec5d88f4c082a15bd2d24e63669f2c4658ae0d7b9db42c"
+  },
+  {
+    "cache_file": "braul",
+    "url": "https://la.wikisource.org/wiki/Epistolae_(Braulio_Caesaraugustanus)",
+    "sha256": "ee7dd9554720c73f3987552d33cb97b220282aab6b1818bf11481db91d0bf1ee"
+  },
+  {
+    "cache_file": "cosmas",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Cosmas_Indicopleustis_PG_88/Topographia_Christiana.pdf",
+    "sha256": "d79581221bae227a67c3eddf338370efd430583ef89ade8463ec72947207cd95"
+  },
+  {
+    "cache_file": "cyplat",
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/master/data/stoa0104a/stoa012/stoa0104a.stoa012.opp-lat1.xml",
+    "sha256": "3ebc01f65faf2b8373310ddf843b4f645835fcabbe06ae81eb8d1d15ed982357"
+  },
+  {
+    "cache_file": "cyr63",
+    "url": "https://copticstudy.net/letters-letter-63-to-john-of-antioch-concerning-theodoret/",
+    "sha256": "a142e41b1a186441c2772c8947d6e21acb11006622675a5dc65847ff94aea9bb"
+  },
+  {
+    "cache_file": "desid",
+    "url": "https://la.wikisource.org/wiki/Epistolae_(Desiderius_Cadurcensis)",
+    "sha256": "34a2427533d44a180850e24ef6daa64227913bcf0420762ced8a1e52f346a796"
+  },
+  {
+    "cache_file": "donat",
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/master/data/stoa0104a/stoa001/stoa0104a.stoa001.opp-lat1.xml",
+    "sha256": "8234d68f73c55d6334907143f67814bb96b2f5fc5fd784aa7473c1f44ccdc5de"
+  },
+  {
+    "cache_file": "faust",
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/master/data/stoa0121g/stoa003/stoa0121g.stoa003.opp-lat2.xml",
+    "sha256": "af64ff1bf0c5550f567ef0b59a37ed16df2632c2d0faf67a32697e1f715b0570"
+  },
+  {
+    "cache_file": "felix",
+    "url": "https://la.wikisource.org/wiki/Epistolae_et_decreta_(Felix_III)",
+    "sha256": "21e4e65e51a272c2fdba8e48a9addb3db658d503651aab98465fa3b4bc9f5587"
+  },
+  {
+    "cache_file": "ferran",
+    "url": "https://la.wikisource.org/wiki/Epistolae_et_opuscula_(Fulgentius_Ferrandus)",
+    "sha256": "3d42604b81e411805b4a3103663a1a32d25548cb08e3a187d8ef31a11dabf248"
+  },
+  {
+    "cache_file": "festal_pall",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Palladiu1.pdf",
+    "sha256": "1a1c07ea20fac20a25d8fa0b451de2578d4678aa983fecbff784dc67dd436bbd"
+  },
+  {
+    "cache_file": "fulg",
+    "url": "https://la.wikisource.org/wiki/Epistolae_(Fulgentius_Ruspensis)",
+    "sha256": "e093b1b4cc8a6ce2eef771f57493d788b1bd34f0d90086f6ea3fe52066cd377d"
+  },
+  {
+    "cache_file": "giles",
+    "url": "https://www.gutenberg.org/files/38326/38326-h/38326-h.html",
+    "sha256": "e6230563197534a30ffe84f9d84132f514e8d956f9f91d776d5ddac04fcc3956"
+  },
+  {
+    "cache_file": "greg14",
+    "url": "https://la.wikisource.org/wiki/Epistolae_(Gregorius_Magnus)/XIV",
+    "sha256": "728c3f02dce8556c331e3c8a34141f64bfc97290855f4047cbc75fc34410cef4"
+  },
+  {
+    "cache_file": "greg9",
+    "url": "https://la.wikisource.org/wiki/Epistolae_(Gregorius_Magnus)/IX",
+    "sha256": "27a3ada723d1b216eefd1e90c956811457ad609119a9df746eb434114adcc0ce"
+  },
+  {
+    "cache_file": "gregen",
+    "url": "https://ccel.org/ccel/s/schaff/npnf213.xml",
+    "sha256": "323ecfb6470854de378fdf47375b2e15b108e72559bbe3167da9c37500bbf2ae"
+  },
+  {
+    "cache_file": "hil",
+    "url": "https://la.wikisource.org/wiki/Epistolae_(Hilarus)",
+    "sha256": "c955a00e9e0ff53443917e8fa4928c289debd24f0343b847b9d89db70f1da130"
+  },
+  {
+    "cache_file": "ivopdf",
+    "url": "https://ivo-of-chartres.github.io/decretum/ivodec_7.pdf",
+    "sha256": "dfb812f132dc98a2088ab0df995da08fe0f554cba1827bf464293fa136bc1237"
+  },
+  {
+    "cache_file": "lucifer",
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/master/data/stoa0180a/stoa005/stoa0180a.stoa005.opp-lat1.xml",
+    "sha256": "212b4b5ae0a38e7cd3b339bda3656309b284daa309627caae47ad8f934d954dd"
+  },
+  {
+    "cache_file": "matiaindex",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/index.html",
+    "sha256": "ce773975a6f274c48ceea9ab88f7f7d311b6fbf395176024342ebba291dfc6a6"
+  },
+  {
+    "cache_file": "moren",
+    "url": "https://www.lectionarycentral.com/GregoryMoralia/Epistle.html",
+    "sha256": "016a403cdd51df333425b0e4f9fdc886bb93d4e9589bf6710abdda04c0b98096"
+  },
+  {
+    "cache_file": "morla",
+    "url": "https://la.wikisource.org/wiki/Moralia/prae",
+    "sha256": "906e296c84c32cdc20f281ab867d606d024da83f4cee1bdd4fd83e3ea76f7240"
+  },
+  {
+    "cache_file": "nicetius",
+    "url": "https://la.wikisource.org/wiki/Epistolae_(Nicetius)",
+    "sha256": "c399e2dc032114f3bd95cac966b24ba3793696ce3ff9ba781ca03039da2e66ca"
+  },
+  {
+    "cache_file": "np109",
+    "url": "https://ccel.org/ccel/s/schaff/npnf109.xml",
+    "sha256": "6d0887393b4d197d7784cbea989aeb422d7e38f55711b4c4d4af85e3de680175"
+  },
+  {
+    "cache_file": "np3",
+    "url": "https://ccel.org/ccel/s/schaff/npnf203.xml",
+    "sha256": "f2683481bded09cf90369589dd40330e231c83e6dbd4cb1aec730c9b90f9ec3a"
+  },
+  {
+    "cache_file": "np4",
+    "url": "https://ccel.org/ccel/s/schaff/npnf204.xml",
+    "sha256": "bd625a0fa4f5ddd4b2fa13fcee753de8832ea4b316625e0e06454beb81cfa652"
+  },
+  {
+    "cache_file": "pg_Ad_Innocentium_papam_i.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/John_Chrysostom_PG_47-64/Ad_Innocentium_papam_i.pdf",
+    "sha256": "1d82ced2000c17e2ff9835b072a69d6cbf22803be8c62cb65d496a8c03f5e618"
+  },
+  {
+    "cache_file": "pg_Ad_Theodorum_lapsum_i.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/John_Chrysostom_PG_47-64/Ad_Theodorum_lapsum_i.pdf",
+    "sha256": "1cc61ac096897339027afd5e062cf4acfdde95e4aa30d3b676990f4edfd702a8"
+  },
+  {
+    "cache_file": "pg_Ad_Theodorum_lapsum_ii.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/John_Chrysostom_PG_47-64/Ad_Theodorum_lapsum_ii.pdf",
+    "sha256": "c7e949302bc3844653a7920b69c693ca0f723e42e57b15e356ec6b1f69dc62a5"
+  },
+  {
+    "cache_file": "pg_Ad_eos_qui_in_Euphratesia_et_Osrhoena_regione.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Ad_eos_qui_in_Euphratesia_et_Osrhoena_regione.pdf",
+    "sha256": "0464fe8d0aebf84f0a6b3bfa60fcad44c1a180cbefdb9cd26bf07846822849ae"
+  },
+  {
+    "cache_file": "pg_Ad_viduam_juniorem.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/John_Chrysostom_PG_47-64/Ad_viduam_juniorem.pdf",
+    "sha256": "0b3d11f47b9b870c557d8f6f29d80babe815da41e4746a8881a179f3b3655593"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_Adelphium.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Adelphium.pdf",
+    "sha256": "2cdf3aaf20180415e5b371e16e7d1ae6e7e0ef8e4167398e2faa537006224f26"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_Amun.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Amun.pdf",
+    "sha256": "5b6bc462a2325dec9a39df193d650a2dd79b54bd75bd8e2c753590207d4b3a0e"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_Dracontium.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Dracontium.pdf",
+    "sha256": "8c20624f970c195b9d8f85e50731093848e0a3cf86c5d15cdf37ce5971f84087"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_Epictetum.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Epictetum.pdf",
+    "sha256": "309756d97b7f98f3441710a9a93277a3ea4ee7eeb99a30e36431000a2e0d9d3e"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_Jovianum_1.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Jovianum_1.pdf",
+    "sha256": "921997aa26bbec6d8d80b05a293b1cb2b1f60c6282b61df4241c9c4458ad9cbf"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_Maximum.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Maximum.pdf",
+    "sha256": "dcc4bfb4a2b7dfb27831cf58f6d250b585000bba7c875eb7206bfda99e7c2b2a"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_Palladium.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Palladium.pdf",
+    "sha256": "a5605772b3cfbfbb0c67de0682f2a6f22538f2b30a8ff43f72709386f52497ca"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_Rufinianum.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Rufinianum.pdf",
+    "sha256": "bc0fc298850108c78eedf2d9724a094aef96d13e9d30244e5332e658ed7b87e6"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_Serapionem_de_morte_Arii.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_Serapionem_de_morte_Arii.pdf",
+    "sha256": "3b30263d66976dc936feebefe25f1f166a87eff0960239152e5e8a322daf0a3e"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_imperatorem_Jovianum.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_imperatorem_Jovianum.pdf",
+    "sha256": "de8cf6a4a49b4b207ec87588fd1c54b3156905d859da6264dc3f1a58508d333f"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_monacho1.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_monacho1.pdf",
+    "sha256": "8ec7219b4a884ac72653daf58d4da8508c294ddb2d33d61734921103987e2271"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_monacho11.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_monacho11.pdf",
+    "sha256": "fb189c961aec8cac83fe3d8dc3a7eeec6a29bccf7b30934c494c7bd3f556ebcf"
+  },
+  {
+    "cache_file": "pg_Epistula_ad_monachos_1.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_ad_monachos_1.pdf",
+    "sha256": "7803a556c87c8dc5392b897f483119490b65a774f57c0047398c48813d7d9755"
+  },
+  {
+    "cache_file": "pg_Epistula_encyclica.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_encyclica.pdf",
+    "sha256": "d4e38a517b56ce68cc710086948aa7c51dbb73293da943f0a84c5a5677a10e2a"
+  },
+  {
+    "cache_file": "pg_Epistula_festalis_xxxix.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Athanasius_the_Great_of_Alexandria_PG_25-28/Epistula_festalis_xxxix.pdf",
+    "sha256": "41f34a32694274d170bcade70aa8622e7d664b7be878d124507b5c95f8355c28"
+  },
+  {
+    "cache_file": "pg_Epistulae.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/John_Chrysostom_PG_47-64/Epistulae.pdf",
+    "sha256": "abb79c8723cc418e100ee23c1fc9c58757fb2c65855059d371800d18d2e05586"
+  },
+  {
+    "cache_file": "pg_Epistulae_Collectio_Sirmondiana.pdf",
+    "url": "https://www.matia.gr/pisth/pdf/pg_migne/Theodoretus_of_Cyrrhus_PG_80-84/Epistulae_Collectio_Sirmondiana.pdf",
+    "sha256": "cf8bc7a0e15c1ac22a14c84395dc59b150561092a3cf222a4886c9a18bc81f20"
+  },
+  {
+    "cache_file": "remig",
+    "url": "https://la.wikisource.org/wiki/Opuscula_(Remigius)",
+    "sha256": "b3cbf2d3d5dff47f6f796710d2704db7bd23095cdb4dd824138a3b76ca0165d0"
+  },
+  {
+    "cache_file": "salv",
+    "url": "https://raw.githubusercontent.com/OpenGreekAndLatin/csel-dev/master/data/stoa0249a/stoa003/stoa0249a.stoa003.opp-lat2.xml",
+    "sha256": "8a899a6fe73861a79f2eb99d625ba196da584442b9efb3898c8dd0f2f834d450"
+  },
+  {
+    "cache_file": "sophiacyr",
+    "url": "https://sophiascriptura.com/data/idx/text/cyril-alexandria-epistulae.json",
+    "sha256": "e2708ce5de319139a920a4fdcd524f8e2ae36268e4472a28c6e772c5f21504d0"
+  }
+]

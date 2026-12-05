@@ -1,0 +1,763 @@
+id,collection,action,modern_present,already_in_quarantine,reason
+28,augustine_hippo,prepare audited translation from verified witness,False,False,2C#1 L28 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+34,augustine_hippo,prepare audited translation from verified witness,False,True,2B#1 audited retranslation request
+35,augustine_hippo,prepare audited translation from verified witness,False,True,2B#2 audited retranslation request
+38,augustine_hippo,prepare audited translation from verified witness,False,True,2B#3 audited retranslation request
+68,augustine_hippo,prepare audited translation from verified witness,False,True,2B#4 audited retranslation request
+74,augustine_hippo,prepare audited translation from verified witness,False,True,2B#5 audited retranslation request
+76,augustine_hippo,prepare audited translation from verified witness,False,True,2B#6 audited retranslation request
+80,augustine_hippo,prepare audited translation from verified witness,False,True,2B#7 audited retranslation request
+82,augustine_hippo,prepare audited translation from verified witness,False,True,2B#9 audited retranslation request
+85,augustine_hippo,prepare audited translation from verified witness,False,True,2B#10 audited retranslation request
+88,augustine_hippo,prepare audited translation from verified witness,False,True,2B#11 audited retranslation request
+90,augustine_hippo,prepare audited translation from verified witness,False,True,2B#12 audited retranslation request
+92,augustine_hippo,prepare audited translation from verified witness,False,True,2B#13 audited retranslation request
+95,augustine_hippo,prepare audited translation from verified witness,False,True,2B#14 audited retranslation request
+101,augustine_hippo,prepare audited translation from verified witness,False,True,2B#15 audited retranslation request
+128,augustine_hippo,prepare audited translation from verified witness,False,True,2B#16 audited retranslation request
+129,augustine_hippo,prepare audited translation from verified witness,False,True,2B#18 audited retranslation request
+131,augustine_hippo,prepare audited translation from verified witness,False,True,2B#20 audited retranslation request
+134,augustine_hippo,prepare audited translation from verified witness,False,True,2C#2 L134 needs retranslation
+135,augustine_hippo,prepare audited translation from verified witness,False,True,2B#21 audited retranslation request
+138,augustine_hippo,prepare audited translation from verified witness,False,True,2B#23 audited retranslation request
+144,augustine_hippo,prepare audited translation from verified witness,False,True,2B#25 audited retranslation request
+147,augustine_hippo,prepare audited translation from verified witness,False,True,2B#27 audited retranslation request
+151,augustine_hippo,prepare audited translation from verified witness,False,True,2B#28 audited retranslation request
+156,augustine_hippo,prepare audited translation from verified witness,False,True,2B#29 audited retranslation request
+158,augustine_hippo,prepare audited translation from verified witness,False,True,2B#31 audited retranslation request
+296,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+299,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+303,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+310,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+320,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+350,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+352,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+353,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+355,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+359,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+364,gregory_great,prepare audited translation from verified witness,False,True,2B#33 audited retranslation request
+365,gregory_great,prepare audited translation from verified witness,False,True,2B#35 audited retranslation request
+366,gregory_great,prepare audited translation from verified witness,False,True,2B#37 audited retranslation request
+368,gregory_great,prepare audited translation from verified witness,False,True,2B#39 audited retranslation request
+369,gregory_great,prepare audited translation from verified witness,False,True,2B#41 audited retranslation request
+382,gregory_great,prepare audited translation from verified witness,False,True,2C#13 L382 needs retranslation | 2C#14 L382 needs retranslation
+392,gregory_great,prepare audited translation from verified witness,False,False,2C#15 L392 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+420,gregory_great,prepare audited translation from verified witness,False,False,2C#16 L420 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+425,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+429,gregory_great,prepare audited translation from verified witness,False,True,2C#18 L429 needs retranslation
+431,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+432,gregory_great,prepare audited translation from verified witness,False,True,2C#20 L432 needs retranslation
+438,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+440,gregory_great,prepare audited translation from verified witness,False,True,2C#22 L440 needs retranslation
+444,gregory_great,prepare audited translation from verified witness,False,False,2C#23 L444 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+445,sidonius_apollinaris,review canonical L4749 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+446,sidonius_apollinaris,review canonical L4750 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+447,sidonius_apollinaris,review canonical L4751 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+448,sidonius_apollinaris,review canonical L4752 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+449,sidonius_apollinaris,review canonical L4753 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+450,sidonius_apollinaris,review canonical L4754 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+451,sidonius_apollinaris,review canonical L4755 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+452,sidonius_apollinaris,review canonical L4756 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+453,sidonius_apollinaris,review canonical L4757 before translating alias,False,False,2C#32 L453 needs retranslation; consult canonical L4757 | Previous modern body withdrawn; consult the catalogue disposition before translating
+455,sidonius_apollinaris,review canonical L4758 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+456,sidonius_apollinaris,review canonical L4759 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+457,sidonius_apollinaris,review canonical L4760 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+458,sidonius_apollinaris,review canonical L4761 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+459,sidonius_apollinaris,review canonical L4762 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+460,sidonius_apollinaris,review canonical L4763 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+461,sidonius_apollinaris,review canonical L4764 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+462,sidonius_apollinaris,review canonical L4732 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+463,sidonius_apollinaris,review canonical L4700 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+464,sidonius_apollinaris,review canonical L4701 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+465,sidonius_apollinaris,review canonical L4702 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+466,sidonius_apollinaris,review canonical L4678 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+467,sidonius_apollinaris,review canonical L4679 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+468,sidonius_apollinaris,review canonical L4680 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+469,sidonius_apollinaris,review canonical L4681 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+470,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+505,gregory_great,prepare audited translation from verified witness,False,False,2C#49 L505 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+507,gregory_great,prepare audited translation from verified witness,False,False,2C#50 L507 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+508,gregory_great,prepare audited translation from verified witness,False,False,2C#51 L508 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+510,gregory_great,prepare audited translation from verified witness,False,False,2C#52 L510 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+517,gregory_great,prepare audited translation from verified witness,False,True,2B#43 audited retranslation request
+523,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+562,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+568,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+577,gregory_great,prepare audited translation from verified witness,False,True,2C#56 L577 needs retranslation
+583,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+585,gregory_great,prepare audited translation from verified witness,False,False,2C#58 L585 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+591,gregory_great,prepare audited translation from verified witness,False,False,2C#59 L591 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+598,gregory_great,prepare audited translation from verified witness,False,False,2C#60 L598 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+603,gregory_great,prepare audited translation from verified witness,False,True,2C#61 L603 needs retranslation
+609,gregory_great,prepare audited translation from verified witness,False,False,2C#62 L609 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+613,gregory_great,prepare audited translation from verified witness,False,False,2C#63 L613 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+661,gregory_great,prepare audited translation from verified witness,False,True,2C#64 L661 needs retranslation
+669,gregory_great,prepare audited translation from verified witness,False,True,2C#65 L669 needs retranslation
+707,gregory_great,prepare audited translation from verified witness,False,True,2C#66 L707 needs retranslation | 2C#67 L707 needs retranslation
+714,gregory_great,prepare audited translation from verified witness,False,False,2C#68 L714 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+715,gregory_great,prepare audited translation from verified witness,False,True,2C#69 L715 needs retranslation
+718,gregory_great,prepare audited translation from verified witness,False,True,2C#70 L718 needs retranslation
+725,gregory_great,prepare audited translation from verified witness,False,False,2C#71 L725 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+728,gregory_great,prepare audited translation from verified witness,False,True,2C#72 L728 needs retranslation
+738,gregory_great,prepare audited translation from verified witness,False,True,2C#73 L738 needs retranslation
+739,gregory_great,prepare audited translation from verified witness,False,True,2C#74 L739 needs retranslation
+851,basil_caesarea,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+852,basil_caesarea,prepare audited translation from verified witness,False,True,2C#76 L852 needs retranslation
+853,basil_caesarea,prepare audited translation from verified witness,False,True,2C#77 L853 needs retranslation
+1138,cassiodorus,prepare audited translation from verified witness,False,False,2C#78 L1138 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+1151,ambrose_milan,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+1154,ambrose_milan,review canonical L1151 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+2978,cassiodorus,prepare audited translation from verified witness,False,False,2C#81 L2978 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3005,cassiodorus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3007,cassiodorus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3009,cassiodorus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3014,cassiodorus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3333,ruricius_limoges,prepare audited translation from verified witness,False,False,2C#86 L3333 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3334,ruricius_limoges,prepare audited translation from verified witness,False,False,2C#87 L3334 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3335,ruricius_limoges,prepare audited translation from verified witness,False,False,2C#88 L3335 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3336,ruricius_limoges,prepare audited translation from verified witness,False,False,2C#89 L3336 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3337,ruricius_limoges,prepare audited translation from verified witness,False,False,2C#90 L3337 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3338,ruricius_limoges,prepare audited translation from verified witness,False,False,2C#91 L3338 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3339,ruricius_limoges,prepare audited translation from verified witness,False,False,2C#92 L3339 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3340,ruricius_limoges,prepare audited translation from verified witness,False,False,2C#93 L3340 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3367,ruricius_limoges,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3403,paulinus_nola,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3411,paulinus_nola,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3442,paulinus_nola,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3448,paulinus_nola,prepare audited translation from verified witness,False,False,2C#98 L3448 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3494,avitus_vienne,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3495,avitus_vienne,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3513,avitus_vienne,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+3539,avitus_vienne,prepare audited translation from verified witness,False,False,2C#102 L3539 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3542,avitus_vienne,prepare audited translation from verified witness,False,False,2C#103 L3542 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+3543,avitus_vienne,prepare audited translation from verified witness,False,True,2C#104 L3543 needs retranslation
+4041,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4042,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4043,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4044,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4045,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4046,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4047,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4048,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4049,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4050,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4051,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4052,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4053,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4054,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4055,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4056,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4057,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4058,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4059,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4060,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4061,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4062,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4063,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4064,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4065,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4066,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4067,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4068,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4069,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4070,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4075,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4076,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4077,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4078,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4079,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4080,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4081,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4082,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4083,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4084,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4085,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4086,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4087,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4088,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4089,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4090,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4091,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4092,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4093,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4094,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4095,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4096,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4097,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4098,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4099,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4100,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4101,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4102,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4103,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4104,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4187,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4188,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4189,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4190,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4191,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4192,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4193,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4194,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4195,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4196,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4197,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4198,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4199,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#46 CC0 rendering held for project retranslation
+4200,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#49 CC0 rendering held for project retranslation
+4201,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#52 CC0 rendering held for project retranslation
+4202,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4203,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4204,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4205,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4206,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4207,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4208,cyprian_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4209,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4210,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4211,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4212,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4213,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4214,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4215,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4216,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4217,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4218,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4219,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4220,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4221,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4222,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4223,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4224,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4225,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4226,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4227,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4228,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4229,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4230,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4231,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4232,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4233,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4234,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4235,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4236,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4237,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4238,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4239,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#55 audited retranslation request
+4240,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#58 audited retranslation request
+4241,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#61 audited retranslation request
+4242,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#64 audited retranslation request
+4243,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#67 audited retranslation request
+4244,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#70 CC0 rendering held for project retranslation
+4245,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#73 audited retranslation request
+4246,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#76 audited retranslation request
+4247,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#79 audited retranslation request
+4248,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation | 2B#82 CC0 rendering held for project retranslation
+4249,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4250,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4251,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4252,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4253,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4254,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4255,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4256,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4257,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4258,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4259,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4260,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4261,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4262,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4263,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4264,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4265,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4266,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4267,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4268,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4269,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4270,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4271,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4272,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4273,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4274,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4275,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4276,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4277,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4278,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4279,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4280,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4281,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4282,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4283,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4284,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4285,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4286,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4287,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4288,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4289,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4290,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4291,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4292,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4293,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4294,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4295,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4296,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4297,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4298,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4299,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4300,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4301,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4302,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4303,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4304,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4305,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4306,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4307,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4308,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4309,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4310,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4311,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4312,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4313,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4314,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4315,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4316,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4317,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4318,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4319,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4320,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4321,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4322,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4323,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4324,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4325,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4326,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4327,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4328,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4357,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4358,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4359,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4360,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4361,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4362,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4363,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4364,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4365,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4366,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4367,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4368,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4369,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4370,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4371,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4372,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4373,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4374,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4375,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4376,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4578,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4579,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4580,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4581,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4582,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4583,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4584,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4585,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4587,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4589,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4590,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4594,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4595,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4599,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4600,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4601,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4602,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4603,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4604,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4605,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4606,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4607,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4608,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4609,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4610,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4611,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4612,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4613,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4614,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4615,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4616,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4617,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4618,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4642,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4678,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4679,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4680,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4681,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4700,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4701,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4702,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4732,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4749,sidonius_apollinaris,prepare audited translation from verified witness,False,False,2C#114 L4749 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+4750,sidonius_apollinaris,prepare audited translation from verified witness,False,False,2C#115 L4750 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+4751,sidonius_apollinaris,prepare audited translation from verified witness,False,True,2C#116 L4751 needs retranslation
+4752,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4753,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4754,sidonius_apollinaris,prepare audited translation from verified witness,False,False,2C#119 L4754 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+4755,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4756,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4757,sidonius_apollinaris,prepare audited translation from verified witness,False,True,Repaired original; prepare an audited modern translation
+4758,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4759,sidonius_apollinaris,prepare audited translation from verified witness,False,False,2C#124 L4759 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+4760,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4761,sidonius_apollinaris,prepare audited translation from verified witness,False,False,2C#126 L4761 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+4762,sidonius_apollinaris,prepare audited translation from verified witness,False,True,2C#127 L4762 needs retranslation
+4763,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4764,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+4968,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5064,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5071,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5087,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5093,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5161,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5182,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5186,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5202,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5217,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5283,symmachus,prepare audited translation from verified witness,False,False,2C#140 L5283 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+5284,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5335,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+5355,symmachus,prepare audited translation from verified witness,False,False,2C#143 L5355 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+5408,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
+6010,gelasius_i,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+6127,hormisdas,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+6169,gelasius_i,prepare audited translation from verified witness,False,False,2C#175 L6169 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6192,hormisdas,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+6237,hormisdas,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+6258,hormisdas,prepare audited translation from verified witness,False,False,2C#178 L6258 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6300,hormisdas,prepare audited translation from verified witness,False,False,2C#179 L6300 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6403,innocent_i,prepare audited translation from verified witness,False,True,2C#180 L6403 needs retranslation
+6429,julian_emperor,prepare audited translation from verified witness,False,False,2C#181 L6429 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6484,julian_emperor,prepare audited translation from verified witness,False,True,2C#182 L6484 needs retranslation
+6945,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#84 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6946,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#87 CC0 rendering held for project retranslation | 2C#183 L6946 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6947,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#89 CC0 rendering held for project retranslation | 2C#184 L6947 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6948,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#91 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6949,isidore_pelusium,prepare audited translation from verified witness,False,True,2B#93 CC0 rendering held for project retranslation | 2C#185 L6949 needs retranslation
+6950,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#95 CC0 rendering held for project retranslation | 2C#186 L6950 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6951,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#97 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6952,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#99 CC0 rendering held for project retranslation | 2C#187 L6952 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6955,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#105 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6958,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#112 CC0 rendering held for project retranslation | 2C#191 L6958 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6976,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#144 CC0 rendering held for project retranslation | 2C#197 L6976 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6977,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+6978,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#147 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6979,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#149 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6980,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#151 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6981,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#153 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6982,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#155 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+6983,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#157 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+7119,pelagius_i,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7121,pelagius_i,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7143,pelagius_i,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+7158,pelagius_i,prepare audited translation from verified witness,False,True,2C#200 L7158 needs retranslation
+7159,pelagius_i,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+7160,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7161,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7162,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7163,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7164,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7165,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7166,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7167,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7168,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7169,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7170,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7171,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7172,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7173,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7174,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7175,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7176,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7177,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7178,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7179,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7180,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7181,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7182,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7183,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7184,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7185,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7186,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7187,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7188,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7189,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7190,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7191,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7192,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7193,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7195,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7196,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7197,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7198,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7199,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7200,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7201,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7202,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7203,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7206,chrysostom,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7337,pliny_younger,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+7347,pliny_younger,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+7579,ambrose_milan,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7597,ambrose_milan,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7618,ambrose_milan,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7629,ambrose_milan,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7635,ambrose_milan,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7639,ambrose_milan,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7640,ambrose_milan,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7673,salvian_marseille,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7678,salvian_marseille,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7679,bede,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7680,bede,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7681,bede,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7682,bede,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7683,bede,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7685,alcuin_york,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7699,desiderius_cahors,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7702,desiderius_cahors,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7706,desiderius_cahors,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7709,ferrandus_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7710,ferrandus_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7711,ferrandus_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7712,ferrandus_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7713,ferrandus_carthage,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7718,pope_hilary,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7720,pope_hilary,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7722,pope_hilary,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7725,pope_felix_iii,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7727,pope_felix_iii,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7730,pope_felix_iii,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7733,pope_felix_iii,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7742,chrysostom,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7754,chrysostom,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7755,chrysostom,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7756,chrysostom,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+8577,libanius,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+8579,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#178 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+8616,isidore_pelusium,prepare audited translation from verified witness,False,False,2C#205 L8616 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+8703,isidore_pelusium,prepare audited translation from verified witness,False,False,2C#206 L8703 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+8709,isidore_pelusium,review canonical L9004 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+8712,isidore_pelusium,review canonical L9008 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+8758,isidore_pelusium,prepare audited translation from verified witness,False,False,2C#209 L8758 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9156,braulio_zaragoza,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9158,braulio_zaragoza,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9160,braulio_zaragoza,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9201,epistulae_austrasicae,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9204,epistulae_austrasicae,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9205,epistulae_austrasicae,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9249,epistulae_wisigothicae,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9250,epistulae_wisigothicae,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9305,pope_hilary,prepare audited translation from verified witness,False,True,Repaired original; prepare an audited modern translation
+9306,pope_hilary,prepare audited translation from verified witness,False,True,2C#216 L9306 needs retranslation
+9311,pope_felix_iii,review surviving translation against repaired source,True,False,2C#217 L9311 same letter; subscription count differs | Source changed; review surviving English against the canonical witness
+9327,pope_symmachus,prepare audited translation from verified witness,False,False,2C#218 L9327 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9328,pope_symmachus,prepare audited translation from verified witness,False,True,2C#219 L9328 needs retranslation
+9395,ruricius_limoges,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9396,ruricius_limoges,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9397,ruricius_limoges,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9398,ruricius_limoges,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9399,ruricius_limoges,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9400,ruricius_limoges,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9401,ruricius_limoges,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9402,ruricius_limoges,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9403,avitus_vienne,review canonical L3494 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+9404,avitus_vienne,review canonical L3495 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+9405,avitus_vienne,review canonical L3513 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+9407,avitus_vienne,review canonical L3539 before translating alias,True,False,Source changed; review surviving English against the canonical witness
+9408,avitus_vienne,prepare audited translation from verified witness,False,False,2C#240 L9408 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9409,avitus_vienne,review canonical L3543 before translating alias,False,False,2C#241 L9409 needs retranslation; consult canonical L3543 | Previous modern body withdrawn; consult the catalogue disposition before translating
+9413,epistulae_langobardorum,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9414,epistulae_langobardorum,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9440,faustus_riez,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9441,faustus_riez,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9449,epistulae_merowingici,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9482,pope_hilary,prepare audited translation from verified witness,False,False,2C#242 L9482 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9525,venantius_fortunatus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9575,venantius_fortunatus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9624,gregory_great,prepare audited translation from verified witness,False,False,2C#245 L9624 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9629,gregory_great,prepare audited translation from verified witness,False,False,2C#246 L9629 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9664,gregory_great,prepare audited translation from verified witness,False,True,2C#247 L9664 needs retranslation
+9667,gregory_great,prepare audited translation from verified witness,False,True,2C#248 L9667 needs retranslation
+9678,gregory_great,prepare audited translation from verified witness,False,False,2C#249 L9678 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9726,pope_vigilius,prepare audited translation from verified witness,False,True,2C#250 L9726 matches opening and ending; check omitted subscriptions
+9728,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9731,gregory_great,prepare audited translation from verified witness,False,True,2C#252 L9731 needs retranslation
+9732,gregory_great,prepare audited translation from verified witness,False,True,2C#253 L9732 needs retranslation
+9738,gregory_great,prepare audited translation from verified witness,False,True,2C#254 L9738 needs retranslation
+9753,gregory_great,prepare audited translation from verified witness,False,True,2C#255 L9753 needs retranslation
+9758,gregory_great,prepare audited translation from verified witness,False,False,2C#256 L9758 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9760,gregory_great,prepare audited translation from verified witness,False,True,2C#257 L9760 needs retranslation
+9772,gregory_great,prepare audited translation from verified witness,False,False,2C#258 L9772 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9776,gregory_great,prepare audited translation from verified witness,False,False,2C#259 L9776 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9781,gregory_great,prepare audited translation from verified witness,False,True,2C#260 L9781 needs retranslation
+9783,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9784,gregory_great,prepare audited translation from verified witness,False,True,2C#262 L9784 needs retranslation
+9788,gregory_great,prepare audited translation from verified witness,False,True,2C#263 L9788 needs retranslation
+9790,gregory_great,prepare audited translation from verified witness,False,True,2C#264 L9790 needs retranslation
+9793,gregory_great,prepare audited translation from verified witness,False,True,2C#265 L9793 needs retranslation
+9794,gregory_great,prepare audited translation from verified witness,False,True,2C#266 L9794 needs retranslation
+9795,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9796,gregory_great,prepare audited translation from verified witness,False,True,Repaired original; prepare an audited modern translation
+9798,gregory_great,prepare audited translation from verified witness,False,True,2C#269 L9798 needs retranslation
+9806,gregory_great,prepare audited translation from verified witness,False,False,2C#270 L9806 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9811,gregory_great,prepare audited translation from verified witness,False,False,2C#271 L9811 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9812,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9816,gregory_great,prepare audited translation from verified witness,False,False,2C#273 L9816 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9817,gregory_great,prepare audited translation from verified witness,False,True,2C#274 L9817 needs retranslation
+9818,gregory_great,prepare audited translation from verified witness,False,True,2C#275 L9818 needs retranslation
+9826,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9828,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9832,gregory_great,prepare audited translation from verified witness,False,True,2C#278 L9832 needs retranslation
+9840,gregory_great,prepare audited translation from verified witness,False,True,2C#279 L9840 needs retranslation
+9845,gregory_great,prepare audited translation from verified witness,False,False,2C#280 L9845 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9857,gregory_great,prepare audited translation from verified witness,False,True,2C#281 L9857 needs retranslation
+9864,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+9873,gregory_great,prepare audited translation from verified witness,False,False,2C#283 L9873 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9885,gregory_great,prepare audited translation from verified witness,False,True,2C#284 L9885 needs retranslation
+9886,gregory_great,prepare audited translation from verified witness,False,True,2C#285 L9886 needs retranslation
+9889,gregory_great,prepare audited translation from verified witness,False,True,2C#286 L9889 needs retranslation
+9893,gregory_great,prepare audited translation from verified witness,False,False,2C#287 L9893 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9897,gregory_great,prepare audited translation from verified witness,False,False,2C#288 L9897 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9904,gregory_great,prepare audited translation from verified witness,False,True,2C#289 L9904 needs retranslation
+9905,gregory_great,prepare audited translation from verified witness,False,False,2C#290 L9905 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+9912,gregory_great,prepare audited translation from verified witness,False,False,2C#291 L9912 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10262,gregory_great,prepare audited translation from verified witness,False,False,2C#292 L10262 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10264,gregory_great,prepare audited translation from verified witness,False,True,2C#293 L10264 needs retranslation
+10265,gregory_great,prepare audited translation from verified witness,False,True,2C#294 L10265 needs retranslation
+10269,gregory_great,review canonical L9812 before translating alias,False,True,2C#295 L10269 needs retranslation; consult canonical L9812
+10279,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+10282,gregory_great,prepare audited translation from verified witness,False,True,2C#297 L10282 needs retranslation
+10293,gregory_great,prepare audited translation from verified witness,False,True,2C#298 L10293 needs retranslation
+10301,gregory_great,prepare audited translation from verified witness,False,True,2C#299 L10301 needs retranslation
+10306,gregory_great,prepare audited translation from verified witness,False,True,2C#300 L10306 needs retranslation
+10313,gregory_great,prepare audited translation from verified witness,False,True,2C#301 L10313 needs retranslation
+10315,gregory_great,prepare audited translation from verified witness,False,False,2C#302 L10315 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10316,gregory_great,prepare audited translation from verified witness,False,True,2C#303 L10316 needs retranslation
+10318,gregory_great,prepare audited translation from verified witness,False,False,2C#304 L10318 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10328,gregory_great,prepare audited translation from verified witness,False,True,2C#305 L10328 needs retranslation
+10333,gregory_great,prepare audited translation from verified witness,False,False,2C#306 L10333 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10655,gregory_great,prepare audited translation from verified witness,False,True,2C#307 L10655 needs retranslation
+10656,gregory_great,prepare audited translation from verified witness,False,False,2C#308 L10656 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10659,gregory_great,prepare audited translation from verified witness,False,False,2C#309 L10659 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10661,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+10662,gregory_great,review canonical L9784 before translating alias,False,False,2C#311 L10662 needs retranslation; consult canonical L9784 | Previous modern body withdrawn; consult the catalogue disposition before translating
+10663,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+10664,gregory_great,prepare audited translation from verified witness,False,False,2C#313 L10664 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10665,gregory_great,prepare audited translation from verified witness,False,True,2C#314 L10665 needs retranslation
+10666,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+10667,gregory_great,prepare audited translation from verified witness,False,False,2C#316 L10667 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10669,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+10670,gregory_great,prepare audited translation from verified witness,False,True,2C#318 L10670 needs retranslation
+10674,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+10675,gregory_great,prepare audited translation from verified witness,False,True,2C#320 L10675 needs retranslation
+10676,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+10677,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+10684,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+10685,gregory_great,prepare audited translation from verified witness,False,True,2C#324 L10685 needs retranslation
+10687,gregory_great,prepare audited translation from verified witness,False,False,2C#325 L10687 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10689,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+10694,gregory_great,prepare audited translation from verified witness,False,False,2C#327 L10694 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10696,gregory_great,prepare audited translation from verified witness,False,False,2C#328 L10696 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+10702,pelagius_ii,prepare audited translation from verified witness,False,True,2C#329 L10702 needs retranslation
+10703,pelagius_ii,prepare audited translation from verified witness,False,True,2C#330 L10703 needs retranslation
+10704,pelagius_ii,prepare audited translation from verified witness,False,True,2C#331 L10704 needs retranslation
+10705,pelagius_ii,prepare audited translation from verified witness,False,True,2C#332 L10705 needs retranslation
+10707,pelagius_ii,prepare audited translation from verified witness,False,True,2C#333 L10707 needs retranslation
+10709,benedict_i,prepare audited translation from verified witness,False,True,2C#334 L10709 needs retranslation
+10710,pope_john_iii,prepare audited translation from verified witness,False,True,2C#335 L10710 needs retranslation
+11973,cicero_atticus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+11976,cicero_atticus,prepare audited translation from verified witness,False,True,2B#185 audited retranslation request | 2C#337 L11976 needs retranslation
+11990,cicero_atticus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+11992,cicero_atticus,prepare audited translation from verified witness,False,False,2C#339 L11992 needs retranslation | 2C#340 L11992 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+12000,cicero_atticus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+12017,cicero_atticus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+12018,cicero_atticus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+12143,cicero_atticus,prepare audited translation from verified witness,False,True,2B#277 audited retranslation request | 2C#344 L12143 needs retranslation
+12144,cicero_atticus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+12169,cicero_atticus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+13254,cicero_familiares,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+13269,cicero_familiares,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+13399,cicero_familiares,prepare audited translation from verified witness,False,True,2B#287 audited retranslation request
+13403,cicero_familiares,prepare audited translation from verified witness,False,True,2B#288 audited retranslation request
+13404,cicero_familiares,prepare audited translation from verified witness,False,True,2B#289 audited retranslation request
+13407,cicero_familiares,prepare audited translation from verified witness,False,True,2B#290 audited retranslation request
+13408,cicero_familiares,prepare audited translation from verified witness,False,True,2B#291 audited retranslation request
+13409,cicero_familiares,prepare audited translation from verified witness,False,True,2B#292 audited retranslation request
+13410,cicero_familiares,prepare audited translation from verified witness,False,True,2B#293 audited retranslation request
+13411,cicero_familiares,prepare audited translation from verified witness,False,True,2B#294 audited retranslation request
+13412,cicero_familiares,prepare audited translation from verified witness,False,True,2B#295 audited retranslation request
+13413,cicero_familiares,prepare audited translation from verified witness,False,True,2B#296 audited retranslation request
+13414,cicero_familiares,prepare audited translation from verified witness,False,True,2B#297 audited retranslation request
+13415,cicero_familiares,prepare audited translation from verified witness,False,True,2B#298 audited retranslation request
+13416,cicero_familiares,prepare audited translation from verified witness,False,True,2B#299 audited retranslation request
+13417,cicero_familiares,prepare audited translation from verified witness,False,True,2B#300 audited retranslation request
+13421,cicero_familiares,prepare audited translation from verified witness,False,True,2B#301 audited retranslation request
+13422,cicero_familiares,prepare audited translation from verified witness,False,True,2B#302 audited retranslation request
+13423,cicero_familiares,prepare audited translation from verified witness,False,True,2B#303 audited retranslation request
+13424,cicero_familiares,prepare audited translation from verified witness,False,True,2B#304 audited retranslation request
+13425,cicero_familiares,prepare audited translation from verified witness,False,True,2B#305 audited retranslation request
+13426,cicero_familiares,prepare audited translation from verified witness,False,True,2B#306 audited retranslation request
+13428,cicero_familiares,prepare audited translation from verified witness,False,True,2B#307 audited retranslation request
+13429,cicero_familiares,prepare audited translation from verified witness,False,True,2B#308 audited retranslation request
+13430,cicero_familiares,prepare audited translation from verified witness,False,True,2B#309 audited retranslation request
+13439,cicero_familiares,prepare audited translation from verified witness,False,True,2B#310 audited retranslation request
+13444,cicero_familiares,prepare audited translation from verified witness,False,True,2B#311 audited retranslation request
+13445,cicero_familiares,prepare audited translation from verified witness,False,True,2B#312 audited retranslation request
+13446,cicero_familiares,prepare audited translation from verified witness,False,True,2B#313 audited retranslation request
+13447,cicero_familiares,prepare audited translation from verified witness,False,True,2B#314 audited retranslation request
+13448,cicero_familiares,prepare audited translation from verified witness,False,True,2B#315 audited retranslation request
+13449,cicero_familiares,prepare audited translation from verified witness,False,True,2B#316 audited retranslation request
+13450,cicero_familiares,prepare audited translation from verified witness,False,True,2B#317 audited retranslation request
+13454,cicero_familiares,prepare audited translation from verified witness,False,True,2B#318 audited retranslation request
+13455,cicero_familiares,prepare audited translation from verified witness,False,True,2B#319 audited retranslation request
+13456,cicero_familiares,prepare audited translation from verified witness,False,True,2B#320 audited retranslation request
+13457,cicero_familiares,prepare audited translation from verified witness,False,True,2B#321 audited retranslation request
+14044,ausonius,prepare audited translation from verified witness,False,True,2C#351 L14044 needs retranslation | 2C#352 L14044 needs retranslation
+14485,theodore_studite,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+14583,theodore_studite,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+15160,augustine_hippo,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+16446,nilus_ancyra,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+16555,nilus_ancyra,catalogue only; do not translate editorial material,False,False,Previous modern body withdrawn; consult the catalogue disposition before translating
+16902,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+16960,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+16966,isidore_pelusium,prepare audited translation from verified witness,False,True,2C#365 L16966 needs retranslation
+16993,isidore_pelusium,catalogue only; do not translate editorial material,False,False,2C#366 L16993 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+17064,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+17076,isidore_pelusium,prepare audited translation from verified witness,False,False,2C#369 L17076 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+17078,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+17156,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+17246,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+17339,isidore_pelusium,prepare audited translation from verified witness,False,False,2C#376 L17339 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
+17499,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
+17931,isidore_pelusium,catalogue only; do not translate editorial material,False,False,Previous modern body withdrawn; consult the catalogue disposition before translating
+17933,isidore_pelusium,catalogue only; do not translate editorial material,False,False,Previous modern body withdrawn; consult the catalogue disposition before translating
+17937,isidore_pelusium,catalogue only; do not translate editorial material,False,False,Previous modern body withdrawn; consult the catalogue disposition before translating
+18526,pope_vigilius,prepare audited translation from verified witness,False,False,2C_NEW#1 new source; no verified modern translation
+18527,paulinus_nola,prepare audited translation from verified witness,False,False,2C_NEW#2 new source; no verified modern translation
+18528,sidonius_apollinaris,prepare audited translation from verified witness,False,False,2C_NEW#3 new source; no verified modern translation
+18529,avitus_vienne,prepare audited translation from verified witness,False,False,2C_NEW#4 new source; no verified modern translation
+18530,avitus_vienne,prepare audited translation from verified witness,False,False,2C_NEW#5 new source; no verified modern translation
+18531,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#6 new source; no verified modern translation
+18532,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#7 new source; no verified modern translation
+18533,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#8 new source; no verified modern translation
+18534,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#9 new source; no verified modern translation
+18535,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#10 new source; no verified modern translation
+18536,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#11 new source; no verified modern translation
+18537,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#12 new source; no verified modern translation
+18538,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#13 new source; no verified modern translation
+18539,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#14 new source; no verified modern translation
+18540,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#15 new source; no verified modern translation
+18541,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#16 new source; no verified modern translation
+18542,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#17 new source; no verified modern translation
+18543,gregory_great,prepare audited translation from verified witness,False,False,2C_NEW#18 new source; no verified modern translation
+18544,pope_symmachus,prepare audited translation from verified witness,False,False,2C_NEW#22 new source; no verified modern translation
+18545,pope_symmachus,prepare audited translation from verified witness,False,False,2C_NEW#23 new source; no verified modern translation
+18546,pope_symmachus,prepare audited translation from verified witness,False,False,2C_NEW#24 new source; no verified modern translation
+18547,pope_symmachus,prepare audited translation from verified witness,False,False,2C_NEW#25 new source; no verified modern translation
