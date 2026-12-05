@@ -77,5 +77,7 @@ CREATE INDEX IF NOT EXISTS idx_letters_sender ON letters(sender_id);
 CREATE INDEX IF NOT EXISTS idx_letters_recipient ON letters(recipient_id);
 CREATE INDEX IF NOT EXISTS idx_letters_year ON letters(year_approx);
 CREATE INDEX IF NOT EXISTS idx_letters_collection ON letters(collection);
+CREATE INDEX IF NOT EXISTS idx_letters_collection_number ON letters(collection, letter_number);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_letters_route_slug ON letters(collection, route_slug) WHERE route_slug IS NOT NULL;
 CREATE INDEX IF NOT EXISTS idx_people_mentioned_letter ON people_mentioned(letter_id);
 CREATE INDEX IF NOT EXISTS idx_people_mentioned_person ON people_mentioned(person_id);

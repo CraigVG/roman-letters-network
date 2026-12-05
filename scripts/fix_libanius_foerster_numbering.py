@@ -96,10 +96,12 @@ def migrate(db):
                 entry["ref_id"], entry["old_number"], entry["text_sha256"]):
             raise ValueError(f"Source drift at {entry['ref_id']}")
 
+    columns = {r["name"] for r in db.execute("PRAGMA table_info(letters)")}
     for col in ("route_slug", "addressed_to"):
-        db.execute(f"ALTER TABLE letters ADD COLUMN {col} TEXT")
-    db.execute("CREATE UNIQUE INDEX idx_letters_route_slug ON letters(collection,route_slug) WHERE route_slug IS NOT NULL")
-    db.execute("CREATE INDEX idx_letters_collection_number ON letters(collection,letter_number)")
+        if col not in columns:
+            db.execute(f"ALTER TABLE letters ADD COLUMN {col} TEXT")
+    db.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_letters_route_slug ON letters(collection,route_slug) WHERE route_slug IS NOT NULL")
+    db.execute("CREATE INDEX IF NOT EXISTS idx_letters_collection_number ON letters(collection,letter_number)")
     edition = {int(r["foerster"]): r for r in read_csv("edition.csv")}
     greek = read_json("greek.json")
     translations = read_json("translations_x.json")
