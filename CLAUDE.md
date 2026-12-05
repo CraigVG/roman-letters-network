@@ -191,6 +191,8 @@ Toggle in header hides all AI translations, shows only pre-existing scholarly so
 # Development
 cd site && npm run dev
 
+# Node 22 is required: node_modules/better-sqlite3 is compiled for Node 22 (NODE_MODULE_VERSION 127);
+# Homebrew's default node 26 fails with ERR_DLOPEN_FAILED. Use: export PATH=/opt/homebrew/opt/node@22/bin:$PATH
 # Production build (generates 9,000+ routes)
 cd site
 NODE_OPTIONS='--max-old-space-size=8192' npm run build
