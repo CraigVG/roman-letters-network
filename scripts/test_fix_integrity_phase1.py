@@ -19,12 +19,15 @@ class IntegrityMigrationTest(unittest.TestCase):
             db = sqlite3.connect(path)
             ids = list(db.execute("SELECT id FROM letters ORDER BY id"))
             self.assertEqual(len(list(db.execute("PRAGMA foreign_key_check"))), 75)
-            expected = sum(1 for _ in (PACKET / "changes.jsonl").read_text().splitlines())
+            self_links = "SELECT id FROM letters WHERE sender_id=recipient_id"
+            original_self_links = set(db.execute(self_links))
+            expected = len((PACKET / "changes.jsonl").read_text().splitlines())
             self.assertEqual(migrate(path, True), expected)
             self.assertEqual(len(list(db.execute("PRAGMA foreign_key_check"))), 75)
             self.assertEqual(migrate(path), expected)
             self.assertEqual(ids, list(db.execute("SELECT id FROM letters ORDER BY id")))
             self.assertEqual(list(db.execute("PRAGMA foreign_key_check")), [])
+            self.assertFalse(set(db.execute(self_links)) - original_self_links)
             self.assertEqual(db.execute("PRAGMA integrity_check").fetchone(), ("ok",))
             for change in map(json.loads, (PACKET / "changes.jsonl").read_text().splitlines()):
                 fields = change["after"] or change["before"]
