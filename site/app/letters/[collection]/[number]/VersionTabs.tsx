@@ -94,10 +94,11 @@ export function VersionTabs({
   const hideModern = mounted && scholarlyMode && !isScholarlyTranslation;
 
   const duncombe = translationUrl?.includes("libanius_02_16_letters_to_julian");
+  const attributionUnverified = translationSource === 'project_english_unverified';
   const earlierProject = translationSource === "modern_libanius_retranslated_v1" && !duncombe;
   const tabs: { key: TranslationKey; label: string }[] = [
     { key: 'modern', label: isScholarlyTranslation ? 'English Translation' : 'Modern English' },
-    { key: 'english', label: duncombe ? 'Duncombe (1784)' : earlierProject ? 'Earlier project translation' : isScholarlyTranslation ? 'Published English' : '19th-Century Translation' },
+    { key: 'english', label: duncombe ? 'Duncombe (1784)' : earlierProject ? 'Earlier project translation' : attributionUnverified ? 'Earlier English witness' : (isScholarlyTranslation || translationSource?.startsWith('modernized_existing_')) ? 'Published English' : '19th-Century Translation' },
   ];
 
   const availableTabs = tabs.filter((tab) => {
@@ -175,9 +176,15 @@ export function VersionTabs({
         </div>
       )}
 
+      {!modernEnglish && english && (
+        <p className="mb-4 text-sm text-theme-muted">
+          No modern English translation available for this letter. The earlier English text follows.
+        </p>
+      )}
+
       {hasTranslation && activeText ? (
         <LetterText text={activeText} />
-      ) : !latin && !showOriginalFirst ? (
+      ) : !showOriginalFirst ? (
         <div className="py-8 text-center text-theme-muted">
           {scholarlyMode
             ? 'No scholarly translation available for this letter.'
@@ -204,7 +211,11 @@ export function VersionTabs({
               <path fillRule="evenodd" d="M8.485 2.495c.673-1.167 2.357-1.167 3.03 0l6.28 10.875c.673 1.167-.17 2.625-1.516 2.625H3.72c-1.347 0-2.189-1.458-1.515-2.625L8.485 2.495zM10 5a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0v-3.5A.75.75 0 0110 5zm0 9a1 1 0 100-2 1 1 0 000 2z" clipRule="evenodd" />
             </svg>
             <p className="text-xs text-amber-800 dark:text-amber-300">
-              <strong className="font-semibold">AI-assisted translation</strong> - This translation was produced with AI assistance and has not been peer-reviewed. See the 19th-century translation or original Latin/Greek below for scholarly use.
+              {attributionUnverified ? (
+                <strong className="font-semibold">Published attribution unverified</strong>
+              ) : (
+                <><strong className="font-semibold">AI-assisted translation</strong> - This translation was produced with AI assistance and has not been peer-reviewed. See the 19th-century translation or original Latin/Greek below for scholarly use.</>
+              )}
             </p>
           </div>
         )

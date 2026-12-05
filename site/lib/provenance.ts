@@ -35,6 +35,10 @@ const SOURCE_LABELS: Record<string, string> = {
   topostext_shuckburgh_repair_v1: 'ToposText / Shuckburgh',
   'Gummere (Loeb Classical Library, 1917-25)': 'Gummere, Loeb Classical Library',
   existing_kalvesmaki_evagrius_2014: 'Kalvesmaki 2014 / TAN-Evagrius',
+  project_english_unverified: 'Project English rendering; published attribution unverified',
+  modernized_existing_newadvent: 'Project rendering; earlier English from New Advent / NPNF',
+  modernized_existing_livius: 'Project rendering; earlier English from Livius.org',
+  modernized_existing_tertullian: 'Project rendering; earlier English from Tertullian.org',
   roman_letters_project: 'Roman Letters project, translation from the Greek',
   ai_translated: 'AI-assisted translation from original text',
   seeck_ocr_ia: 'Seeck edition OCR from Internet Archive',
@@ -97,11 +101,15 @@ export function getTextProvenance(
 
   const translationLabel = !hasEnglish
     ? 'No English translation available yet'
-    : isPublicDomainTranslation
-      ? PUBLIC_DOMAIN_TRANSLATION_SOURCES[source]
-      : isOcr
-        ? 'AI-assisted translation from OCR-derived source text'
-        : 'AI-assisted modern English translation';
+    : !letter.modern_english?.trim()
+      ? 'Earlier English text available; modern translation unavailable'
+      : source === 'project_english_unverified'
+        ? 'Project English rendering; published attribution unverified'
+        : isPublicDomainTranslation
+          ? PUBLIC_DOMAIN_TRANSLATION_SOURCES[source]
+          : isOcr
+            ? 'AI-assisted translation from OCR-derived source text'
+            : 'AI-assisted modern English translation';
 
   const sourceType = isOcr
     ? 'Scanned edition / OCR-derived import'

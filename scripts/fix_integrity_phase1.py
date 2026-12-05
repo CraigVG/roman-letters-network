@@ -43,7 +43,7 @@ def apply_record(db, change):
         db.execute(f"UPDATE {table} SET {assignments} WHERE id=?", (*[after[f] for f in fields], key))
 
 
-def migrate(path, dry_run=False):
+def migrate(path, dry_run=False, packet=PACKET):
     db = sqlite3.connect(f"{path.resolve().as_uri()}?mode={'ro' if dry_run else 'rw'}", uri=True)
     if dry_run:
         copy = sqlite3.connect(":memory:")
@@ -54,14 +54,14 @@ def migrate(path, dry_run=False):
         db.execute("PRAGMA foreign_keys=ON")
         db.execute("BEGIN IMMEDIATE")
         state = fingerprint(db)
-        expected = json.loads((PACKET / "fingerprints.json").read_text())
+        expected = json.loads((packet / "fingerprints.json").read_text())
         if state == expected["after"]:
             db.rollback()
             return 0
         if state != expected["before"]:
             raise ValueError("Database differs from the reviewed baseline and result")
         count = 0
-        with (PACKET / "changes.jsonl").open() as records:
+        with (packet / "changes.jsonl").open() as records:
             for line in records:
                 apply_record(db, json.loads(line))
                 count += 1
@@ -77,6 +77,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--db", type=Path, default=ROOT / "data/roman_letters.db")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--quarantine", action="store_true", help="Apply the reviewed translation quarantine packet")
     args = parser.parse_args()
-    count = migrate(args.db, args.dry_run)
+    count = migrate(args.db, args.dry_run, PACKET.with_name("translation_quarantine") if args.quarantine else PACKET)
     print(f"{'Dry run' if args.dry_run else 'Applied'}: {count} row changes")
