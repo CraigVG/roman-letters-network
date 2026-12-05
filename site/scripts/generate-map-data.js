@@ -19,6 +19,7 @@ const OUT_DIR = path.resolve(__dirname, '../public/data');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
 const db = new Database(DB_PATH, { readonly: true });
+require('./reviewed-endpoints').registerReviewedEndpoints(db);
 
 // ── 1. map-letters.json ──────────────────────────────────────────────────
 // Letters with sender/recipient coordinates, year, collection. Prefer
@@ -56,6 +57,8 @@ const letters = db.prepare(`
   JOIN authors s ON l.sender_id = s.id
   JOIN authors r ON l.recipient_id = r.id
   WHERE l.year_approx IS NOT NULL
+    AND (l.origin_lat IS NOT NULL OR NOT reviewed_endpoint(l.id, 'origin'))
+    AND (l.dest_lat IS NOT NULL OR NOT reviewed_endpoint(l.id, 'dest'))
     AND COALESCE(l.origin_lat, s.lat) IS NOT NULL
     AND COALESCE(l.origin_lon, s.lon) IS NOT NULL
     AND COALESCE(l.dest_lat, r.lat) IS NOT NULL

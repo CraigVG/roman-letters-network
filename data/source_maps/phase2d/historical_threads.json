@@ -1,0 +1,394 @@
+{
+  "/correspondence/abundantius-praetorian/cassiodorus/": [
+    "/letters/cassiodorus/5023/",
+    "/letters/cassiodorus/5034/",
+    "/letters/cassiodorus/7047/"
+  ],
+  "/correspondence/abundantius/cassiodorus/": [
+    "/letters/cassiodorus/9004/",
+    "/letters/cassiodorus/5016/",
+    "/letters/cassiodorus/5017/"
+  ],
+  "/correspondence/adeodatus/pope-gregory-the-great/": [
+    "/letters/gregory_great/3049/",
+    "/letters/gregory_great/11005/",
+    "/letters/gregory_great/10049/",
+    "/letters/gregory_great/10061/",
+    "/letters/gregory_great/11003/",
+    "/letters/gregory_great/13002/"
+  ],
+  "/correspondence/all-the-provincials-of-gaul/cassiodorus/": [
+    "/letters/cassiodorus/3017/",
+    "/letters/cassiodorus/4026/",
+    "/letters/cassiodorus/4033/"
+  ],
+  "/correspondence/ambrose-of-milan/emperor-valentinian/": [
+    "/letters/ambrose_milan/3/",
+    "/letters/ambrose_milan/4/",
+    "/letters/ambrose_milan/50017/",
+    "/letters/ambrose_milan/50019/",
+    "/letters/ambrose_milan/7/",
+    "/letters/ambrose_milan/8/",
+    "/letters/ambrose_milan/9/",
+    "/letters/ambrose_milan/11/"
+  ],
+  "/correspondence/ambrosius-quaestor/libanius/": [
+    "/letters/libanius/f457/",
+    "/letters/libanius/f82/",
+    "/letters/libanius/f182/"
+  ],
+  "/correspondence/anastasius/hormisdas/": [
+    "/letters/hormisdas/3/",
+    "/letters/hormisdas/5/",
+    "/letters/hormisdas/7/",
+    "/letters/hormisdas/9/",
+    "/letters/hormisdas/10/"
+  ],
+  "/correspondence/anastasius/synesius-of-cyrene/": [
+    "/letters/synesius_cyrene/43/",
+    "/letters/synesius_cyrene/22/",
+    "/letters/synesius_cyrene/79/"
+  ],
+  "/correspondence/anatolius-constantinopolitan/pope-gregory-the-great/": [
+    "/letters/gregory_great/9066/",
+    "/letters/gregory_great/9082/",
+    "/letters/gregory_great/9187/",
+    "/letters/gregory_great/9189/",
+    "/letters/gregory_great/11047/",
+    "/letters/gregory_great/9237/"
+  ],
+  "/correspondence/anatolius-constantinopolitan/pope-leo-the-great/": [
+    "/letters/leo_great/80/",
+    "/letters/leo_great/85/",
+    "/letters/leo_great/106/"
+  ],
+  "/correspondence/anatolius-constantinopolitan/theodoret-of-cyrrhus/": [
+    "/letters/theodoret_cyrrhus/79/",
+    "/letters/theodoret_cyrrhus/92/",
+    "/letters/theodoret_cyrrhus/111/",
+    "/letters/theodoret_cyrrhus/119/",
+    "/letters/theodoret_cyrrhus/121/",
+    "/letters/theodoret_cyrrhus/138/"
+  ],
+  "/correspondence/argolicus-of-city-of-rome/cassiodorus/": [
+    "/letters/cassiodorus/3011/",
+    "/letters/cassiodorus/3029/",
+    "/letters/cassiodorus/3030/",
+    "/letters/cassiodorus/3033/",
+    "/letters/cassiodorus/4022/",
+    "/letters/cassiodorus/4025/",
+    "/letters/cassiodorus/4029/",
+    "/letters/cassiodorus/4042/"
+  ],
+  "/correspondence/arigernus/cassiodorus/": [
+    "/letters/cassiodorus/3036/",
+    "/letters/cassiodorus/3045/",
+    "/letters/cassiodorus/4023/"
+  ],
+  "/correspondence/athanasius-presbyter/theodoret-of-cyrrhus/": [
+    "/letters/theodoret_cyrrhus/19/",
+    "/letters/theodoret_cyrrhus/20/",
+    "/letters/theodoret_cyrrhus/51/",
+    "/letters/theodoret_cyrrhus/61/",
+    "/letters/theodoret_cyrrhus/62/",
+    "/letters/theodoret_cyrrhus/107/"
+  ],
+  "/correspondence/augustine-of-hippo/januarius/": [
+    "/letters/augustine_hippo/54/",
+    "/letters/augustine_hippo/55/",
+    "/letters/augustine_hippo/88/"
+  ],
+  "/correspondence/aurelian-of-arles/synesius-of-cyrene/": [
+    "/letters/synesius_cyrene/38/",
+    "/letters/synesius_cyrene/34/",
+    "/letters/synesius_cyrene/31/"
+  ],
+  "/correspondence/austrasian-court/austrasian-court/": [
+    "/letters/epistulae_austrasicae/47/",
+    "/letters/epistulae_austrasicae/48/",
+    "/letters/epistulae_austrasicae/9/",
+    "/letters/epistulae_austrasicae/10/",
+    "/letters/epistulae_austrasicae/19/",
+    "/letters/epistulae_austrasicae/20/",
+    "/letters/epistulae_austrasicae/21/",
+    "/letters/epistulae_austrasicae/22/",
+    "/letters/epistulae_austrasicae/23/",
+    "/letters/epistulae_austrasicae/24/",
+    "/letters/epistulae_austrasicae/25/",
+    "/letters/epistulae_austrasicae/26/",
+    "/letters/epistulae_austrasicae/27/",
+    "/letters/epistulae_austrasicae/28/",
+    "/letters/epistulae_austrasicae/29/",
+    "/letters/epistulae_austrasicae/30/",
+    "/letters/epistulae_austrasicae/31/",
+    "/letters/epistulae_austrasicae/32/",
+    "/letters/epistulae_austrasicae/33/",
+    "/letters/epistulae_austrasicae/34/",
+    "/letters/epistulae_austrasicae/35/",
+    "/letters/epistulae_austrasicae/36/",
+    "/letters/epistulae_austrasicae/37/",
+    "/letters/epistulae_austrasicae/38/",
+    "/letters/epistulae_austrasicae/39/",
+    "/letters/epistulae_austrasicae/40/",
+    "/letters/epistulae_austrasicae/41/",
+    "/letters/epistulae_austrasicae/42/",
+    "/letters/epistulae_austrasicae/43/",
+    "/letters/epistulae_austrasicae/44/",
+    "/letters/epistulae_austrasicae/45/",
+    "/letters/epistulae_austrasicae/46/"
+  ],
+  "/correspondence/avitus-of-vienne/maximus-of-madaura/": [
+    "/letters/avitus_vienne/1005/",
+    "/letters/avitus_vienne/3010/",
+    "/letters/avitus_vienne/3015/"
+  ],
+  "/correspondence/avitus-of-vienne/sidonius-apollinaris/": [
+    "/letters/sidonius_apollinaris/2001/",
+    "/letters/sidonius_apollinaris/3001/",
+    "/letters/avitus_vienne/2003/",
+    "/letters/avitus_vienne/3005/",
+    "/letters/avitus_vienne/1006/"
+  ],
+  "/correspondence/avitus-of-vienne/theodoret-of-cyrrhus/": [
+    "/letters/theodoret_cyrrhus/163/",
+    "/letters/theodoret_cyrrhus/164/",
+    "/letters/theodoret_cyrrhus/165/"
+  ],
+  "/correspondence/caelianus-and-agapitus-patricians/cassiodorus/": [
+    "/letters/cassiodorus/1023/",
+    "/letters/cassiodorus/1032/",
+    "/letters/cassiodorus/1033/",
+    "/letters/cassiodorus/1041/"
+  ],
+  "/correspondence/cassiodorus/duda/": [
+    "/letters/cassiodorus/4028/",
+    "/letters/cassiodorus/4032/",
+    "/letters/cassiodorus/4034/"
+  ],
+  "/correspondence/cassiodorus/faustus-praetorian/": [
+    "/letters/cassiodorus/1026/",
+    "/letters/cassiodorus/1034/",
+    "/letters/cassiodorus/1035/",
+    "/letters/cassiodorus/2009/",
+    "/letters/cassiodorus/2026/",
+    "/letters/cassiodorus/2030/",
+    "/letters/cassiodorus/2037/",
+    "/letters/cassiodorus/2038/",
+    "/letters/cassiodorus/3021/",
+    "/letters/cassiodorus/3047/",
+    "/letters/cassiodorus/3051/"
+  ],
+  "/correspondence/cassiodorus/faustus/": [
+    "/letters/cassiodorus/2005/",
+    "/letters/cassiodorus/4036/",
+    "/letters/cassiodorus/4038/",
+    "/letters/cassiodorus/4050/"
+  ],
+  "/correspondence/cassiodorus/festus-patrician-a-man/": [
+    "/letters/cassiodorus/1039/",
+    "/letters/cassiodorus/2022/",
+    "/letters/cassiodorus/3010/"
+  ],
+  "/correspondence/cassiodorus/gemellus-a/": [
+    "/letters/cassiodorus/3016/",
+    "/letters/cassiodorus/3018/",
+    "/letters/cassiodorus/3032/",
+    "/letters/cassiodorus/3041/",
+    "/letters/cassiodorus/4019/",
+    "/letters/cassiodorus/4021/"
+  ],
+  "/correspondence/cassiodorus/honorati-landowners-defenders-and-curials-of-city-of-tridentum-trento/": [
+    "/letters/cassiodorus/8029/",
+    "/letters/cassiodorus/2017/",
+    "/letters/cassiodorus/3009/",
+    "/letters/cassiodorus/3044/",
+    "/letters/cassiodorus/3049/",
+    "/letters/cassiodorus/4008/",
+    "/letters/cassiodorus/5038/"
+  ],
+  "/correspondence/cassiodorus/john/": [
+    "/letters/cassiodorus/11006/",
+    "/letters/cassiodorus/4010/",
+    "/letters/cassiodorus/4041/",
+    "/letters/cassiodorus/5007/"
+  ],
+  "/correspondence/cassiodorus/osuin-a-man/": [
+    "/letters/cassiodorus/9008/",
+    "/letters/cassiodorus/1040/",
+    "/letters/cassiodorus/3026/",
+    "/letters/cassiodorus/4009/"
+  ],
+  "/correspondence/cassiodorus/people-public-edict/": [
+    "/letters/cassiodorus/12028/",
+    "/letters/cassiodorus/2025/",
+    "/letters/cassiodorus/2036/"
+  ],
+  "/correspondence/cassiodorus/provincials-residing-in-gaul/": [
+    "/letters/cassiodorus/3040/",
+    "/letters/cassiodorus/3042/",
+    "/letters/cassiodorus/3050/",
+    "/letters/cassiodorus/7020/",
+    "/letters/cassiodorus/7021/"
+  ],
+  "/correspondence/cassiodorus/rechared-of-visigoths/": [
+    "/letters/cassiodorus/9009/",
+    "/letters/cassiodorus/10031/",
+    "/letters/cassiodorus/1017/",
+    "/letters/cassiodorus/1024/",
+    "/letters/cassiodorus/1028/",
+    "/letters/cassiodorus/2019/",
+    "/letters/cassiodorus/3048/",
+    "/letters/cassiodorus/5026/"
+  ],
+  "/correspondence/cassiodorus/roman-people/": [
+    "/letters/cassiodorus/10014/",
+    "/letters/cassiodorus/10017/",
+    "/letters/cassiodorus/1031/"
+  ],
+  "/correspondence/cassiodorus/senarius-an-man-a-roman-official-at-burgundian-court/": [
+    "/letters/cassiodorus/4003/",
+    "/letters/cassiodorus/4007/",
+    "/letters/cassiodorus/4011/",
+    "/letters/cassiodorus/4013/"
+  ],
+  "/correspondence/cassiodorus/senate-of-tyana/": [
+    "/letters/cassiodorus/1004/",
+    "/letters/cassiodorus/1013/",
+    "/letters/cassiodorus/1030/",
+    "/letters/cassiodorus/1043/",
+    "/letters/cassiodorus/1044/",
+    "/letters/cassiodorus/2003/"
+  ],
+  "/correspondence/cassiodorus/the-senate-of-the-city-of-rome/": [
+    "/letters/cassiodorus/10004/",
+    "/letters/cassiodorus/3006/",
+    "/letters/cassiodorus/4004/",
+    "/letters/cassiodorus/4043/",
+    "/letters/cassiodorus/5004/"
+  ],
+  "/correspondence/cassiodorus/theodahad-vir-sublimis/": [
+    "/letters/cassiodorus/3015/",
+    "/letters/cassiodorus/4039/",
+    "/letters/cassiodorus/5012/"
+  ],
+  "/correspondence/cassiodorus/theodoric-and-theodebert/": [
+    "/letters/cassiodorus/3/",
+    "/letters/cassiodorus/6/",
+    "/letters/cassiodorus/50001/"
+  ],
+  "/correspondence/cyprian/pope-gregory-the-great/": [
+    "/letters/gregory_great/4006/",
+    "/letters/gregory_great/5008/",
+    "/letters/gregory_great/5017/"
+  ],
+  "/correspondence/ennodius-of-pavia/maximus-of-madaura/": [
+    "/letters/ennodius_pavia/3005/",
+    "/letters/ennodius_pavia/7020/",
+    "/letters/ennodius_pavia/7021/",
+    "/letters/ennodius_pavia/7022/",
+    "/letters/ennodius_pavia/7023/"
+  ],
+  "/correspondence/euphronius-of-colonia-armeni/venantius-fortunatus/": [
+    "/letters/venantius_fortunatus/3001/",
+    "/letters/venantius_fortunatus/3002/",
+    "/letters/venantius_fortunatus/3003/"
+  ],
+  "/correspondence/eusebius-archbishop-of-thessalonica/theodoret-of-cyrrhus/": [
+    "/letters/theodoret_cyrrhus/78/",
+    "/letters/theodoret_cyrrhus/82/",
+    "/letters/theodoret_cyrrhus/109/"
+  ],
+  "/correspondence/frankish-clergy/frankish-clergy/": [
+    "/letters/epistulae_merowingici/5/",
+    "/letters/epistulae_merowingici/6/",
+    "/letters/epistulae_merowingici/7/",
+    "/letters/epistulae_merowingici/8/",
+    "/letters/epistulae_merowingici/14/",
+    "/letters/epistulae_merowingici/15/",
+    "/letters/epistulae_merowingici/9/",
+    "/letters/epistulae_merowingici/16/",
+    "/letters/epistulae_merowingici/17/",
+    "/letters/epistulae_merowingici/18/",
+    "/letters/epistulae_merowingici/19/",
+    "/letters/epistulae_merowingici/20/"
+  ],
+  "/correspondence/john/pope-gregory-the-great/": [
+    "/letters/gregory_great/1054/",
+    "/letters/gregory_great/2014/",
+    "/letters/gregory_great/9032/",
+    "/letters/gregory_great/4052/",
+    "/letters/gregory_great/9072/",
+    "/letters/gregory_great/8026/",
+    "/letters/gregory_great/8050/",
+    "/letters/gregory_great/9013/",
+    "/letters/gregory_great/10009/",
+    "/letters/gregory_great/10021/",
+    "/letters/gregory_great/10046/",
+    "/letters/gregory_great/11042/",
+    "/letters/gregory_great/11089/",
+    "/letters/gregory_great/5001/",
+    "/letters/gregory_great/11079/",
+    "/letters/gregory_great/11084/",
+    "/letters/gregory_great/2035/",
+    "/letters/gregory_great/2061/",
+    "/letters/gregory_great/13046/",
+    "/letters/gregory_great/9236/"
+  ],
+  "/correspondence/julian-the-apostate/priscus/": [
+    "/letters/julian_emperor/2/",
+    "/letters/julian_emperor/5/",
+    "/letters/julian_emperor/1/"
+  ],
+  "/correspondence/lombard-court/lombard-court/": [
+    "/letters/epistulae_langobardorum/18/",
+    "/letters/epistulae_langobardorum/17/",
+    "/letters/epistulae_langobardorum/20/",
+    "/letters/epistulae_langobardorum/19/",
+    "/letters/epistulae_langobardorum/21/",
+    "/letters/epistulae_langobardorum/22/",
+    "/letters/epistulae_langobardorum/23/",
+    "/letters/epistulae_langobardorum/24/",
+    "/letters/epistulae_langobardorum/25/"
+  ],
+  "/correspondence/marcus-tullius-cicero/quintus-caecilius-metellus-celer/": [
+    "/letters/cicero_familiares/cic.fam.5.i/",
+    "/letters/cicero_familiares/cic.fam.5.ii/",
+    "/letters/cicero_familiares/cic.fam.5.iv/"
+  ],
+  "/correspondence/paulinus-of-nola/severus-of-aquileia/": [
+    "/letters/paulinus_nola/1/",
+    "/letters/paulinus_nola/5/",
+    "/letters/paulinus_nola/11/",
+    "/letters/paulinus_nola/17/"
+  ],
+  "/correspondence/quintus-aurelius-symmachus/rome-and/": [
+    "/letters/symmachus/3012/",
+    "/letters/symmachus/7043/",
+    "/letters/symmachus/6060/"
+  ],
+  "/correspondence/quintus-aurelius-symmachus/sextus-claudius-petronius-probus/": [
+    "/letters/symmachus/1056/",
+    "/letters/symmachus/1059/",
+    "/letters/symmachus/1060/",
+    "/letters/symmachus/1061/"
+  ],
+  "/correspondence/visigothic-court/visigothic-court/": [
+    "/letters/epistulae_wisigothicae/23/",
+    "/letters/epistulae_wisigothicae/26/",
+    "/letters/epistulae_wisigothicae/7/",
+    "/letters/epistulae_wisigothicae/8/",
+    "/letters/epistulae_wisigothicae/9/",
+    "/letters/epistulae_wisigothicae/10/",
+    "/letters/epistulae_wisigothicae/11/",
+    "/letters/epistulae_wisigothicae/12/",
+    "/letters/epistulae_wisigothicae/13/",
+    "/letters/epistulae_wisigothicae/14/",
+    "/letters/epistulae_wisigothicae/15/",
+    "/letters/epistulae_wisigothicae/16/",
+    "/letters/epistulae_wisigothicae/17/",
+    "/letters/epistulae_wisigothicae/18/",
+    "/letters/epistulae_wisigothicae/25/",
+    "/letters/epistulae_wisigothicae/24/",
+    "/letters/epistulae_wisigothicae/30/"
+  ]
+}

@@ -3,7 +3,25 @@ const fs = require('node:fs');
 const path = require('node:path');
 const redirects = require('../../data/source_maps/integrity_phase1/redirects.json');
 
+const historicalThreads = require('../../data/source_maps/phase2d/historical_threads.json');
+
 const out = path.resolve(__dirname, '../out');
+// Some Phase 1 aliases lead to these threads. Restore their reader links before
+// validating redirect destinations, but prefer a live thread if it returns.
+for (const [oldPath, letters] of Object.entries(historicalThreads)) {
+  const page = path.join(out, oldPath, 'index.html');
+  if (fs.existsSync(page)) continue;
+  const links = letters.map((href) => {
+    const letter = fs.readFileSync(path.join(out, href, 'index.html'), 'utf8');
+    const title = letter.match(/<title>([^<]+)<\/title>/)?.[1];
+    if (!title) throw new Error('Missing exported title for ' + href);
+    const ref = href.split('/').at(-2);
+    return `<li><a href="${href}">${title.replace(/ \| Roman Letters$/, '')} (letter ${ref})</a></li>`;
+  });
+  fs.mkdirSync(path.dirname(page), { recursive: true });
+  fs.writeFileSync(page, `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Revised correspondence | Roman Letters</title></head><body><main><h1>Revised correspondence</h1><p>The letters formerly grouped here have revised attributions. Each link opens the current letter record.</p><ul>${links.join('')}</ul></main></body></html>\n`);
+}
+
 for (const [oldPath, target] of Object.entries(redirects)) {
   const page = path.join(out, oldPath, 'index.html');
   if (!fs.existsSync(path.join(out, target, 'index.html'))) {

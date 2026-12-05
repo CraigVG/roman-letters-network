@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T20:49:34.094Z",
+  "generated": "2026-12-05T23:09:50.113Z",
   "summary": {
-    "total_letters_with_distance": 3371,
+    "total_letters_with_distance": 2970,
     "peak_decade": 450,
     "peak_avg_distance": 1444,
     "trough_decade": 640,
@@ -19,19 +19,19 @@
     },
     {
       "decade": -60,
-      "avg_distance": 1094,
+      "avg_distance": 1014,
       "max_distance": 1981,
-      "letter_count": 152,
-      "unique_city_pairs": 6,
-      "pct_long_distance": 89
+      "letter_count": 138,
+      "unique_city_pairs": 7,
+      "pct_long_distance": 80
     },
     {
       "decade": -50,
-      "avg_distance": 1016,
+      "avg_distance": 995,
       "max_distance": 2431,
-      "letter_count": 540,
+      "letter_count": 528,
       "unique_city_pairs": 43,
-      "pct_long_distance": 92
+      "pct_long_distance": 88
     },
     {
       "decade": 60,
@@ -51,11 +51,11 @@
     },
     {
       "decade": 110,
-      "avg_distance": 57,
-      "max_distance": 1301,
-      "letter_count": 88,
-      "unique_city_pairs": 13,
-      "pct_long_distance": 1
+      "avg_distance": 210,
+      "max_distance": 210,
+      "letter_count": 13,
+      "unique_city_pairs": 5,
+      "pct_long_distance": 0
     },
     {
       "decade": 240,
@@ -70,72 +70,72 @@
       "avg_distance": 711,
       "max_distance": 2316,
       "letter_count": 22,
-      "unique_city_pairs": 13,
+      "unique_city_pairs": 10,
       "pct_long_distance": 86
     },
     {
       "decade": 350,
-      "avg_distance": 1086,
+      "avg_distance": 1116,
       "max_distance": 3008,
-      "letter_count": 97,
-      "unique_city_pairs": 47,
-      "pct_long_distance": 74
+      "letter_count": 87,
+      "unique_city_pairs": 41,
+      "pct_long_distance": 78
     },
     {
       "decade": 360,
-      "avg_distance": 675,
+      "avg_distance": 791,
       "max_distance": 3008,
-      "letter_count": 196,
-      "unique_city_pairs": 70,
-      "pct_long_distance": 43
+      "letter_count": 151,
+      "unique_city_pairs": 62,
+      "pct_long_distance": 53
     },
     {
       "decade": 370,
-      "avg_distance": 970,
+      "avg_distance": 762,
       "max_distance": 2834,
-      "letter_count": 122,
-      "unique_city_pairs": 46,
-      "pct_long_distance": 52
+      "letter_count": 69,
+      "unique_city_pairs": 28,
+      "pct_long_distance": 48
     },
     {
       "decade": 380,
-      "avg_distance": 1040,
-      "max_distance": 2502,
-      "letter_count": 180,
-      "unique_city_pairs": 43,
-      "pct_long_distance": 50
+      "avg_distance": 1069,
+      "max_distance": 3412,
+      "letter_count": 144,
+      "unique_city_pairs": 39,
+      "pct_long_distance": 51
     },
     {
       "decade": 390,
-      "avg_distance": 872,
+      "avg_distance": 944,
       "max_distance": 3663,
-      "letter_count": 214,
-      "unique_city_pairs": 88,
-      "pct_long_distance": 59
+      "letter_count": 188,
+      "unique_city_pairs": 84,
+      "pct_long_distance": 62
     },
     {
       "decade": 400,
-      "avg_distance": 916,
+      "avg_distance": 912,
       "max_distance": 3191,
-      "letter_count": 155,
-      "unique_city_pairs": 76,
-      "pct_long_distance": 74
+      "letter_count": 150,
+      "unique_city_pairs": 74,
+      "pct_long_distance": 73
     },
     {
       "decade": 410,
-      "avg_distance": 1282,
+      "avg_distance": 1288,
       "max_distance": 3225,
-      "letter_count": 91,
-      "unique_city_pairs": 57,
-      "pct_long_distance": 85
+      "letter_count": 88,
+      "unique_city_pairs": 54,
+      "pct_long_distance": 84
     },
     {
       "decade": 420,
-      "avg_distance": 702,
+      "avg_distance": 703,
       "max_distance": 3032,
-      "letter_count": 21,
-      "unique_city_pairs": 18,
-      "pct_long_distance": 48
+      "letter_count": 20,
+      "unique_city_pairs": 17,
+      "pct_long_distance": 45
     },
     {
       "decade": 430,
@@ -147,10 +147,10 @@
     },
     {
       "decade": 440,
-      "avg_distance": 777,
+      "avg_distance": 731,
       "max_distance": 3073,
-      "letter_count": 168,
-      "unique_city_pairs": 106,
+      "letter_count": 165,
+      "unique_city_pairs": 96,
       "pct_long_distance": 44
     },
     {
@@ -163,67 +163,67 @@
     },
     {
       "decade": 460,
-      "avg_distance": 845,
+      "avg_distance": 807,
       "max_distance": 2963,
-      "letter_count": 76,
-      "unique_city_pairs": 51,
-      "pct_long_distance": 51
+      "letter_count": 67,
+      "unique_city_pairs": 43,
+      "pct_long_distance": 48
     },
     {
       "decade": 470,
-      "avg_distance": 862,
-      "max_distance": 2160,
-      "letter_count": 15,
-      "unique_city_pairs": 13,
-      "pct_long_distance": 53
+      "avg_distance": 891,
+      "max_distance": 2947,
+      "letter_count": 22,
+      "unique_city_pairs": 19,
+      "pct_long_distance": 59
     },
     {
       "decade": 480,
-      "avg_distance": 782,
-      "max_distance": 2132,
-      "letter_count": 19,
-      "unique_city_pairs": 12,
-      "pct_long_distance": 58
+      "avg_distance": 740,
+      "max_distance": 1953,
+      "letter_count": 17,
+      "unique_city_pairs": 10,
+      "pct_long_distance": 59
     },
     {
       "decade": 490,
-      "avg_distance": 546,
+      "avg_distance": 535,
       "max_distance": 3088,
-      "letter_count": 78,
-      "unique_city_pairs": 53,
-      "pct_long_distance": 21
+      "letter_count": 79,
+      "unique_city_pairs": 54,
+      "pct_long_distance": 23
     },
     {
       "decade": 500,
-      "avg_distance": 442,
+      "avg_distance": 434,
       "max_distance": 3025,
-      "letter_count": 87,
-      "unique_city_pairs": 49,
-      "pct_long_distance": 17
+      "letter_count": 86,
+      "unique_city_pairs": 45,
+      "pct_long_distance": 16
     },
     {
       "decade": 510,
-      "avg_distance": 459,
+      "avg_distance": 479,
       "max_distance": 2144,
-      "letter_count": 142,
-      "unique_city_pairs": 86,
-      "pct_long_distance": 27
+      "letter_count": 137,
+      "unique_city_pairs": 80,
+      "pct_long_distance": 28
     },
     {
       "decade": 520,
-      "avg_distance": 713,
-      "max_distance": 2232,
-      "letter_count": 97,
-      "unique_city_pairs": 48,
-      "pct_long_distance": 47
+      "avg_distance": 268,
+      "max_distance": 454,
+      "letter_count": 9,
+      "unique_city_pairs": 6,
+      "pct_long_distance": 0
     },
     {
       "decade": 530,
-      "avg_distance": 743,
+      "avg_distance": 1004,
       "max_distance": 1995,
-      "letter_count": 9,
-      "unique_city_pairs": 6,
-      "pct_long_distance": 33
+      "letter_count": 6,
+      "unique_city_pairs": 4,
+      "pct_long_distance": 50
     },
     {
       "decade": 540,
@@ -242,14 +242,6 @@
       "pct_long_distance": 100
     },
     {
-      "decade": 560,
-      "avg_distance": 207,
-      "max_distance": 207,
-      "letter_count": 1,
-      "unique_city_pairs": 1,
-      "pct_long_distance": 0
-    },
-    {
       "decade": 570,
       "avg_distance": 94,
       "max_distance": 94,
@@ -259,18 +251,18 @@
     },
     {
       "decade": 580,
-      "avg_distance": 927,
+      "avg_distance": 1223,
       "max_distance": 1995,
-      "letter_count": 13,
-      "unique_city_pairs": 7,
-      "pct_long_distance": 92
+      "letter_count": 8,
+      "unique_city_pairs": 6,
+      "pct_long_distance": 100
     },
     {
       "decade": 590,
-      "avg_distance": 868,
+      "avg_distance": 865,
       "max_distance": 2305,
       "letter_count": 253,
-      "unique_city_pairs": 84,
+      "unique_city_pairs": 86,
       "pct_long_distance": 58
     },
     {
@@ -278,32 +270,32 @@
       "avg_distance": 946,
       "max_distance": 2305,
       "letter_count": 68,
-      "unique_city_pairs": 47,
+      "unique_city_pairs": 46,
       "pct_long_distance": 69
     },
     {
       "decade": 610,
-      "avg_distance": 747,
+      "avg_distance": 1171,
       "max_distance": 2336,
-      "letter_count": 4,
-      "unique_city_pairs": 4,
-      "pct_long_distance": 25
+      "letter_count": 2,
+      "unique_city_pairs": 2,
+      "pct_long_distance": 50
     },
     {
       "decade": 620,
-      "avg_distance": 485,
-      "max_distance": 644,
-      "letter_count": 6,
-      "unique_city_pairs": 6,
-      "pct_long_distance": 17
+      "avg_distance": 453,
+      "max_distance": 453,
+      "letter_count": 5,
+      "unique_city_pairs": 5,
+      "pct_long_distance": 0
     },
     {
       "decade": 630,
-      "avg_distance": 442,
-      "max_distance": 854,
-      "letter_count": 19,
-      "unique_city_pairs": 9,
-      "pct_long_distance": 42
+      "avg_distance": 411,
+      "max_distance": 644,
+      "letter_count": 16,
+      "unique_city_pairs": 7,
+      "pct_long_distance": 38
     },
     {
       "decade": 640,
@@ -339,7 +331,7 @@
     },
     {
       "decade": 730,
-      "avg_distance": 1022,
+      "avg_distance": 1082,
       "max_distance": 2479,
       "letter_count": 7,
       "unique_city_pairs": 6,
@@ -363,61 +355,53 @@
     },
     {
       "decade": 790,
-      "avg_distance": 228,
+      "avg_distance": 227,
       "max_distance": 756,
-      "letter_count": 11,
-      "unique_city_pairs": 4,
-      "pct_long_distance": 36
-    },
-    {
-      "decade": 800,
-      "avg_distance": 0,
-      "max_distance": 0,
-      "letter_count": 1,
-      "unique_city_pairs": 1,
-      "pct_long_distance": 0
+      "letter_count": 6,
+      "unique_city_pairs": 3,
+      "pct_long_distance": 33
     }
   ],
   "wyman_decades": [
     {
       "decade": 380,
-      "avg_distance": 1103,
-      "max_distance": 2502,
-      "letter_count": 165,
-      "unique_city_pairs": 36,
-      "pct_long_distance": 50
+      "avg_distance": 1152,
+      "max_distance": 3412,
+      "letter_count": 129,
+      "unique_city_pairs": 32,
+      "pct_long_distance": 51
     },
     {
       "decade": 390,
-      "avg_distance": 863,
+      "avg_distance": 999,
       "max_distance": 3663,
-      "letter_count": 124,
-      "unique_city_pairs": 52,
-      "pct_long_distance": 56
+      "letter_count": 98,
+      "unique_city_pairs": 48,
+      "pct_long_distance": 61
     },
     {
       "decade": 400,
-      "avg_distance": 721,
+      "avg_distance": 693,
       "max_distance": 3191,
-      "letter_count": 62,
-      "unique_city_pairs": 34,
-      "pct_long_distance": 60
+      "letter_count": 57,
+      "unique_city_pairs": 32,
+      "pct_long_distance": 56
     },
     {
       "decade": 410,
-      "avg_distance": 1406,
+      "avg_distance": 1421,
       "max_distance": 3225,
-      "letter_count": 56,
-      "unique_city_pairs": 41,
-      "pct_long_distance": 75
+      "letter_count": 54,
+      "unique_city_pairs": 39,
+      "pct_long_distance": 74
     },
     {
       "decade": 420,
-      "avg_distance": 503,
+      "avg_distance": 493,
       "max_distance": 1150,
-      "letter_count": 19,
-      "unique_city_pairs": 16,
-      "pct_long_distance": 42
+      "letter_count": 18,
+      "unique_city_pairs": 15,
+      "pct_long_distance": 39
     },
     {
       "decade": 430,
@@ -429,11 +413,11 @@
     },
     {
       "decade": 440,
-      "avg_distance": 1038,
+      "avg_distance": 1023,
       "max_distance": 2133,
-      "letter_count": 18,
-      "unique_city_pairs": 12,
-      "pct_long_distance": 72
+      "letter_count": 20,
+      "unique_city_pairs": 13,
+      "pct_long_distance": 75
     },
     {
       "decade": 450,
@@ -445,59 +429,59 @@
     },
     {
       "decade": 460,
-      "avg_distance": 859,
+      "avg_distance": 822,
       "max_distance": 2963,
-      "letter_count": 74,
-      "unique_city_pairs": 50,
-      "pct_long_distance": 53
+      "letter_count": 65,
+      "unique_city_pairs": 42,
+      "pct_long_distance": 49
     },
     {
       "decade": 470,
-      "avg_distance": 1225,
-      "max_distance": 2160,
-      "letter_count": 9,
-      "unique_city_pairs": 7,
-      "pct_long_distance": 78
+      "avg_distance": 1106,
+      "max_distance": 2947,
+      "letter_count": 16,
+      "unique_city_pairs": 13,
+      "pct_long_distance": 75
     },
     {
       "decade": 480,
-      "avg_distance": 970,
-      "max_distance": 2132,
-      "letter_count": 15,
-      "unique_city_pairs": 10,
-      "pct_long_distance": 73
+      "avg_distance": 887,
+      "max_distance": 1953,
+      "letter_count": 14,
+      "unique_city_pairs": 9,
+      "pct_long_distance": 71
     },
     {
       "decade": 490,
-      "avg_distance": 552,
+      "avg_distance": 535,
       "max_distance": 3088,
-      "letter_count": 77,
-      "unique_city_pairs": 52,
-      "pct_long_distance": 21
+      "letter_count": 79,
+      "unique_city_pairs": 54,
+      "pct_long_distance": 23
     },
     {
       "decade": 500,
-      "avg_distance": 444,
+      "avg_distance": 434,
       "max_distance": 3025,
       "letter_count": 85,
-      "unique_city_pairs": 47,
-      "pct_long_distance": 18
+      "unique_city_pairs": 44,
+      "pct_long_distance": 16
     },
     {
       "decade": 510,
-      "avg_distance": 586,
+      "avg_distance": 613,
       "max_distance": 2144,
       "letter_count": 77,
-      "unique_city_pairs": 42,
-      "pct_long_distance": 32
+      "unique_city_pairs": 39,
+      "pct_long_distance": 34
     },
     {
       "decade": 520,
-      "avg_distance": 711,
-      "max_distance": 2232,
-      "letter_count": 94,
-      "unique_city_pairs": 45,
-      "pct_long_distance": 46
+      "avg_distance": 268,
+      "max_distance": 454,
+      "letter_count": 9,
+      "unique_city_pairs": 6,
+      "pct_long_distance": 0
     },
     {
       "decade": 530,
@@ -517,18 +501,18 @@
     },
     {
       "decade": 590,
-      "avg_distance": 876,
+      "avg_distance": 873,
       "max_distance": 2305,
       "letter_count": 245,
-      "unique_city_pairs": 78,
-      "pct_long_distance": 60
+      "unique_city_pairs": 80,
+      "pct_long_distance": 59
     },
     {
       "decade": 600,
       "avg_distance": 962,
       "max_distance": 2305,
       "letter_count": 64,
-      "unique_city_pairs": 44,
+      "unique_city_pairs": 43,
       "pct_long_distance": 70
     },
     {

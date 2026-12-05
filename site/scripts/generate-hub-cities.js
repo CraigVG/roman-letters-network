@@ -59,6 +59,7 @@ function findCity(lat, lon) {
 // ── Load letters from DB ──────────────────────────────────────────────────────
 
 const db = new Database(DB_PATH, { readonly: true });
+require('./reviewed-endpoints').registerReviewedEndpoints(db);
 
 const rows = db.prepare(`
   SELECT
@@ -68,8 +69,8 @@ const rows = db.prepare(`
     COALESCE(l.dest_lat, rp.lat)   AS r_lat,
     COALESCE(l.dest_lon, rp.lon)   AS r_lon
   FROM letters l
-  LEFT JOIN authors sp ON l.sender_id    = sp.id
-  LEFT JOIN authors rp ON l.recipient_id = rp.id
+  LEFT JOIN authors sp ON l.sender_id    = sp.id AND NOT reviewed_endpoint(l.id, 'origin')
+  LEFT JOIN authors rp ON l.recipient_id = rp.id AND NOT reviewed_endpoint(l.id, 'dest')
   WHERE l.year_approx IS NOT NULL
 `).all();
 
