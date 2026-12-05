@@ -269,6 +269,10 @@ def ensure_collection_and_author(conn):
 def scrape_libanius(conn):
     cursor = conn.cursor()
 
+    if cursor.execute("SELECT 1 FROM letters WHERE ref_id='libanius.foerster.ep.1'").fetchone():
+        print("Duncombe witnesses are already incorporated in the audited Förster corpus.")
+        return 0
+
     author_id = ensure_collection_and_author(conn)
 
     # Check existing

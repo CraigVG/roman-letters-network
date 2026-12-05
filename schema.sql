@@ -19,6 +19,8 @@ CREATE TABLE IF NOT EXISTS letters (
     collection TEXT NOT NULL,       -- e.g. 'sidonius_apollinaris', 'gregory_great'
     book INTEGER,                   -- book number within collection
     letter_number INTEGER,          -- letter number within book
+    route_slug TEXT,                -- edition-specific public URL segment
+    addressed_to TEXT,              -- printed addressee independent of a person identification
     ref_id TEXT UNIQUE,             -- canonical reference e.g. 'sidonius.ep.1.1'
     sender_id INTEGER REFERENCES authors(id),
     recipient_id INTEGER REFERENCES authors(id),
