@@ -29,6 +29,11 @@ HEDGING_PATTERNS = [
 ]
 HEDGING_RE = [re.compile(p, re.IGNORECASE) for p in HEDGING_PATTERNS]
 
+# Editorial notes can cite individual variant readings with their English gloss.
+# Keep unglossed words, Greek phrases and Greek in the running English visible to the check.
+GREEK_WORD = r'[\u0370-\u03FF\u1F00-\u1FFF]+'
+GLOSSED_LEMMA = re.compile(rf'(?<!\S){GREEK_WORD},\s*“[A-Za-z]+(?:[ -][A-Za-z]+)*[,.;:]?”')
+
 # Header pattern
 HEADER_RE = re.compile(r'^From:.*?\n', re.MULTILINE)
 
@@ -81,7 +86,8 @@ def validate_translation(modern_english, latin_text, english_text, sender_name, 
 
     # 6. Untranslated Greek detection
     greek_pattern = re.compile(r'[\u0370-\u03FF\u1F00-\u1FFF]{3,}')
-    greek_matches = greek_pattern.findall(text)
+    prose = re.sub(r'\[[^\[\]\n]*\]', lambda note: GLOSSED_LEMMA.sub('', note.group()), text)
+    greek_matches = greek_pattern.findall(prose)
     if len(greek_matches) >= 2:
         issues.append(('ERROR', f'Contains untranslated Greek ({len(greek_matches)} passages)'))
 

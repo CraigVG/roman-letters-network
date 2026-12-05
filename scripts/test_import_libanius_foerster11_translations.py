@@ -10,11 +10,23 @@ from contextlib import closing
 from pathlib import Path
 
 from import_libanius_foerster11_translations import INPUT, ROOT, apply
+from scholarly_validate import validate_translation
 
 BASE = "c29481c76c4d5732114af9a07b689000bf9bce2d"
 
 
 class ImportTest(unittest.TestCase):
+    def test_glossed_greek_variants(self):
+        original = next(r["english"] for r in map(json.loads, INPUT.read_text().splitlines())
+                        if r["foerster_no"] == 1525)
+        def errors(text):
+            return [issue for severity, issue in validate_translation(text, "", "", "", "")
+                    if severity == "ERROR"]
+        self.assertEqual(errors(original), [])
+        for text in (original+" σπουδάς σπονδάς", "[untranslated σπουδάς σπονδάς]",
+                     'σπουδάς, “exertions,” and σπονδάς, “treaty”'):
+            self.assertTrue(errors(text))
+
     def test_import_and_replay(self):
         records = [json.loads(line) for line in INPUT.read_text().splitlines()]
         with tempfile.TemporaryDirectory(dir=ROOT) as folder:
