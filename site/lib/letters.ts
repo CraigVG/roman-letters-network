@@ -58,6 +58,7 @@ export interface LetterFull {
   source_url: string | null;
   scan_url: string | null;
   translation_source: string | null;
+  translation_url: string | null;
 }
 
 export interface CollectionInfo {
@@ -81,6 +82,8 @@ export function getLetterHref(letter: LetterRouteFields): string {
 
 export function getLetterDisplayNumber(letter: LetterRouteFields): string {
   const routeSegment = getLetterRouteSegment(letter);
+  if (routeSegment.startsWith("capo")) return "Capo " + routeSegment.slice(4);
+  if (routeSegment.startsWith("zambicari-2-")) return "Zambicari II." + routeSegment.slice('zambicari-2-'.length);
   if (letter.book != null && routeSegment !== String(letter.letter_number)) {
     return `${letter.book}.${letter.letter_number}`;
   }
@@ -103,8 +106,9 @@ export function getAllLetterParams(): LetterParam[] {
        SELECT
          l.collection,
          l.letter_number,
-         l.ref_id,
+         l.ref_id, l.route_slug,
          CASE
+           WHEN l.route_slug IS NOT NULL THEN l.route_slug
            WHEN d.route_count > 1 AND l.ref_id IS NOT NULL AND trim(l.ref_id) != ''
              THEN l.ref_id
            ELSE CAST(l.letter_number AS TEXT)
@@ -118,6 +122,7 @@ export function getAllLetterParams(): LetterParam[] {
       collection: string;
       letter_number: number;
       ref_id: string | null;
+      route_slug: string | null;
       route_key: string;
     }[];
 
@@ -130,6 +135,7 @@ export function getAllLetterParams(): LetterParam[] {
     params.set(`${canonical.collection}/${canonical.number}`, canonical);
 
     // Preserve legacy numeric static pages for old links and search results.
+    if (row.route_slug) continue;
     const legacy = {
       collection: row.collection,
       number: String(row.letter_number),
@@ -149,7 +155,7 @@ export function getLetterByCollectionAndNumber(
   const isNumericIdentifier = /^\d+$/.test(identifier);
   const predicate = isNumericIdentifier
     ? 'l.collection = ? AND l.letter_number = ?'
-    : 'l.collection = ? AND l.ref_id = ?';
+    : 'l.collection = ? AND (l.route_slug = ? OR l.ref_id = ?)';
 
   return db
     .prepare(
@@ -161,13 +167,14 @@ export function getLetterByCollectionAndNumber(
        SELECT
          l.*,
          CASE
+           WHEN l.route_slug IS NOT NULL THEN l.route_slug
            WHEN d.route_count > 1 AND l.ref_id IS NOT NULL AND trim(l.ref_id) != ''
              THEN l.ref_id
            ELSE CAST(l.letter_number AS TEXT)
          END AS route_key,
          s.name   AS sender_name,
          s.name_latin AS sender_name_latin,
-         r.name   AS recipient_name,
+         COALESCE(l.addressed_to, r.name) AS recipient_name,
          r.name_latin AS recipient_name_latin
        FROM letters l
        JOIN duplicate_numbers d
@@ -178,7 +185,7 @@ export function getLetterByCollectionAndNumber(
        ORDER BY l.book IS NULL, l.book, l.letter_number, l.id
        LIMIT 1`,
     )
-    .get(collection, isNumericIdentifier ? Number(identifier) : identifier) as
+    .get(collection, ...(isNumericIdentifier ? [Number(identifier)] : [identifier, identifier])) as
     | LetterFull
     | undefined;
 }
@@ -195,13 +202,14 @@ export function getLettersByCollection(collection: string): LetterSummary[] {
        SELECT
          l.id, l.collection, l.letter_number, l.book, l.ref_id,
          CASE
+           WHEN l.route_slug IS NOT NULL THEN l.route_slug
            WHEN d.route_count > 1 AND l.ref_id IS NOT NULL AND trim(l.ref_id) != ''
              THEN l.ref_id
            ELSE CAST(l.letter_number AS TEXT)
          END AS route_key,
          l.year_approx, l.quick_summary,
          s.name AS sender_name,
-         r.name AS recipient_name
+         COALESCE(l.addressed_to, r.name) AS recipient_name
        FROM letters l
        JOIN duplicate_numbers d
          ON d.collection = l.collection AND d.letter_number = l.letter_number
@@ -236,13 +244,14 @@ export function getAllLetters(): LetterSummary[] {
        SELECT
          l.id, l.collection, l.letter_number, l.book, l.ref_id,
          CASE
+           WHEN l.route_slug IS NOT NULL THEN l.route_slug
            WHEN d.route_count > 1 AND l.ref_id IS NOT NULL AND trim(l.ref_id) != ''
              THEN l.ref_id
            ELSE CAST(l.letter_number AS TEXT)
          END AS route_key,
          l.year_approx, l.quick_summary,
          s.name AS sender_name,
-         r.name AS recipient_name
+         COALESCE(l.addressed_to, r.name) AS recipient_name
        FROM letters l
        JOIN duplicate_numbers d
          ON d.collection = l.collection AND d.letter_number = l.letter_number
@@ -306,9 +315,9 @@ export function getRelatedLetters(
 
   if (recipientId) {
     parts.push(
-      `SELECT l.id, l.collection, l.letter_number, l.book, l.ref_id,
+      `SELECT l.id, l.collection, l.letter_number, l.book, l.ref_id, l.route_slug,
               l.year_approx, l.quick_summary,
-              s.name AS sender_name, r.name AS recipient_name,
+              s.name AS sender_name, COALESCE(l.addressed_to, r.name) AS recipient_name,
               1 AS priority
        FROM letters l
        LEFT JOIN authors s ON s.id = l.sender_id
@@ -320,9 +329,9 @@ export function getRelatedLetters(
 
   if (yearApprox) {
     parts.push(
-      `SELECT l.id, l.collection, l.letter_number, l.book, l.ref_id,
+      `SELECT l.id, l.collection, l.letter_number, l.book, l.ref_id, l.route_slug,
               l.year_approx, l.quick_summary,
-              s.name AS sender_name, r.name AS recipient_name,
+              s.name AS sender_name, COALESCE(l.addressed_to, r.name) AS recipient_name,
               2 AS priority
        FROM letters l
        LEFT JOIN authors s ON s.id = l.sender_id
@@ -344,6 +353,7 @@ export function getRelatedLetters(
     )
     SELECT id, collection, letter_number, book, ref_id,
            CASE
+             WHEN route_slug IS NOT NULL THEN route_slug
              WHEN route_count > 1 AND ref_id IS NOT NULL AND trim(ref_id) != ''
                THEN ref_id
              ELSE CAST(letter_number AS TEXT)

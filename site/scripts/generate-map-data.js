@@ -34,6 +34,7 @@ const letters = db.prepare(`
     l.collection,
     l.letter_number,
     CASE
+      WHEN l.route_slug IS NOT NULL THEN l.route_slug
       WHEN d.route_count > 1 AND l.ref_id IS NOT NULL AND trim(l.ref_id) != ''
         THEN l.ref_id
       ELSE CAST(l.letter_number AS TEXT)
@@ -45,7 +46,7 @@ const letters = db.prepare(`
     COALESCE(l.origin_lat, s.lat) AS s_lat,
     COALESCE(l.origin_lon, s.lon) AS s_lon,
     s.role   AS sender_role,
-    r.name   AS recipient_name,
+    COALESCE(l.addressed_to, r.name) AS recipient_name,
     COALESCE(l.dest_lat, r.lat) AS r_lat,
     COALESCE(l.dest_lon, r.lon) AS r_lon,
     r.role   AS recipient_role

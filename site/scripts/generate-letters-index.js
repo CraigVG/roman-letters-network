@@ -93,17 +93,18 @@ const lettersRows = db
     )
     SELECT l.id, l.collection, l.letter_number,
            CASE
+             WHEN l.route_slug IS NOT NULL THEN l.route_slug
              WHEN d.route_count > 1 AND l.ref_id IS NOT NULL AND trim(l.ref_id) != ''
                THEN l.ref_id
              ELSE CAST(l.letter_number AS TEXT)
            END AS route_key,
            l.year_approx,
-           a1.name as sender_name, a2.name as recipient_name,
+           a1.name as sender_name, COALESCE(l.addressed_to, a2.name) as recipient_name,
            l.topics, substr(l.quick_summary, 1, 120) as summary,
            l.distance_km,
            CASE WHEN l.modern_english IS NOT NULL
                 AND (l.english_text IS NULL OR l.english_text = '')
-                AND coalesce(l.translation_source, '') NOT IN (${existingTranslationSqlList})
+                AND coalesce(l.translation_source, '') NOT IN ('roman_letters_project', ${existingTranslationSqlList})
            THEN 1 ELSE 0 END as first_english
     FROM letters l
     JOIN duplicate_numbers d
@@ -146,12 +147,13 @@ const featuredRows = db
     )
     SELECT l.id, l.collection, l.letter_number,
            CASE
+             WHEN l.route_slug IS NOT NULL THEN l.route_slug
              WHEN d.route_count > 1 AND l.ref_id IS NOT NULL AND trim(l.ref_id) != ''
                THEN l.ref_id
              ELSE CAST(l.letter_number AS TEXT)
            END AS route_key,
            l.year_approx,
-           a1.name as sender_name, a2.name as recipient_name,
+           a1.name as sender_name, COALESCE(l.addressed_to, a2.name) as recipient_name,
            l.quick_summary, substr(l.interesting_note, 1, 250) as note,
            l.topics
     FROM letters l
@@ -337,7 +339,7 @@ function countPathway(filters) {
   if (filters.firstEnglish) {
     conditions.push(`l.modern_english IS NOT NULL`);
     conditions.push(`(l.english_text IS NULL OR l.english_text = '')`);
-    conditions.push(`coalesce(l.translation_source, '') NOT IN (${existingTranslationSqlList})`);
+    conditions.push(`coalesce(l.translation_source, '') NOT IN ('roman_letters_project', ${existingTranslationSqlList})`);
   }
 
   const where = conditions.length > 0 ? `WHERE ${conditions.join(' AND ')}` : '';

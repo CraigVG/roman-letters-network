@@ -12,6 +12,7 @@ interface VersionTabsProps {
   english: string | null;
   latin: string | null;
   translationSource: string | null;
+  translationUrl?: string | null;
   sourceUrl?: string | null;
 }
 
@@ -75,6 +76,7 @@ export function VersionTabs({
   english,
   latin,
   translationSource,
+  translationUrl,
   sourceUrl,
 }: VersionTabsProps) {
   const { scholarlyMode } = useScholarlyMode();
@@ -91,14 +93,16 @@ export function VersionTabs({
     translationSource != null && SCHOLARLY_SOURCES.has(translationSource);
   const hideModern = mounted && scholarlyMode && !isScholarlyTranslation;
 
+  const duncombe = translationUrl?.includes("libanius_02_16_letters_to_julian");
+  const earlierProject = translationSource === "modern_libanius_retranslated_v1" && !duncombe;
   const tabs: { key: TranslationKey; label: string }[] = [
     { key: 'modern', label: isScholarlyTranslation ? 'English Translation' : 'Modern English' },
-    { key: 'english', label: isScholarlyTranslation ? 'Published English' : '19th-Century Translation' },
+    { key: 'english', label: duncombe ? 'Duncombe (1784)' : earlierProject ? 'Earlier project translation' : isScholarlyTranslation ? 'Published English' : '19th-Century Translation' },
   ];
 
   const availableTabs = tabs.filter((tab) => {
     if (tab.key === 'modern') return !hideModern && !!modernEnglish;
-    if (tab.key === 'english') return !!english;
+    if (tab.key === 'english') return !!english && !(hideModern && earlierProject);
     return false;
   });
 
@@ -204,6 +208,10 @@ export function VersionTabs({
             </p>
           </div>
         )
+      )}
+
+      {active === 'english' && duncombe && translationUrl && (
+        <a href={translationUrl} className="text-theme-accent hover:underline">John Duncombe, 1784 · published text and notes</a>
       )}
 
       {!showOriginalFirst && (

@@ -248,6 +248,7 @@ export default async function LetterPage({ params }: Props) {
           latin={letter.latin_text}
           sourceUrl={sourceUrl}
           translationSource={letter.translation_source}
+          translationUrl={letter.translation_url}
         />
       </section>
 

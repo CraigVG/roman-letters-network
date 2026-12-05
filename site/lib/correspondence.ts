@@ -93,13 +93,14 @@ export function getThread(
        SELECT
          l.id, l.collection, l.letter_number, l.book, l.ref_id,
          CASE
+           WHEN l.route_slug IS NOT NULL THEN l.route_slug
            WHEN d.route_count > 1 AND l.ref_id IS NOT NULL AND trim(l.ref_id) != ''
              THEN l.ref_id
            ELSE CAST(l.letter_number AS TEXT)
          END AS route_key,
          l.year_approx, l.quick_summary, l.english_text, l.modern_english,
          s.name AS sender_name,
-         r.name AS recipient_name
+         COALESCE(l.addressed_to, r.name) AS recipient_name
        FROM letters l
        JOIN duplicate_numbers d
          ON d.collection = l.collection AND d.letter_number = l.letter_number

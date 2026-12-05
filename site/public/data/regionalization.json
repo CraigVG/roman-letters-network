@@ -1,7 +1,7 @@
 {
-  "generated": "2026-06-20T03:56:05.907Z",
+  "generated": "2026-12-05T18:06:12.311Z",
   "summary": {
-    "total_letters_with_distance": 4215,
+    "total_letters_with_distance": 4098,
     "peak_decade": 560,
     "peak_avg_distance": 1570,
     "trough_decade": 640,
@@ -74,67 +74,35 @@
       "pct_long_distance": 87
     },
     {
-      "decade": 310,
-      "avg_distance": 837,
-      "max_distance": 2530,
-      "letter_count": 24,
-      "unique_city_pairs": 9,
-      "pct_long_distance": 38
-    },
-    {
-      "decade": 320,
-      "avg_distance": 1047,
-      "max_distance": 2530,
-      "letter_count": 35,
-      "unique_city_pairs": 15,
-      "pct_long_distance": 43
-    },
-    {
-      "decade": 330,
-      "avg_distance": 704,
-      "max_distance": 2530,
-      "letter_count": 38,
-      "unique_city_pairs": 11,
-      "pct_long_distance": 26
-    },
-    {
-      "decade": 340,
-      "avg_distance": 1082,
-      "max_distance": 3008,
-      "letter_count": 21,
-      "unique_city_pairs": 11,
-      "pct_long_distance": 62
-    },
-    {
       "decade": 350,
-      "avg_distance": 1197,
+      "avg_distance": 1173,
       "max_distance": 3008,
-      "letter_count": 72,
-      "unique_city_pairs": 45,
-      "pct_long_distance": 74
+      "letter_count": 94,
+      "unique_city_pairs": 48,
+      "pct_long_distance": 73
     },
     {
       "decade": 360,
-      "avg_distance": 782,
+      "avg_distance": 801,
       "max_distance": 3336,
-      "letter_count": 196,
-      "unique_city_pairs": 71,
+      "letter_count": 187,
+      "unique_city_pairs": 72,
       "pct_long_distance": 48
     },
     {
       "decade": 370,
-      "avg_distance": 961,
+      "avg_distance": 1001,
       "max_distance": 3336,
-      "letter_count": 150,
-      "unique_city_pairs": 55,
-      "pct_long_distance": 52
+      "letter_count": 144,
+      "unique_city_pairs": 54,
+      "pct_long_distance": 54
     },
     {
       "decade": 380,
-      "avg_distance": 1147,
+      "avg_distance": 1162,
       "max_distance": 2850,
-      "letter_count": 191,
-      "unique_city_pairs": 51,
+      "letter_count": 185,
+      "unique_city_pairs": 46,
       "pct_long_distance": 57
     },
     {

@@ -35,6 +35,7 @@ const SOURCE_LABELS: Record<string, string> = {
   topostext_shuckburgh_repair_v1: 'ToposText / Shuckburgh',
   'Gummere (Loeb Classical Library, 1917-25)': 'Gummere, Loeb Classical Library',
   existing_kalvesmaki_evagrius_2014: 'Kalvesmaki 2014 / TAN-Evagrius',
+  roman_letters_project: 'Roman Letters project, translation from the Greek',
   ai_translated: 'AI-assisted translation from original text',
   seeck_ocr_ia: 'Seeck edition OCR from Internet Archive',
   pg78_ocr: 'Patrologia Graeca 78 OCR',
@@ -64,6 +65,7 @@ function hasTranslation(letter: LetterFull) {
 
 function sourceLooksOcr(letter: LetterFull, sourceUrl: string | null) {
   const source = normalizedSource(letter).toLowerCase();
+  if (source === 'roman_letters_project') return false;
   const url = (sourceUrl ?? '').toLowerCase();
   return (
     source.includes('ocr') ||

@@ -216,6 +216,6 @@ function generateHeroArcs() {
 
 // ─── Main ───────────────────────────────────────────────────────────────────
 
-generateMediterraneanOutline();
+if (!process.argv.includes('--arcs-only')) generateMediterraneanOutline();
 generateHeroArcs();
 console.log('Done.');

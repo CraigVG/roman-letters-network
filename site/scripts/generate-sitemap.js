@@ -89,6 +89,7 @@ function generateLettersSitemap(collection) {
        SELECT
          l.letter_number,
          CASE
+           WHEN l.route_slug IS NOT NULL THEN l.route_slug
            WHEN d.route_count > 1 AND l.ref_id IS NOT NULL AND trim(l.ref_id) != ''
              THEN l.ref_id
            ELSE CAST(l.letter_number AS TEXT)

@@ -29,7 +29,7 @@ function getProjectStats() {
     .get() as { cnt: number };
   const firstEnglish = db
     .prepare(
-      `SELECT COUNT(*) AS cnt FROM letters WHERE modern_english IS NOT NULL AND trim(modern_english) != '' AND (english_text IS NULL OR trim(english_text) = '') AND coalesce(translation_source, '') NOT IN (${scholarlySourcesSqlList()})`,
+      `SELECT COUNT(*) AS cnt FROM letters WHERE modern_english IS NOT NULL AND trim(modern_english) != '' AND (english_text IS NULL OR trim(english_text) = '') AND coalesce(translation_source, '') NOT IN ('roman_letters_project', ${scholarlySourcesSqlList()})`,
     )
     .get() as { cnt: number };
   const withOriginal = db
