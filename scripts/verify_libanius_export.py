@@ -15,6 +15,9 @@ SAMPLE = ("f1", "f2", "f14", "f16", "f37", "f228", "f493", "f689", "f811",
           "f1035", "f1236", "f1314", "f1467", "capo1339", "capo1340", "capo1341")
 
 
+XI_SAMPLE = ("f901", "f1042", "f1053", "f1111", "f1123", "f1156", "f1171", "f1395", "f1502", "f1544")
+
+
 def check():
     aliases = json.loads((PACKET / "old-urls.json").read_text())
     letters = EXPORT / "letters/libanius"
@@ -27,7 +30,10 @@ def check():
             raise ValueError(f"Broken target from {old}")
 
     with closing(sqlite3.connect((ROOT/"data/roman_letters.db").as_uri()+"?mode=ro", uri=True)) as db:
-        for slug in SAMPLE:
+        expected = {str(row[0]) for row in db.execute(
+            "SELECT coalesce(route_slug, letter_number) FROM letters WHERE collection='libanius'")}
+        sample = SAMPLE + tuple(slug for slug in XI_SAMPLE if slug in expected)
+        for slug in sample:
             collection = "isidore_pelusium" if slug.startswith("capo") else "libanius"
             page = (EXPORT/"letters"/collection/slug/"index.html").read_text()
             n, greek, english = db.execute("SELECT letter_number,latin_text,modern_english FROM letters "
@@ -43,13 +49,13 @@ def check():
     listed = {str(r.get("k", r["n"])) for r in index["letters"] if r["c"] == "libanius"}
     sitemap = ElementTree.parse(EXPORT/"sitemap-letters-libanius.xml")
     urls = {loc.text for loc in sitemap.findall(".//{*}loc")}
-    if len(listed) != 1042 or listed & aliases.keys() or not all(
-            f"https://romanletters.org/letters/libanius/{slug}/" in urls for slug in listed):
+    if (listed != expected or listed & aliases.keys() or
+            urls != {f"https://romanletters.org/letters/libanius/{slug}/" for slug in expected}):
         raise ValueError("Browse and sitemap entries do not match canonical Libanius citations")
     if not (EXPORT/"pagefind/pagefind.js").is_file():
         raise ValueError("Missing search index")
     print(f"Verified {len(aliases)} legacy paths, {len(listed)} canonical browse/sitemap entries, "
-          f"and complete Greek and English in {len(SAMPLE)} exported letters.")
+          f"and complete Greek and English in {len(sample)} exported letters.")
 
 
 if __name__ == "__main__":

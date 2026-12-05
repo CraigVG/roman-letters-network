@@ -56,7 +56,7 @@ def fingerprint(row):
     return hashlib.sha256(json.dumps(texts, ensure_ascii=False).encode()).hexdigest()
 
 
-def validate(db):
+def validate(db, already_migrated=False):
     volume_x = list(db.execute("SELECT letter_number, latin_text, modern_english FROM letters "
                                "WHERE collection='libanius' AND letter_number BETWEEN 1 AND 839 "
                                "ORDER BY letter_number"))
@@ -65,6 +65,17 @@ def validate(db):
     for name, count in (("libanius", 1042), ("isidore_pelusium", 1756)):
         actual = db.execute("SELECT count(*) FROM letters WHERE collection=?", (name,)).fetchone()[0]
         catalog = db.execute("SELECT letter_count FROM collections WHERE slug=?", (name,)).fetchone()[0]
+        if already_migrated and name == "libanius":
+            # Later imports can fill XI gaps. Every migrated citation must still exist.
+            numbers = set(range(1, 840)) | {"zambicari-2-3", "zambicari-2-14"}
+            for entry in read_csv("concordance.csv"):
+                numbers.update(int(n) for n in entry["foerster"].split(" | ") if n)
+            numbers.update(json.loads(line)["foerster_no"] for line in
+                           (PACKET / "volume_xi.jsonl").read_text().splitlines())
+            present = {r[0] for r in db.execute("SELECT letter_number FROM letters WHERE collection='libanius'")}
+            if len(numbers) != count or not numbers <= present:
+                raise ValueError("Missing migrated Libanius citations")
+            count = len(present)
         if (actual, catalog) != (count, count):
             raise ValueError(f"{name} count mismatch: {actual}, catalog {catalog}")
     if db.execute("SELECT letter_number FROM letters WHERE collection='libanius' GROUP BY letter_number "
@@ -83,7 +94,7 @@ def validate(db):
 def migrate(db):
     db.row_factory = sqlite3.Row
     if db.execute("SELECT 1 FROM letters WHERE ref_id='libanius.foerster.ep.1'").fetchone():
-        validate(db)
+        validate(db, already_migrated=True)
         return False
 
     rows = {r["id"]: r for r in db.execute("SELECT * FROM letters WHERE collection='libanius'")}

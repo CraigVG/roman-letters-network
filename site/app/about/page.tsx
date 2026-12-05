@@ -526,14 +526,17 @@ export default function AboutPage() {
             AI translation transparency
           </h2>
           <p className="text-theme-text leading-relaxed mt-3">
-            Modern English translations were produced using Claude (Anthropic),
+            Most modern English translations were produced using Claude (Anthropic),
             working from either the Latin/Greek original or an existing
             19th-century English version. Translation work was guided by two
             internal documents: a translation guide covering late antique
             epistolary conventions, rhetorical register, and how to handle common
             formulaic phrases; and a modern voice guide specifying tone,
             vocabulary level, and how to avoid archaism while remaining faithful
-            to the original.
+            to the original. For 504 letters from Förster’s volume XI of Libanius,
+            Gemini 4 Neon translated the Greek digitized by Eulogikon, Gemini 4
+            Carbon revised the English, and OpenAI Codex audited the translations
+            in two rounds. Each letter links to the Greek text and its printed page.
           </p>
           <p className="text-theme-text leading-relaxed mt-3">
             AI-generated translations are clearly marked in the interface. They
@@ -615,7 +618,7 @@ export default function AboutPage() {
                 className="text-theme-accent hover:underline"
               >
                 Claude (Anthropic)
-              </a>
+              </a> and Gemini (Google)
             </li>
             )}
           </ul>
