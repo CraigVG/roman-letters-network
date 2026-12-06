@@ -219,7 +219,13 @@ export function getLettersByCollection(collection: string): LetterSummary[] {
        LEFT JOIN authors s ON s.id = l.sender_id
        LEFT JOIN authors r ON r.id = l.recipient_id
        WHERE l.collection = ?
-       ORDER BY l.book, l.letter_number`,
+       -- Innocent's PL 20 references give the edition order. Keep its earlier
+       -- Avellana block first and its permanent numeric routes independent.
+       ORDER BY l.book,
+         CASE WHEN l.ref_id GLOB 'innocent_i.ep.pl20.[0-9]*' THEN 1 ELSE 0 END,
+         CASE WHEN l.ref_id GLOB 'innocent_i.ep.pl20.[0-9]*'
+           THEN CAST(substr(l.ref_id, length('innocent_i.ep.pl20.') + 1) AS INTEGER)
+           ELSE l.letter_number END, l.letter_number`,
     )
     .all(collection) as LetterSummary[];
 }

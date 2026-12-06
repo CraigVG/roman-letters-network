@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T11:15:30.571Z",
+  "generated": "2026-12-06T11:23:20.027Z",
   "summary": {
-    "total_letters_with_distance": 2970,
+    "total_letters_with_distance": 2971,
     "peak_decade": 450,
     "peak_avg_distance": 1444,
     "trough_decade": 640,
@@ -123,9 +123,9 @@
     },
     {
       "decade": 410,
-      "avg_distance": 1288,
+      "avg_distance": 1280,
       "max_distance": 3225,
-      "letter_count": 88,
+      "letter_count": 89,
       "unique_city_pairs": 54,
       "pct_long_distance": 84
     },
@@ -389,11 +389,11 @@
     },
     {
       "decade": 410,
-      "avg_distance": 1421,
+      "avg_distance": 1406,
       "max_distance": 3225,
-      "letter_count": 54,
+      "letter_count": 55,
       "unique_city_pairs": 39,
-      "pct_long_distance": 74
+      "pct_long_distance": 75
     },
     {
       "decade": 420,
