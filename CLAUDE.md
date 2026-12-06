@@ -197,11 +197,6 @@ cd site && npm run dev
 cd site
 NODE_OPTIONS='--max-old-space-size=8192' npm run build
 
-# Deploy to romanletters.org (primary)
-rsync -avz --delete site/out/ cvg-primary:/var/www/lateromanletters.org/public_html/
-
-# Deploy to scholarly.romanletters.org (scholarly subdomain)
-rsync -avz --delete site/out/ cvg-primary:/var/www/scholarly.romanletters.org/public_html/
 ```
 
 **Server**: `cvg-primary` (SSH alias, production server)
@@ -211,6 +206,18 @@ rsync -avz --delete site/out/ cvg-primary:/var/www/scholarly.romanletters.org/pu
 **Note**: Directory name `lateromanletters.org` is a legacy artifact — the domain is `romanletters.org`.
 
 The SQLite DB is read-only at build time. No runtime database needed. The `deploy.sh` and `Dockerfile` are outdated — use rsync.
+
+### Production publication and backup retention
+
+1. Before publishing, take and verify one full backup of each live root against the previous export manifest. Use the release lock on `cvg-primary` at `/tmp/romanletters-static-release.lock` and the sibling name `public_html.bak-wave<N>[-<addendum>]-<base-sha>`.
+2. Publish the staged export to both roots with rsync under the same lock. Verify both file manifests and compare sample HTTPS reader bytes with the export on both domains. Save the successful checks, backup paths and prior manifest in the wave’s `deployment.json` as in wave 32.
+3. Finish **every successful deployment** from the repository root with the following command. Set `receipt` to that release’s actual receipt path. The helper keeps the newest two verified backups per site in receipt order, including the just-created copy. It rechecks both live sites, lists every candidate and its allocated size, prunes older receipt-backed directories under the release lock, and reports the remaining free space.
+
+```bash
+python3 scripts/prune_deploy_backups.py "$receipt" --apply
+```
+
+Omit `--apply` for a read-only inventory. To execute exactly a previously printed plan, pass its token with `--expect-plan`. An unfamiliar backup, a changed live reader, or a superseded receipt stops cleanup for inspection. A failed deployment keeps its backups.
 
 ## Important Rules
 
@@ -320,10 +327,9 @@ sqlite3 data/roman_letters.db "SELECT COUNT(*) FROM letters WHERE modern_english
 # Build
 cd site && NODE_OPTIONS='--max-old-space-size=8192' npm run build
 
-# Deploy
-rsync -avz --delete site/out/ cvg-primary:/var/www/lateromanletters.org/public_html/
-rsync -avz --delete site/out/ cvg-primary:/var/www/scholarly.romanletters.org/public_html/
 ```
+
+After the build, follow [Production publication and backup retention](#production-publication-and-backup-retention) through the final retention check.
 
 ## Known Data Issues
 
