@@ -1,0 +1,127 @@
+{
+  "verified_utc": "2026-12-06T05:46:38.551033+00:00",
+  "content_commit": "d5349eb37bfdb0d3fc05862f0ea1fd5e94fe83e8",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32348,
+    "bytes": 1373947099,
+    "sha256": "f21e8d31c697186e87b07bcdecd948dff542bd62e79baaa31b04a8ae2fed12cf"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave9-482882f",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave9-482882f"
+  },
+  "validator": {
+    "errors": 0,
+    "raw_errors": 14,
+    "reviewed_false_positives": 14,
+    "warnings": 4402,
+    "baseline_warnings": 4340
+  },
+  "verified": [
+    "Step 5: 673 queued exceptions, zero untracked and zero headers.",
+    "18121 directory indexes. Verified 93 changed readers, five preserved Goldbacher editions, 69 Latin and 82 English replacements."
+  ],
+  "live": [
+    {
+      "id": 179,
+      "url": "https://romanletters.org/letters/jerome/18/",
+      "sha256": "088936a883a1d448313b10240eb40b700b7b7fdb4b4820ae6176627920f3c481"
+    },
+    {
+      "id": 183,
+      "url": "https://romanletters.org/letters/jerome/22/",
+      "sha256": "0a99f2eb7ecaa419e256c98cb61d367653ab6d246b4ba0c37bad8a17b0df42c4"
+    },
+    {
+      "id": 191,
+      "url": "https://romanletters.org/letters/jerome/30/",
+      "sha256": "3fb2f8644db53157dd52abb26b956db8d0e58df9c4fecd23136dd3fbf51e4653"
+    },
+    {
+      "id": 289,
+      "url": "https://romanletters.org/letters/jerome/147/",
+      "sha256": "19c00d67cfb5d3c78dedef32d4d38fbefd9b5e496303468a077110547af223b9"
+    },
+    {
+      "id": 60,
+      "url": "https://romanletters.org/letters/augustine_hippo/68/",
+      "sha256": "f0b0b7e2e538397c234ce443e84ecf43262e9c85632a0532fb7859a12f2c123b"
+    },
+    {
+      "id": 5995,
+      "url": "https://romanletters.org/letters/innocent_i/3/",
+      "sha256": "91ebfcd40a8b9e5474eabd7fb64da66f8eafd931c908ad99371cbf07e82f40d7"
+    },
+    {
+      "id": 5996,
+      "url": "https://romanletters.org/letters/innocent_i/4/",
+      "sha256": "9443bfaa8eedef30a6e530fba3d2a90b9e7e77a261257eb265d57a710eb34402"
+    },
+    {
+      "id": 37,
+      "url": "https://romanletters.org/letters/augustine_hippo/40/",
+      "sha256": "2772a3019e591e50ffc2f3c70229fa023b0f2ee81733e4e0cb161e0dba459f55"
+    },
+    {
+      "id": 63,
+      "url": "https://romanletters.org/letters/augustine_hippo/72/",
+      "sha256": "5b588fe14d86dac62c90d23432fae245ba60dbe3f3446f1d93dda50b73c9f806"
+    },
+    {
+      "id": 164,
+      "url": "https://romanletters.org/letters/jerome/3/",
+      "sha256": "bbeea4599569144530b7292a28adc6f6d597a12c7ebeec2da238576a62eca3cd"
+    },
+    {
+      "id": 179,
+      "url": "https://scholarly.romanletters.org/letters/jerome/18/",
+      "sha256": "088936a883a1d448313b10240eb40b700b7b7fdb4b4820ae6176627920f3c481"
+    },
+    {
+      "id": 183,
+      "url": "https://scholarly.romanletters.org/letters/jerome/22/",
+      "sha256": "0a99f2eb7ecaa419e256c98cb61d367653ab6d246b4ba0c37bad8a17b0df42c4"
+    },
+    {
+      "id": 191,
+      "url": "https://scholarly.romanletters.org/letters/jerome/30/",
+      "sha256": "3fb2f8644db53157dd52abb26b956db8d0e58df9c4fecd23136dd3fbf51e4653"
+    },
+    {
+      "id": 289,
+      "url": "https://scholarly.romanletters.org/letters/jerome/147/",
+      "sha256": "19c00d67cfb5d3c78dedef32d4d38fbefd9b5e496303468a077110547af223b9"
+    },
+    {
+      "id": 60,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/68/",
+      "sha256": "f0b0b7e2e538397c234ce443e84ecf43262e9c85632a0532fb7859a12f2c123b"
+    },
+    {
+      "id": 5995,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/3/",
+      "sha256": "91ebfcd40a8b9e5474eabd7fb64da66f8eafd931c908ad99371cbf07e82f40d7"
+    },
+    {
+      "id": 5996,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/4/",
+      "sha256": "9443bfaa8eedef30a6e530fba3d2a90b9e7e77a261257eb265d57a710eb34402"
+    },
+    {
+      "id": 37,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/40/",
+      "sha256": "2772a3019e591e50ffc2f3c70229fa023b0f2ee81733e4e0cb161e0dba459f55"
+    },
+    {
+      "id": 63,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/72/",
+      "sha256": "5b588fe14d86dac62c90d23432fae245ba60dbe3f3446f1d93dda50b73c9f806"
+    },
+    {
+      "id": 164,
+      "url": "https://scholarly.romanletters.org/letters/jerome/3/",
+      "sha256": "bbeea4599569144530b7292a28adc6f6d597a12c7ebeec2da238576a62eca3cd"
+    }
+  ]
+}
