@@ -41,13 +41,17 @@ def verify(root, before, live, packet=HERE):
         require(db.execute(stmt).fetchone()[0]==0,'Corpus verification')
     baseline = set(gzip.decompress((HERE.parent/'import_wave2/baseline_paths.txt.gz').read_bytes()).decode().splitlines())
     baseline.update(f'site/out/letters/symmachus/{n}/index.html' for n in range(9068,9087))
-    require(len(baseline)==18140 and baseline=={str(p.relative_to(root)) for p in out.rglob('index.html')},'Route coverage')
+    require(len(baseline)==18140,'Historical route baseline')
+    baseline.update(h.get('extra_baseline_paths', []))
+    require(baseline=={str(p.relative_to(root)) for p in out.rglob('index.html')},'Route coverage')
     urls, texts = {}, {}
     changes = {e['id']:e for e in entries}
     for i in sorted(set(changes)|set(h['excluded'])):
         row, item = rows[i], browse[i]
         require(item['c']==row['collection'] and item['n']==row['letter_number'],f'Browse identity L{i}')
         route = f"/letters/{item['c']}/{item.get('k') or item['n']}/"
+        for key, checksum in h.get('retained_hashes', {}).get(str(i), {}).items():
+            require(digest(row[key])==checksum,f'Retained witness L{i}/{key}')
         if i in changes:
             e = changes[i]
             require(route==e['evidence']['route'] and e[side]['modern_english']==row['modern_english'],f'English L{i}')
