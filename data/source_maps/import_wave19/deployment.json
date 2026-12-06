@@ -1,0 +1,1082 @@
+{
+  "content_commit": "b329b6b0742c52f96610c54775177c0ef48cfbd8",
+  "previous_receipt": "cd5f7ececb983ce60426021fd4276cbf54a78ca5",
+  "verified_utc": "2026-12-06T09:36:41.320059+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32394,
+    "bytes": 1377149426,
+    "sha256": "24a4303eb36f99ed3792b48ecde96cce48fe8900126f84730297f6a92483c1bf"
+  },
+  "prior_manifest": {
+    "files": 32391,
+    "bytes": 1377136494,
+    "sha256": "98ec12ff5dd5fe1fdc2b035465816680946b3d3848b35f9ff1f4a72c599e8427"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave19-d9ffe6a",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave19-d9ffe6a"
+  },
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4390,
+      "REVIEWED FALSE POSITIVES": 14
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4389,
+      "REVIEWED FALSE POSITIVES": 14
+    }
+  },
+  "warning_changes": {
+    "15413": {
+      "before": [
+        [
+          "WARNING",
+          "No sender/recipient names found in translation"
+        ]
+      ],
+      "after": []
+    },
+    "15419": {
+      "before": [],
+      "after": [
+        [
+          "WARNING",
+          "No sender/recipient names found in translation"
+        ]
+      ]
+    },
+    "15427": {
+      "before": [
+        [
+          "WARNING",
+          "No sender/recipient names found in translation"
+        ]
+      ],
+      "after": []
+    }
+  },
+  "audit_verdicts": {
+    "pass": 41,
+    "fix": 1
+  },
+  "held": {},
+  "modern_english_fields": 42,
+  "original_fields": 1,
+  "before_summary": "before: 42 imported readers and 0 exclusions verified; 18140 routes; 673 queued exceptions, zero untracked.",
+  "after_summary": "after: 42 imported readers and 0 exclusions verified; 18140 routes; 673 queued exceptions, zero untracked.",
+  "before_live": [
+    {
+      "id": 15391,
+      "url": "https://romanletters.org/letters/libanius/850/",
+      "status": 200,
+      "sha256": "0ce765d640c7aa02592b6aa86078c90fee2ca3f12b5f2fe5017b5a067d4d5cf8"
+    },
+    {
+      "id": 15392,
+      "url": "https://romanletters.org/letters/libanius/851/",
+      "status": 200,
+      "sha256": "09e2c52ea6ecabd99c2f18483446789d1a1974db219d1795ab97a124affb73a0"
+    },
+    {
+      "id": 15393,
+      "url": "https://romanletters.org/letters/libanius/852/",
+      "status": 200,
+      "sha256": "e6b597903b89717946bb3968997110cc9009d16e3e72acb36544546ef950d5a2"
+    },
+    {
+      "id": 15394,
+      "url": "https://romanletters.org/letters/libanius/853/",
+      "status": 200,
+      "sha256": "dc26700aee86021652dc529189d566888729c9b02cc34595396b9e2f7a8e0590"
+    },
+    {
+      "id": 15395,
+      "url": "https://romanletters.org/letters/libanius/854/",
+      "status": 200,
+      "sha256": "55011ed711efb5bc4435b9de960cb15f3e53111349a95751f74a165c6c8e818f"
+    },
+    {
+      "id": 15396,
+      "url": "https://romanletters.org/letters/libanius/855/",
+      "status": 200,
+      "sha256": "7f224e561a99d9d70862d7fa2c47bb6f7a0876adc1347fc4bc5ebe932a683aca"
+    },
+    {
+      "id": 15398,
+      "url": "https://romanletters.org/letters/libanius/857/",
+      "status": 200,
+      "sha256": "429c715755ecf059ad753b650cfeb52eca4ef0e8bff7f31912e0738f2bf6566b"
+    },
+    {
+      "id": 15400,
+      "url": "https://romanletters.org/letters/libanius/859/",
+      "status": 200,
+      "sha256": "2f1d5f5e5d8b2fac0dccb5db4fcaa01daf194224332f057a89fc5ab5271aa201"
+    },
+    {
+      "id": 15401,
+      "url": "https://romanletters.org/letters/libanius/860/",
+      "status": 200,
+      "sha256": "ae836b3cf0479a6a4bdbb56230c93382355c16e7f1fa56c1f9f8dbb158b60ae0"
+    },
+    {
+      "id": 15402,
+      "url": "https://romanletters.org/letters/libanius/861/",
+      "status": 200,
+      "sha256": "c077be3149ff69d24dca41d51cf1cf7bbb8bce39bbb61a59eecd6b0b1229715d"
+    },
+    {
+      "id": 15403,
+      "url": "https://romanletters.org/letters/libanius/862/",
+      "status": 200,
+      "sha256": "90c6809f4d35cce51f9035cf05396bc78c592a949f627329c60cea31397fd4ad"
+    },
+    {
+      "id": 15404,
+      "url": "https://romanletters.org/letters/libanius/863/",
+      "status": 200,
+      "sha256": "ac020a0a1295607db8ec17e02868858dc36505f48462ced93a148696f337670c"
+    },
+    {
+      "id": 15405,
+      "url": "https://romanletters.org/letters/libanius/864/",
+      "status": 200,
+      "sha256": "3eff8f3eb591fd561dd54312b0606b6ded8fd24482d38a008a90c437a522d986"
+    },
+    {
+      "id": 15406,
+      "url": "https://romanletters.org/letters/libanius/865/",
+      "status": 200,
+      "sha256": "32095e3c58774be84bee26a97dc30c7f0735235479e3e22d32fd6ca82b6bfd5c"
+    },
+    {
+      "id": 15407,
+      "url": "https://romanletters.org/letters/libanius/866/",
+      "status": 200,
+      "sha256": "a2dac9a4e3d0f1977387f0e5731f0719b8d3a0a5411d39653fc91b00231fc75c"
+    },
+    {
+      "id": 15408,
+      "url": "https://romanletters.org/letters/libanius/867/",
+      "status": 200,
+      "sha256": "e2dd20368ec40f4286fc978567f1f67cebcba1993ea68f875c377ca47374a0b6"
+    },
+    {
+      "id": 15409,
+      "url": "https://romanletters.org/letters/libanius/868/",
+      "status": 200,
+      "sha256": "b0b163139ce935674351c6bfb61bbd722e977d810a06e129c5c784732f989dc5"
+    },
+    {
+      "id": 15410,
+      "url": "https://romanletters.org/letters/libanius/869/",
+      "status": 200,
+      "sha256": "5676d30c71a845cba34dc13a2a6b69d7bef8dfb96dc76cce114a33e99bb07320"
+    },
+    {
+      "id": 15411,
+      "url": "https://romanletters.org/letters/libanius/870/",
+      "status": 200,
+      "sha256": "83706324876f6c7e7e0bf6068c6876e725e2673d9bd85a63a6214a3d192808ca"
+    },
+    {
+      "id": 15412,
+      "url": "https://romanletters.org/letters/libanius/871/",
+      "status": 200,
+      "sha256": "a1c4d2349982d15abb7fcbaa6bbb41ec8fbfc97b025db0d4952396028d1eedeb"
+    },
+    {
+      "id": 15413,
+      "url": "https://romanletters.org/letters/libanius/872/",
+      "status": 200,
+      "sha256": "d59fe4f524fff00829dbc5cfbd034bee89f7218340036522fbbcdcec68967e97"
+    },
+    {
+      "id": 15414,
+      "url": "https://romanletters.org/letters/libanius/873/",
+      "status": 200,
+      "sha256": "a62943fa461ce0458cb8d1793a1615b9527ce4fe570064e2be154681fc0b9ca7"
+    },
+    {
+      "id": 15415,
+      "url": "https://romanletters.org/letters/libanius/874/",
+      "status": 200,
+      "sha256": "dcc412bcd001d82ee7094be0746269782c22666fdd09bb3dab9dd8dc31af665a"
+    },
+    {
+      "id": 15417,
+      "url": "https://romanletters.org/letters/libanius/876/",
+      "status": 200,
+      "sha256": "9b152912bd7a5e23687ebbecc4526cbdda03ee197109ae92ffec78b6fab5077c"
+    },
+    {
+      "id": 15418,
+      "url": "https://romanletters.org/letters/libanius/877/",
+      "status": 200,
+      "sha256": "24f20209db1ffca19da39494ab19a691eab101ed9cab5907831201cf6dda9a37"
+    },
+    {
+      "id": 15419,
+      "url": "https://romanletters.org/letters/libanius/878/",
+      "status": 200,
+      "sha256": "f4d8d1e142ee8981d3efd8344650cfbca5b105c1587d89283d64a4536f168aa2"
+    },
+    {
+      "id": 15420,
+      "url": "https://romanletters.org/letters/libanius/879/",
+      "status": 200,
+      "sha256": "2d515c2f2c685e22a6c2a28add474322508ee420d602e2e610cfd769c39df385"
+    },
+    {
+      "id": 15421,
+      "url": "https://romanletters.org/letters/libanius/880/",
+      "status": 200,
+      "sha256": "9b28831cfc48f8e544e6bb46cfba8473fc63d830e4e14f09d0785df4dfa55dc5"
+    },
+    {
+      "id": 15423,
+      "url": "https://romanletters.org/letters/libanius/882/",
+      "status": 200,
+      "sha256": "84ec114662476ae3a8e6b30757210dd8ea9a8a79193e3cf98ebd20c739241326"
+    },
+    {
+      "id": 15424,
+      "url": "https://romanletters.org/letters/libanius/883/",
+      "status": 200,
+      "sha256": "fd2edfd4fe0616f5faeded1bd75a0d7e908c51f186d0117e4cb2e3d3045ad628"
+    },
+    {
+      "id": 15425,
+      "url": "https://romanletters.org/letters/libanius/884/",
+      "status": 200,
+      "sha256": "e2b00b1bfb8cc4999f525df247d14b1e9e34ab85442ef9804c8e5a6fc1a4d8a4"
+    },
+    {
+      "id": 15426,
+      "url": "https://romanletters.org/letters/libanius/885/",
+      "status": 200,
+      "sha256": "31ba3309237ab896cf795bbc4d26d28bed82b55bf865db575cac666d571d5713"
+    },
+    {
+      "id": 15427,
+      "url": "https://romanletters.org/letters/libanius/886/",
+      "status": 200,
+      "sha256": "1375cdd4f07125f82b17543679494682e521f86def71afa08e458d84eaa725e3"
+    },
+    {
+      "id": 15428,
+      "url": "https://romanletters.org/letters/libanius/887/",
+      "status": 200,
+      "sha256": "583b2d4dd54273eb43369df3be138232692ba77473f87aef11fc7084b3872c55"
+    },
+    {
+      "id": 15429,
+      "url": "https://romanletters.org/letters/libanius/888/",
+      "status": 200,
+      "sha256": "66f4662ca9dee6d6c6d3eccfc6a02f4382999f63166dfeba0dcc4ca2705975f0"
+    },
+    {
+      "id": 15430,
+      "url": "https://romanletters.org/letters/libanius/889/",
+      "status": 200,
+      "sha256": "4ea7496f1613fc48928a135d6f0c208e229e0b597b86823d90159d3acf1b7b8b"
+    },
+    {
+      "id": 15432,
+      "url": "https://romanletters.org/letters/libanius/892/",
+      "status": 200,
+      "sha256": "53c3dbe59f309bb10785ed0fae860e44bf39cd43324c02ec5ea6ca0e4a5e6d9b"
+    },
+    {
+      "id": 15435,
+      "url": "https://romanletters.org/letters/libanius/895/",
+      "status": 200,
+      "sha256": "6ace5a5bf064e42cdacf6fea131759e07477c8993c6a4d16888439f64bbf96d1"
+    },
+    {
+      "id": 15436,
+      "url": "https://romanletters.org/letters/libanius/896/",
+      "status": 200,
+      "sha256": "5037c97667c66ccd5a93401fac12afd5bae6ec2062c8278d881e2cc4ee608790"
+    },
+    {
+      "id": 15437,
+      "url": "https://romanletters.org/letters/libanius/897/",
+      "status": 200,
+      "sha256": "c24d0bd574f24ec4b480e6cc622e62397c49e59b85809ff7151031863285bfc4"
+    },
+    {
+      "id": 15438,
+      "url": "https://romanletters.org/letters/libanius/898/",
+      "status": 200,
+      "sha256": "13c0c1865c0c4cd2a21085554f858e6791615072d914f7e620ae6b3b6cf7544c"
+    },
+    {
+      "id": 15439,
+      "url": "https://romanletters.org/letters/libanius/899/",
+      "status": 200,
+      "sha256": "7361902485bf8a367faab815ce94599ca2a7afe1a54f262422406704bcdfe075"
+    },
+    {
+      "id": 15391,
+      "url": "https://scholarly.romanletters.org/letters/libanius/850/",
+      "status": 200,
+      "sha256": "0ce765d640c7aa02592b6aa86078c90fee2ca3f12b5f2fe5017b5a067d4d5cf8"
+    },
+    {
+      "id": 15392,
+      "url": "https://scholarly.romanletters.org/letters/libanius/851/",
+      "status": 200,
+      "sha256": "09e2c52ea6ecabd99c2f18483446789d1a1974db219d1795ab97a124affb73a0"
+    },
+    {
+      "id": 15393,
+      "url": "https://scholarly.romanletters.org/letters/libanius/852/",
+      "status": 200,
+      "sha256": "e6b597903b89717946bb3968997110cc9009d16e3e72acb36544546ef950d5a2"
+    },
+    {
+      "id": 15394,
+      "url": "https://scholarly.romanletters.org/letters/libanius/853/",
+      "status": 200,
+      "sha256": "dc26700aee86021652dc529189d566888729c9b02cc34595396b9e2f7a8e0590"
+    },
+    {
+      "id": 15395,
+      "url": "https://scholarly.romanletters.org/letters/libanius/854/",
+      "status": 200,
+      "sha256": "55011ed711efb5bc4435b9de960cb15f3e53111349a95751f74a165c6c8e818f"
+    },
+    {
+      "id": 15396,
+      "url": "https://scholarly.romanletters.org/letters/libanius/855/",
+      "status": 200,
+      "sha256": "7f224e561a99d9d70862d7fa2c47bb6f7a0876adc1347fc4bc5ebe932a683aca"
+    },
+    {
+      "id": 15398,
+      "url": "https://scholarly.romanletters.org/letters/libanius/857/",
+      "status": 200,
+      "sha256": "429c715755ecf059ad753b650cfeb52eca4ef0e8bff7f31912e0738f2bf6566b"
+    },
+    {
+      "id": 15400,
+      "url": "https://scholarly.romanletters.org/letters/libanius/859/",
+      "status": 200,
+      "sha256": "2f1d5f5e5d8b2fac0dccb5db4fcaa01daf194224332f057a89fc5ab5271aa201"
+    },
+    {
+      "id": 15401,
+      "url": "https://scholarly.romanletters.org/letters/libanius/860/",
+      "status": 200,
+      "sha256": "ae836b3cf0479a6a4bdbb56230c93382355c16e7f1fa56c1f9f8dbb158b60ae0"
+    },
+    {
+      "id": 15402,
+      "url": "https://scholarly.romanletters.org/letters/libanius/861/",
+      "status": 200,
+      "sha256": "c077be3149ff69d24dca41d51cf1cf7bbb8bce39bbb61a59eecd6b0b1229715d"
+    },
+    {
+      "id": 15403,
+      "url": "https://scholarly.romanletters.org/letters/libanius/862/",
+      "status": 200,
+      "sha256": "90c6809f4d35cce51f9035cf05396bc78c592a949f627329c60cea31397fd4ad"
+    },
+    {
+      "id": 15404,
+      "url": "https://scholarly.romanletters.org/letters/libanius/863/",
+      "status": 200,
+      "sha256": "ac020a0a1295607db8ec17e02868858dc36505f48462ced93a148696f337670c"
+    },
+    {
+      "id": 15405,
+      "url": "https://scholarly.romanletters.org/letters/libanius/864/",
+      "status": 200,
+      "sha256": "3eff8f3eb591fd561dd54312b0606b6ded8fd24482d38a008a90c437a522d986"
+    },
+    {
+      "id": 15406,
+      "url": "https://scholarly.romanletters.org/letters/libanius/865/",
+      "status": 200,
+      "sha256": "32095e3c58774be84bee26a97dc30c7f0735235479e3e22d32fd6ca82b6bfd5c"
+    },
+    {
+      "id": 15407,
+      "url": "https://scholarly.romanletters.org/letters/libanius/866/",
+      "status": 200,
+      "sha256": "a2dac9a4e3d0f1977387f0e5731f0719b8d3a0a5411d39653fc91b00231fc75c"
+    },
+    {
+      "id": 15408,
+      "url": "https://scholarly.romanletters.org/letters/libanius/867/",
+      "status": 200,
+      "sha256": "e2dd20368ec40f4286fc978567f1f67cebcba1993ea68f875c377ca47374a0b6"
+    },
+    {
+      "id": 15409,
+      "url": "https://scholarly.romanletters.org/letters/libanius/868/",
+      "status": 200,
+      "sha256": "b0b163139ce935674351c6bfb61bbd722e977d810a06e129c5c784732f989dc5"
+    },
+    {
+      "id": 15410,
+      "url": "https://scholarly.romanletters.org/letters/libanius/869/",
+      "status": 200,
+      "sha256": "5676d30c71a845cba34dc13a2a6b69d7bef8dfb96dc76cce114a33e99bb07320"
+    },
+    {
+      "id": 15411,
+      "url": "https://scholarly.romanletters.org/letters/libanius/870/",
+      "status": 200,
+      "sha256": "83706324876f6c7e7e0bf6068c6876e725e2673d9bd85a63a6214a3d192808ca"
+    },
+    {
+      "id": 15412,
+      "url": "https://scholarly.romanletters.org/letters/libanius/871/",
+      "status": 200,
+      "sha256": "a1c4d2349982d15abb7fcbaa6bbb41ec8fbfc97b025db0d4952396028d1eedeb"
+    },
+    {
+      "id": 15413,
+      "url": "https://scholarly.romanletters.org/letters/libanius/872/",
+      "status": 200,
+      "sha256": "d59fe4f524fff00829dbc5cfbd034bee89f7218340036522fbbcdcec68967e97"
+    },
+    {
+      "id": 15414,
+      "url": "https://scholarly.romanletters.org/letters/libanius/873/",
+      "status": 200,
+      "sha256": "a62943fa461ce0458cb8d1793a1615b9527ce4fe570064e2be154681fc0b9ca7"
+    },
+    {
+      "id": 15415,
+      "url": "https://scholarly.romanletters.org/letters/libanius/874/",
+      "status": 200,
+      "sha256": "dcc412bcd001d82ee7094be0746269782c22666fdd09bb3dab9dd8dc31af665a"
+    },
+    {
+      "id": 15417,
+      "url": "https://scholarly.romanletters.org/letters/libanius/876/",
+      "status": 200,
+      "sha256": "9b152912bd7a5e23687ebbecc4526cbdda03ee197109ae92ffec78b6fab5077c"
+    },
+    {
+      "id": 15418,
+      "url": "https://scholarly.romanletters.org/letters/libanius/877/",
+      "status": 200,
+      "sha256": "24f20209db1ffca19da39494ab19a691eab101ed9cab5907831201cf6dda9a37"
+    },
+    {
+      "id": 15419,
+      "url": "https://scholarly.romanletters.org/letters/libanius/878/",
+      "status": 200,
+      "sha256": "f4d8d1e142ee8981d3efd8344650cfbca5b105c1587d89283d64a4536f168aa2"
+    },
+    {
+      "id": 15420,
+      "url": "https://scholarly.romanletters.org/letters/libanius/879/",
+      "status": 200,
+      "sha256": "2d515c2f2c685e22a6c2a28add474322508ee420d602e2e610cfd769c39df385"
+    },
+    {
+      "id": 15421,
+      "url": "https://scholarly.romanletters.org/letters/libanius/880/",
+      "status": 200,
+      "sha256": "9b28831cfc48f8e544e6bb46cfba8473fc63d830e4e14f09d0785df4dfa55dc5"
+    },
+    {
+      "id": 15423,
+      "url": "https://scholarly.romanletters.org/letters/libanius/882/",
+      "status": 200,
+      "sha256": "84ec114662476ae3a8e6b30757210dd8ea9a8a79193e3cf98ebd20c739241326"
+    },
+    {
+      "id": 15424,
+      "url": "https://scholarly.romanletters.org/letters/libanius/883/",
+      "status": 200,
+      "sha256": "fd2edfd4fe0616f5faeded1bd75a0d7e908c51f186d0117e4cb2e3d3045ad628"
+    },
+    {
+      "id": 15425,
+      "url": "https://scholarly.romanletters.org/letters/libanius/884/",
+      "status": 200,
+      "sha256": "e2b00b1bfb8cc4999f525df247d14b1e9e34ab85442ef9804c8e5a6fc1a4d8a4"
+    },
+    {
+      "id": 15426,
+      "url": "https://scholarly.romanletters.org/letters/libanius/885/",
+      "status": 200,
+      "sha256": "31ba3309237ab896cf795bbc4d26d28bed82b55bf865db575cac666d571d5713"
+    },
+    {
+      "id": 15427,
+      "url": "https://scholarly.romanletters.org/letters/libanius/886/",
+      "status": 200,
+      "sha256": "1375cdd4f07125f82b17543679494682e521f86def71afa08e458d84eaa725e3"
+    },
+    {
+      "id": 15428,
+      "url": "https://scholarly.romanletters.org/letters/libanius/887/",
+      "status": 200,
+      "sha256": "583b2d4dd54273eb43369df3be138232692ba77473f87aef11fc7084b3872c55"
+    },
+    {
+      "id": 15429,
+      "url": "https://scholarly.romanletters.org/letters/libanius/888/",
+      "status": 200,
+      "sha256": "66f4662ca9dee6d6c6d3eccfc6a02f4382999f63166dfeba0dcc4ca2705975f0"
+    },
+    {
+      "id": 15430,
+      "url": "https://scholarly.romanletters.org/letters/libanius/889/",
+      "status": 200,
+      "sha256": "4ea7496f1613fc48928a135d6f0c208e229e0b597b86823d90159d3acf1b7b8b"
+    },
+    {
+      "id": 15432,
+      "url": "https://scholarly.romanletters.org/letters/libanius/892/",
+      "status": 200,
+      "sha256": "53c3dbe59f309bb10785ed0fae860e44bf39cd43324c02ec5ea6ca0e4a5e6d9b"
+    },
+    {
+      "id": 15435,
+      "url": "https://scholarly.romanletters.org/letters/libanius/895/",
+      "status": 200,
+      "sha256": "6ace5a5bf064e42cdacf6fea131759e07477c8993c6a4d16888439f64bbf96d1"
+    },
+    {
+      "id": 15436,
+      "url": "https://scholarly.romanletters.org/letters/libanius/896/",
+      "status": 200,
+      "sha256": "5037c97667c66ccd5a93401fac12afd5bae6ec2062c8278d881e2cc4ee608790"
+    },
+    {
+      "id": 15437,
+      "url": "https://scholarly.romanletters.org/letters/libanius/897/",
+      "status": 200,
+      "sha256": "c24d0bd574f24ec4b480e6cc622e62397c49e59b85809ff7151031863285bfc4"
+    },
+    {
+      "id": 15438,
+      "url": "https://scholarly.romanletters.org/letters/libanius/898/",
+      "status": 200,
+      "sha256": "13c0c1865c0c4cd2a21085554f858e6791615072d914f7e620ae6b3b6cf7544c"
+    },
+    {
+      "id": 15439,
+      "url": "https://scholarly.romanletters.org/letters/libanius/899/",
+      "status": 200,
+      "sha256": "7361902485bf8a367faab815ce94599ca2a7afe1a54f262422406704bcdfe075"
+    }
+  ],
+  "after_live": [
+    {
+      "id": 15391,
+      "url": "https://romanletters.org/letters/libanius/850/",
+      "status": 200,
+      "sha256": "a90eadf5fe182e5b5a2a685d425c4ec5e6ccbb36b564fbd796fd954aef22d771"
+    },
+    {
+      "id": 15392,
+      "url": "https://romanletters.org/letters/libanius/851/",
+      "status": 200,
+      "sha256": "4ba609da3334cb3cc23f84ee581f829a2ec2ca4ad3dd901e520c45133ceb9129"
+    },
+    {
+      "id": 15393,
+      "url": "https://romanletters.org/letters/libanius/852/",
+      "status": 200,
+      "sha256": "d623360a4990e1611bd6251e84f94374b47cb85e99c3777ee2a2719dad2b9e3f"
+    },
+    {
+      "id": 15394,
+      "url": "https://romanletters.org/letters/libanius/853/",
+      "status": 200,
+      "sha256": "9a8cc36e4c494e70c3084f40262621f9c759aaea14cb68deb56693c4879935bd"
+    },
+    {
+      "id": 15395,
+      "url": "https://romanletters.org/letters/libanius/854/",
+      "status": 200,
+      "sha256": "cb29c361e3e06e4196136136e4c0d6d9552985ea0f31409d0ba0d9b567597cba"
+    },
+    {
+      "id": 15396,
+      "url": "https://romanletters.org/letters/libanius/855/",
+      "status": 200,
+      "sha256": "32cd7fb4cc76c560769e7a80ad38f88fe0af6640975ab1c2c8da2f8e16475b0d"
+    },
+    {
+      "id": 15398,
+      "url": "https://romanletters.org/letters/libanius/857/",
+      "status": 200,
+      "sha256": "55249856fd33e0e77fe1ead97e5d351d73a499aea1143ca74e992d48b5bc8fff"
+    },
+    {
+      "id": 15400,
+      "url": "https://romanletters.org/letters/libanius/859/",
+      "status": 200,
+      "sha256": "bd3e9279d0d228aacbdd69fc310aecfb7da8be5406cd05400e13e4851783d7ae"
+    },
+    {
+      "id": 15401,
+      "url": "https://romanletters.org/letters/libanius/860/",
+      "status": 200,
+      "sha256": "f197e32729266cb39801d5b7bb70233c75598626f3b8fab8f2139a18663be71e"
+    },
+    {
+      "id": 15402,
+      "url": "https://romanletters.org/letters/libanius/861/",
+      "status": 200,
+      "sha256": "bc3038e70b6b68515fc82ec7ec1c076f9f8c4a30fd4191efadaed4c47d4633cf"
+    },
+    {
+      "id": 15403,
+      "url": "https://romanletters.org/letters/libanius/862/",
+      "status": 200,
+      "sha256": "a94b27ca584051a42621cfabf51bf0677e0384e20f3292e4727610355f79da01"
+    },
+    {
+      "id": 15404,
+      "url": "https://romanletters.org/letters/libanius/863/",
+      "status": 200,
+      "sha256": "6b6599d23dcadc2f6856b30533a578dfe1826a1047674b593b7273776a96692e"
+    },
+    {
+      "id": 15405,
+      "url": "https://romanletters.org/letters/libanius/864/",
+      "status": 200,
+      "sha256": "1f17d3c4dc8a92bc10bdceb2192d72c6997c1fc9a8e3669bb1481a65c02af918"
+    },
+    {
+      "id": 15406,
+      "url": "https://romanletters.org/letters/libanius/865/",
+      "status": 200,
+      "sha256": "c428e02e9fdcf3ce54188f25ca55a87189d6699f5518cb2e08ffe109c4e76339"
+    },
+    {
+      "id": 15407,
+      "url": "https://romanletters.org/letters/libanius/866/",
+      "status": 200,
+      "sha256": "84385ec3320fc41d30d1174b35d48e98166fec28d2b05f12c621d99903e14487"
+    },
+    {
+      "id": 15408,
+      "url": "https://romanletters.org/letters/libanius/867/",
+      "status": 200,
+      "sha256": "ffd2193fb2378798293976502e85c551d4276d27adf902bb9caef58735656edf"
+    },
+    {
+      "id": 15409,
+      "url": "https://romanletters.org/letters/libanius/868/",
+      "status": 200,
+      "sha256": "e21434f9abc2dc251ea864449358cf3b8c8a9e32493ecbd4132248f96ef4a0ca"
+    },
+    {
+      "id": 15410,
+      "url": "https://romanletters.org/letters/libanius/869/",
+      "status": 200,
+      "sha256": "e04f2711495e4fc90297737b38c4ee54b53350dc2b4c0fca86bd068d41c1ea72"
+    },
+    {
+      "id": 15411,
+      "url": "https://romanletters.org/letters/libanius/870/",
+      "status": 200,
+      "sha256": "73b4f762c23a2a2278f5a3675c0b499383bbe258332ee3605c3b93441a0b036c"
+    },
+    {
+      "id": 15412,
+      "url": "https://romanletters.org/letters/libanius/871/",
+      "status": 200,
+      "sha256": "ec65f05635453595f6adb6eed8bd23caf917bb2857646a2f5ad8371ae212a76b"
+    },
+    {
+      "id": 15413,
+      "url": "https://romanletters.org/letters/libanius/872/",
+      "status": 200,
+      "sha256": "32d7406afa1969775df66dd6c2ebbe5b78e9f1dfc5d409e06abe1fd85b5b7fbf"
+    },
+    {
+      "id": 15414,
+      "url": "https://romanletters.org/letters/libanius/873/",
+      "status": 200,
+      "sha256": "e420518a7bc9faebf7d859bce222af797ceba5917eaa5c497229620ea36653bb"
+    },
+    {
+      "id": 15415,
+      "url": "https://romanletters.org/letters/libanius/874/",
+      "status": 200,
+      "sha256": "0c03a3b9738654a665559eb41bb3c5ecb2cfcd4f201f4d074c7b843a6e2540d8"
+    },
+    {
+      "id": 15417,
+      "url": "https://romanletters.org/letters/libanius/876/",
+      "status": 200,
+      "sha256": "870c86f5770b892ea2c067dfa981063070c675ffc1379c693e7c5e982cba4078"
+    },
+    {
+      "id": 15418,
+      "url": "https://romanletters.org/letters/libanius/877/",
+      "status": 200,
+      "sha256": "340daa62d2d0f25b69a7b6f4cf8ba4e93cd0435044a659d81330a92ce0bb646c"
+    },
+    {
+      "id": 15419,
+      "url": "https://romanletters.org/letters/libanius/878/",
+      "status": 200,
+      "sha256": "65638c2ae1655503a437ea8668d8538605cf9e4d8b4814e8be723590ad615fed"
+    },
+    {
+      "id": 15420,
+      "url": "https://romanletters.org/letters/libanius/879/",
+      "status": 200,
+      "sha256": "d297fd4b52644de04a2797731cd692521a231b8f168731ec10cb45f730aa5923"
+    },
+    {
+      "id": 15421,
+      "url": "https://romanletters.org/letters/libanius/880/",
+      "status": 200,
+      "sha256": "9c7e9f0013dea39ce22bc835cf4e321e7807dd631e267ade31d9221a4f6aa26d"
+    },
+    {
+      "id": 15423,
+      "url": "https://romanletters.org/letters/libanius/882/",
+      "status": 200,
+      "sha256": "492c07849e6b738397876e72491eba14941996277517a10d9d645603995b7e70"
+    },
+    {
+      "id": 15424,
+      "url": "https://romanletters.org/letters/libanius/883/",
+      "status": 200,
+      "sha256": "a3dcabf5f633d42a2653158a7e03a92bea3d029dcffa5e73d1cf00653a292ab3"
+    },
+    {
+      "id": 15425,
+      "url": "https://romanletters.org/letters/libanius/884/",
+      "status": 200,
+      "sha256": "aa4e61009780dc29b46ae478de1b6bbee8eb667dcd57a0e876cf82bd38d9a40b"
+    },
+    {
+      "id": 15426,
+      "url": "https://romanletters.org/letters/libanius/885/",
+      "status": 200,
+      "sha256": "3aaaab93a07b56334eb023f94484bd49376615e603981a9150e0b61a8e00fb84"
+    },
+    {
+      "id": 15427,
+      "url": "https://romanletters.org/letters/libanius/886/",
+      "status": 200,
+      "sha256": "197560af3b1647cdb3528d661b9b368c96b6287252ba56ac11e77ee0a6778a44"
+    },
+    {
+      "id": 15428,
+      "url": "https://romanletters.org/letters/libanius/887/",
+      "status": 200,
+      "sha256": "c1fdcde7e92c29f865c7c4401b6656a885dbf3fdce3a99ef433dfee08c2538fd"
+    },
+    {
+      "id": 15429,
+      "url": "https://romanletters.org/letters/libanius/888/",
+      "status": 200,
+      "sha256": "4b8ee5f6ccacc2432d29eaaad4efe36b72822effd2b74c02ada8d9dc9e62456a"
+    },
+    {
+      "id": 15430,
+      "url": "https://romanletters.org/letters/libanius/889/",
+      "status": 200,
+      "sha256": "31ae08b46b342fd5523585c2ee72e59a7e9045a41e39c3ea6771afe702231da9"
+    },
+    {
+      "id": 15432,
+      "url": "https://romanletters.org/letters/libanius/892/",
+      "status": 200,
+      "sha256": "1c1c8cfa2b21be73feef607c5eb1cc24e385aa000a772b907faf5df86a49b2eb"
+    },
+    {
+      "id": 15435,
+      "url": "https://romanletters.org/letters/libanius/895/",
+      "status": 200,
+      "sha256": "cb48a029e2e11c8ae1496af1e1139f48d3b0260e038612f34344591ad08f1525"
+    },
+    {
+      "id": 15436,
+      "url": "https://romanletters.org/letters/libanius/896/",
+      "status": 200,
+      "sha256": "125cb4e7034ef492180c4f699e0b25365ef2e3923fe90dc205d3476b35d825fd"
+    },
+    {
+      "id": 15437,
+      "url": "https://romanletters.org/letters/libanius/897/",
+      "status": 200,
+      "sha256": "f638d1d120d094752ece24cf93c4c7abbe396b973fdb7483653ac1650b2cc901"
+    },
+    {
+      "id": 15438,
+      "url": "https://romanletters.org/letters/libanius/898/",
+      "status": 200,
+      "sha256": "896d5968892139cfd15e38070747a29d19bc20af1b199cb93c9efaa197ec2e6d"
+    },
+    {
+      "id": 15439,
+      "url": "https://romanletters.org/letters/libanius/899/",
+      "status": 200,
+      "sha256": "a6c73ebbc81f50c0ece6020ef680fd03fe1250be1674c2a200435153afe05b5c"
+    },
+    {
+      "id": 15391,
+      "url": "https://scholarly.romanletters.org/letters/libanius/850/",
+      "status": 200,
+      "sha256": "a90eadf5fe182e5b5a2a685d425c4ec5e6ccbb36b564fbd796fd954aef22d771"
+    },
+    {
+      "id": 15392,
+      "url": "https://scholarly.romanletters.org/letters/libanius/851/",
+      "status": 200,
+      "sha256": "4ba609da3334cb3cc23f84ee581f829a2ec2ca4ad3dd901e520c45133ceb9129"
+    },
+    {
+      "id": 15393,
+      "url": "https://scholarly.romanletters.org/letters/libanius/852/",
+      "status": 200,
+      "sha256": "d623360a4990e1611bd6251e84f94374b47cb85e99c3777ee2a2719dad2b9e3f"
+    },
+    {
+      "id": 15394,
+      "url": "https://scholarly.romanletters.org/letters/libanius/853/",
+      "status": 200,
+      "sha256": "9a8cc36e4c494e70c3084f40262621f9c759aaea14cb68deb56693c4879935bd"
+    },
+    {
+      "id": 15395,
+      "url": "https://scholarly.romanletters.org/letters/libanius/854/",
+      "status": 200,
+      "sha256": "cb29c361e3e06e4196136136e4c0d6d9552985ea0f31409d0ba0d9b567597cba"
+    },
+    {
+      "id": 15396,
+      "url": "https://scholarly.romanletters.org/letters/libanius/855/",
+      "status": 200,
+      "sha256": "32cd7fb4cc76c560769e7a80ad38f88fe0af6640975ab1c2c8da2f8e16475b0d"
+    },
+    {
+      "id": 15398,
+      "url": "https://scholarly.romanletters.org/letters/libanius/857/",
+      "status": 200,
+      "sha256": "55249856fd33e0e77fe1ead97e5d351d73a499aea1143ca74e992d48b5bc8fff"
+    },
+    {
+      "id": 15400,
+      "url": "https://scholarly.romanletters.org/letters/libanius/859/",
+      "status": 200,
+      "sha256": "bd3e9279d0d228aacbdd69fc310aecfb7da8be5406cd05400e13e4851783d7ae"
+    },
+    {
+      "id": 15401,
+      "url": "https://scholarly.romanletters.org/letters/libanius/860/",
+      "status": 200,
+      "sha256": "f197e32729266cb39801d5b7bb70233c75598626f3b8fab8f2139a18663be71e"
+    },
+    {
+      "id": 15402,
+      "url": "https://scholarly.romanletters.org/letters/libanius/861/",
+      "status": 200,
+      "sha256": "bc3038e70b6b68515fc82ec7ec1c076f9f8c4a30fd4191efadaed4c47d4633cf"
+    },
+    {
+      "id": 15403,
+      "url": "https://scholarly.romanletters.org/letters/libanius/862/",
+      "status": 200,
+      "sha256": "a94b27ca584051a42621cfabf51bf0677e0384e20f3292e4727610355f79da01"
+    },
+    {
+      "id": 15404,
+      "url": "https://scholarly.romanletters.org/letters/libanius/863/",
+      "status": 200,
+      "sha256": "6b6599d23dcadc2f6856b30533a578dfe1826a1047674b593b7273776a96692e"
+    },
+    {
+      "id": 15405,
+      "url": "https://scholarly.romanletters.org/letters/libanius/864/",
+      "status": 200,
+      "sha256": "1f17d3c4dc8a92bc10bdceb2192d72c6997c1fc9a8e3669bb1481a65c02af918"
+    },
+    {
+      "id": 15406,
+      "url": "https://scholarly.romanletters.org/letters/libanius/865/",
+      "status": 200,
+      "sha256": "c428e02e9fdcf3ce54188f25ca55a87189d6699f5518cb2e08ffe109c4e76339"
+    },
+    {
+      "id": 15407,
+      "url": "https://scholarly.romanletters.org/letters/libanius/866/",
+      "status": 200,
+      "sha256": "84385ec3320fc41d30d1174b35d48e98166fec28d2b05f12c621d99903e14487"
+    },
+    {
+      "id": 15408,
+      "url": "https://scholarly.romanletters.org/letters/libanius/867/",
+      "status": 200,
+      "sha256": "ffd2193fb2378798293976502e85c551d4276d27adf902bb9caef58735656edf"
+    },
+    {
+      "id": 15409,
+      "url": "https://scholarly.romanletters.org/letters/libanius/868/",
+      "status": 200,
+      "sha256": "e21434f9abc2dc251ea864449358cf3b8c8a9e32493ecbd4132248f96ef4a0ca"
+    },
+    {
+      "id": 15410,
+      "url": "https://scholarly.romanletters.org/letters/libanius/869/",
+      "status": 200,
+      "sha256": "e04f2711495e4fc90297737b38c4ee54b53350dc2b4c0fca86bd068d41c1ea72"
+    },
+    {
+      "id": 15411,
+      "url": "https://scholarly.romanletters.org/letters/libanius/870/",
+      "status": 200,
+      "sha256": "73b4f762c23a2a2278f5a3675c0b499383bbe258332ee3605c3b93441a0b036c"
+    },
+    {
+      "id": 15412,
+      "url": "https://scholarly.romanletters.org/letters/libanius/871/",
+      "status": 200,
+      "sha256": "ec65f05635453595f6adb6eed8bd23caf917bb2857646a2f5ad8371ae212a76b"
+    },
+    {
+      "id": 15413,
+      "url": "https://scholarly.romanletters.org/letters/libanius/872/",
+      "status": 200,
+      "sha256": "32d7406afa1969775df66dd6c2ebbe5b78e9f1dfc5d409e06abe1fd85b5b7fbf"
+    },
+    {
+      "id": 15414,
+      "url": "https://scholarly.romanletters.org/letters/libanius/873/",
+      "status": 200,
+      "sha256": "e420518a7bc9faebf7d859bce222af797ceba5917eaa5c497229620ea36653bb"
+    },
+    {
+      "id": 15415,
+      "url": "https://scholarly.romanletters.org/letters/libanius/874/",
+      "status": 200,
+      "sha256": "0c03a3b9738654a665559eb41bb3c5ecb2cfcd4f201f4d074c7b843a6e2540d8"
+    },
+    {
+      "id": 15417,
+      "url": "https://scholarly.romanletters.org/letters/libanius/876/",
+      "status": 200,
+      "sha256": "870c86f5770b892ea2c067dfa981063070c675ffc1379c693e7c5e982cba4078"
+    },
+    {
+      "id": 15418,
+      "url": "https://scholarly.romanletters.org/letters/libanius/877/",
+      "status": 200,
+      "sha256": "340daa62d2d0f25b69a7b6f4cf8ba4e93cd0435044a659d81330a92ce0bb646c"
+    },
+    {
+      "id": 15419,
+      "url": "https://scholarly.romanletters.org/letters/libanius/878/",
+      "status": 200,
+      "sha256": "65638c2ae1655503a437ea8668d8538605cf9e4d8b4814e8be723590ad615fed"
+    },
+    {
+      "id": 15420,
+      "url": "https://scholarly.romanletters.org/letters/libanius/879/",
+      "status": 200,
+      "sha256": "d297fd4b52644de04a2797731cd692521a231b8f168731ec10cb45f730aa5923"
+    },
+    {
+      "id": 15421,
+      "url": "https://scholarly.romanletters.org/letters/libanius/880/",
+      "status": 200,
+      "sha256": "9c7e9f0013dea39ce22bc835cf4e321e7807dd631e267ade31d9221a4f6aa26d"
+    },
+    {
+      "id": 15423,
+      "url": "https://scholarly.romanletters.org/letters/libanius/882/",
+      "status": 200,
+      "sha256": "492c07849e6b738397876e72491eba14941996277517a10d9d645603995b7e70"
+    },
+    {
+      "id": 15424,
+      "url": "https://scholarly.romanletters.org/letters/libanius/883/",
+      "status": 200,
+      "sha256": "a3dcabf5f633d42a2653158a7e03a92bea3d029dcffa5e73d1cf00653a292ab3"
+    },
+    {
+      "id": 15425,
+      "url": "https://scholarly.romanletters.org/letters/libanius/884/",
+      "status": 200,
+      "sha256": "aa4e61009780dc29b46ae478de1b6bbee8eb667dcd57a0e876cf82bd38d9a40b"
+    },
+    {
+      "id": 15426,
+      "url": "https://scholarly.romanletters.org/letters/libanius/885/",
+      "status": 200,
+      "sha256": "3aaaab93a07b56334eb023f94484bd49376615e603981a9150e0b61a8e00fb84"
+    },
+    {
+      "id": 15427,
+      "url": "https://scholarly.romanletters.org/letters/libanius/886/",
+      "status": 200,
+      "sha256": "197560af3b1647cdb3528d661b9b368c96b6287252ba56ac11e77ee0a6778a44"
+    },
+    {
+      "id": 15428,
+      "url": "https://scholarly.romanletters.org/letters/libanius/887/",
+      "status": 200,
+      "sha256": "c1fdcde7e92c29f865c7c4401b6656a885dbf3fdce3a99ef433dfee08c2538fd"
+    },
+    {
+      "id": 15429,
+      "url": "https://scholarly.romanletters.org/letters/libanius/888/",
+      "status": 200,
+      "sha256": "4b8ee5f6ccacc2432d29eaaad4efe36b72822effd2b74c02ada8d9dc9e62456a"
+    },
+    {
+      "id": 15430,
+      "url": "https://scholarly.romanletters.org/letters/libanius/889/",
+      "status": 200,
+      "sha256": "31ae08b46b342fd5523585c2ee72e59a7e9045a41e39c3ea6771afe702231da9"
+    },
+    {
+      "id": 15432,
+      "url": "https://scholarly.romanletters.org/letters/libanius/892/",
+      "status": 200,
+      "sha256": "1c1c8cfa2b21be73feef607c5eb1cc24e385aa000a772b907faf5df86a49b2eb"
+    },
+    {
+      "id": 15435,
+      "url": "https://scholarly.romanletters.org/letters/libanius/895/",
+      "status": 200,
+      "sha256": "cb48a029e2e11c8ae1496af1e1139f48d3b0260e038612f34344591ad08f1525"
+    },
+    {
+      "id": 15436,
+      "url": "https://scholarly.romanletters.org/letters/libanius/896/",
+      "status": 200,
+      "sha256": "125cb4e7034ef492180c4f699e0b25365ef2e3923fe90dc205d3476b35d825fd"
+    },
+    {
+      "id": 15437,
+      "url": "https://scholarly.romanletters.org/letters/libanius/897/",
+      "status": 200,
+      "sha256": "f638d1d120d094752ece24cf93c4c7abbe396b973fdb7483653ac1650b2cc901"
+    },
+    {
+      "id": 15438,
+      "url": "https://scholarly.romanletters.org/letters/libanius/898/",
+      "status": 200,
+      "sha256": "896d5968892139cfd15e38070747a29d19bc20af1b199cb93c9efaa197ec2e6d"
+    },
+    {
+      "id": 15439,
+      "url": "https://scholarly.romanletters.org/letters/libanius/899/",
+      "status": 200,
+      "sha256": "a6c73ebbc81f50c0ece6020ef680fd03fe1250be1674c2a200435153afe05b5c"
+    }
+  ]
+}
