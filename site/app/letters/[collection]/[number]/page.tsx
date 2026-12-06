@@ -27,6 +27,10 @@ interface Props {
   params: Promise<{ collection: string; number: string }>;
 }
 
+function prefaceTitle(letter: { ref_id: string | null; quick_summary: string | null }) {
+  return letter.ref_id === 'cassiodorus.11.praef' ? letter.quick_summary : null;
+}
+
 export function generateStaticParams() {
   return getAllLetterParams();
 }
@@ -41,9 +45,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const yearStr = yearLabel ? ` (${yearLabel})` : '';
   const displayNumber = getLetterDisplayNumber(letter);
 
-  const title = letter.recipient_name
+  const title = prefaceTitle(letter) ?? (letter.recipient_name
     ? `${sender} to ${letter.recipient_name}${yearStr}`
-    : `${sender} - Letter ${displayNumber}${yearStr}`;
+    : `${sender} - Letter ${displayNumber}${yearStr}`);
 
   const rawDesc =
     (letter.quick_summary && letter.quick_summary.length <= 200
@@ -119,9 +123,9 @@ export default async function LetterPage({ params }: Props) {
     ? letter.topics.split(',').map((t) => t.trim()).filter(Boolean)
     : [];
 
-  const title = letter.quick_summary
+  const title = prefaceTitle(letter) ?? (letter.quick_summary
     ? `Letter ${getLetterDisplayNumber(letter)}: ${letter.quick_summary}`
-    : `Letter ${getLetterDisplayNumber(letter)}`;
+    : `Letter ${getLetterDisplayNumber(letter)}`);
   const sourceUrl =
     letter.source_url?.trim() || letter.scan_url?.trim() || collection?.scan_url?.trim() || null;
   const manuscriptUrl = letter.scan_url?.trim() || collection?.scan_url?.trim() || null;

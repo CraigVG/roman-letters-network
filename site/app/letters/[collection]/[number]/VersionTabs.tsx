@@ -224,7 +224,7 @@ export function VersionTabs({
       )}
 
       {active === 'english' && englishWitness === 'shuckburgh' && (
-        <p className="mt-4 text-sm text-theme-muted">E. S. Shuckburgh’s translation of Ad familiares XI.1.</p>
+        <p className="mt-4 text-sm text-theme-muted">E. S. Shuckburgh’s translation of Ad familiares.</p>
       )}
 
       {active === 'english' && duncombe && translationUrl && (
