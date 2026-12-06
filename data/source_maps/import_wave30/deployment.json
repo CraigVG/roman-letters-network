@@ -1,0 +1,1378 @@
+{
+  "verified_utc": "2026-12-06T15:46:34.766889+00:00",
+  "content_commit": "236c6dd04b86394841c2609542f0b858cc8d69f6",
+  "previous_receipt": "70234cadd49d382db2b6456d7ef17d1187223d93",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32410,
+    "bytes": 1377585073,
+    "sha256": "5cdde55f2f3fe7c865108da9abcc284b4d6c3d7c9081c2cd61c7547ec92b7806"
+  },
+  "prior_manifest": {
+    "files": 32410,
+    "bytes": 1377513974,
+    "sha256": "c6f1476fdd4cef147851fb4a3b91f52827058b854c7cfe8a06058f1e63b002a1"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave30-70234ca",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave30-70234ca"
+  },
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4391,
+      "REVIEWED FALSE POSITIVES": 14
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4390,
+      "REVIEWED FALSE POSITIVES": 14
+    }
+  },
+  "journal_sha256": "081a2d56b9d6b947814023992ec10febe30e765c6003755f4279c2d5abe621e2",
+  "changed_rows": 56,
+  "drift_holds": {},
+  "excluded": [
+    6235
+  ],
+  "already_corrected": {
+    "6188": [
+      "F056"
+    ],
+    "6192": [
+      "F061",
+      "F062",
+      "F063",
+      "F064",
+      "F065"
+    ],
+    "6208": [
+      "F083",
+      "F084",
+      "F085"
+    ]
+  },
+  "split_deferred": [
+    6051,
+    6060,
+    6065,
+    6067,
+    6070,
+    6074,
+    6108,
+    6204,
+    6248,
+    6317
+  ],
+  "english_edits": 90,
+  "latin_edits": 24,
+  "before_live": [
+    {
+      "url": "https://romanletters.org/letters/hormisdas/1/",
+      "status": 200,
+      "sha256": "7e66b3c83fa9fb044412ddad32fc4993cd6d79c5081796e0c44c02e28aaf5ec4"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/6/",
+      "status": 200,
+      "sha256": "1029b4059f13aa59e69d35b84e335dfbec68cc52891b2164510d3b45773c3944"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/7/",
+      "status": 200,
+      "sha256": "908da1400ca18fe7f8d932945c67722eac84e23b4efb5aef32e940a2462e7482"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/11/",
+      "status": 200,
+      "sha256": "d654b058506935c2966687bd38afb78b1e5ef6de6b6eaeca515a48350bac36ee"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/12/",
+      "status": 200,
+      "sha256": "06fc68f718c52e6ba32c864a6f5a1c3b30f5bacba59a03e0bfb2afd5b61575c8"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/13/",
+      "status": 200,
+      "sha256": "2a96558b3288482bdb3c252cf174ebc2f99a666323dd37e8bdb2c5025b3e4c2f"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/17/",
+      "status": 200,
+      "sha256": "9d653a9f9dcf04557ada6800473f3cdcd94e781449257d106830adc01f069fb4"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/18/",
+      "status": 200,
+      "sha256": "7e3cd319e19bf3126124b5afa081e1a333cd1b61826a7118b434c5687d618e9e"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/19/",
+      "status": 200,
+      "sha256": "f368bfb0d1fcddbcb4e673d02bc0a35d1b77e27b47f7f2eb2c0d5f1b741047ee"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/21/",
+      "status": 200,
+      "sha256": "1fe8e15b19975ff03250a89b79a19c3826123a7b1aed45eaaa8ca784f9438d8e"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/24/",
+      "status": 200,
+      "sha256": "5cff8696afbcf323fb9b444de626087c2a4737dfac268ab34adf279f33a6b5fe"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/27/",
+      "status": 200,
+      "sha256": "5ae165c75a829e2516b7e2e588295ee65c5174fbd6752947037d3453053c9dc9"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/29/",
+      "status": 200,
+      "sha256": "1038e56370f87279f38bd894c8b86eb6ed08f19571c97af568d11f1ed1258fac"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/31/",
+      "status": 200,
+      "sha256": "4d1f1b33a6c743941ff1c8e1c06677d5296bf7f5169cdb7cacf0678a69801dee"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/34/",
+      "status": 200,
+      "sha256": "09791321b593c8aedac91c9cd53c3226e40b27f2ec10cf421991d022b3ed3c5a"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/35/",
+      "status": 200,
+      "sha256": "ef443813628cc1017560910b8efd9d1172c7f72e0d3350c81d7d9ded34e0e6f3"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/37/",
+      "status": 200,
+      "sha256": "5db7d43098a3d1b16c1f826d58e2ef37af2de6ea360e6864e23c609de0b2f498"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/39/",
+      "status": 200,
+      "sha256": "ab5013b508f6b83fa4eb10770a306650cce70248c92f3ff4bae26b16b2dff787"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/43/",
+      "status": 200,
+      "sha256": "a0be9eb051803928d664646f22601bf5336f92c729f4e4a1f3c2e30e2eafc52e"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/44/",
+      "status": 200,
+      "sha256": "509ade530ca7158f31268c9df8031fa5525cc84f6045c0a3bcc06ab12b991802"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/46/",
+      "status": 200,
+      "sha256": "212a117577fdb39de40fd8af156ccb1851b685586abd83f7b1b776d4cf0a30dd"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/49/",
+      "status": 200,
+      "sha256": "83158543825f5973feeddf328af25296f0c0a8952cf8363d3258aaf534c090a8"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/51/",
+      "status": 200,
+      "sha256": "f54065a8368e9c494dd4df89d2bc1b8aca97222ecebb33084be1a7a0706c73c2"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/54/",
+      "status": 200,
+      "sha256": "94ccb33c439a231ed237873572e729f2438abbab7c545e482ca77949ab1d0627"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/58/",
+      "status": 200,
+      "sha256": "0b3688c48294191888723bbcaf7fd875419cbefcbd04cb6c93d0452a07c1fbc6"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/63/",
+      "status": 200,
+      "sha256": "ea2212ccfb2b7fd7bd9888e193f6c9a514c6b2b8b94cf4933b5252069721029d"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/67/",
+      "status": 200,
+      "sha256": "38ce997be11194ad24ec6e222e59cc54034c696dd3200d93a3bc04c6e3ffe5cf"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/73/",
+      "status": 200,
+      "sha256": "9f548f5d27d56fc17e69da67908ccb4fbe4d6a38df3dfb9ccb61c340d20883c4"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/92/",
+      "status": 200,
+      "sha256": "7f024dd89ddd4de20cd013dd311ec5143e92c4d61b0d3d7073b7753da54d32fb"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/98/",
+      "status": 200,
+      "sha256": "fa38223fde04bb2c4bea782e6984feca4ee157d7add220d702cc5d6b0ced5ee5"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/99/",
+      "status": 200,
+      "sha256": "acd5013e14222a083a53107768da72503c2a5817d25c003d09960dfce5e3dfe2"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/102/",
+      "status": 200,
+      "sha256": "1f50e283a2dbd1956b75ca4f08062c945dc0a17a37b7d5777750542745779489"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/103/",
+      "status": 200,
+      "sha256": "3348d33a3d1d3ec2148b537418d56b4496b8ba4b2b8d76b97657ca73ea3227d3"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/104/",
+      "status": 200,
+      "sha256": "54ed6ac13bd7bdd9d1df6cefc4eee4faec9405c55896c77656d30d234d465f4d"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/107/",
+      "status": 200,
+      "sha256": "0500e7d32ef3c42637b07993fdea7ee50df7a074b1023317ae1d3f339a263c1b"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/108/",
+      "status": 200,
+      "sha256": "e3fd7ca6a7f2c428085470ce20edcdb56eb5f2c2efcee9432e9e7af2d220aa81"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/109/",
+      "status": 200,
+      "sha256": "a7696e3b44e9054eb3109091cd765ab6ffc1bdc301e041b0fb164ba024877d14"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/111/",
+      "status": 200,
+      "sha256": "2592dce8918fe02d2d4b2577ab6e6ed2d0246d66b43ae0cfb58bf69815d7e612"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/114/",
+      "status": 200,
+      "sha256": "4ebe8cb876673c25bd74124d638b88610c3bf1b101fe33c6600781260edf8057"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/116/",
+      "status": 200,
+      "sha256": "57f0e1abb2114c1de628447fdc2c0e934dada0e50f8e10b2d49468e9b4e2f1c6"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/118/",
+      "status": 200,
+      "sha256": "2e0f6e54f06fbdac53ca68461277243779d2a8d0548728429869506680f4b114"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/120/",
+      "status": 200,
+      "sha256": "eda86fbf8d564f05d907745ac46acccf05afcff3faafb10a442e1e8cf43eec04"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/121/",
+      "status": 200,
+      "sha256": "33ac2b5f23ff2cf62c70981a1f2d5bea72aa40b4d51bfe0938724154f709b605"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/123/",
+      "status": 200,
+      "sha256": "99fbbf3a549ebe43b243f0b44cbabdd543c7f8732bd390e8632f87dc32172c10"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/124/",
+      "status": 200,
+      "sha256": "ff06faa0c49a9e203e855712d981f3d83982639fd609c7c52af3ecdfd1c8b56c"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/126/",
+      "status": 200,
+      "sha256": "e68b09e72c8c213f959538383cc73375485f06470365076060207013df2269d3"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/127/",
+      "status": 200,
+      "sha256": "784a3bed27b5fa925f4ba9443bdb56f716b81297b06ce9b0833ed6ae7dcff78a"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/129/",
+      "status": 200,
+      "sha256": "7fae34080d7ed3bef4a887041f269fc33ff770428e122ff8be096ef75f2b4283"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/132/",
+      "status": 200,
+      "sha256": "aed0ead47c3ef13ab2891cdc4e954186b824941e711fbb3adf4d58f2edac8f01"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/133/",
+      "status": 200,
+      "sha256": "436c5fa81474953cbb9ab92dd84528f29c526a1990fe2899fca2e5211509f192"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/134/",
+      "status": 200,
+      "sha256": "7a80109c09bf6f56742b8a7cf000a99a3165d6de9e3bcff4458307d86c06a2a3"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/136/",
+      "status": 200,
+      "sha256": "40db170b6f83eca66a56618a33134031eba3c43c8395146814ae0726a3439fe4"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/137/",
+      "status": 200,
+      "sha256": "8bb5ec79965994cef6dbc705bc416fff26f4f64c9b233aef03d933b206cb0527"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/138/",
+      "status": 200,
+      "sha256": "15455b8f959e8d89859bc5b69db817e774114b179f14a894fceb3c8e07963dcc"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/139/",
+      "status": 200,
+      "sha256": "25d316b1f9accece7a650b64b00a95caf11dce80af5ea75ca2f544c998483d12"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/145/",
+      "status": 200,
+      "sha256": "2a0b825bc369245ffe4e6f5b72390b1e000b8b8572c17e783ba641a756e766d4"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/163/",
+      "status": 200,
+      "sha256": "77d2c50b47ba251f3b493738f645e20caf5f23d5d2e7abc08c3aaca74a4f521f"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/176/",
+      "status": 200,
+      "sha256": "8ec8f04abd55e096ca4d43ac8d31adf6eae6104de9a12848e8b4a40e88785f76"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/178/",
+      "status": 200,
+      "sha256": "fd8160c889f8ec60fa539b67781e2c8da529ad3fbcbfec5b196fcba9145a5fb2"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/189/",
+      "status": 200,
+      "sha256": "0359caa4c6c9acb7d8fcf693cea346644ddc6c814f8211bc33837d37dd6845aa"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/208/",
+      "status": 200,
+      "sha256": "ffdb2d93ce6ef7cf22b2755b36516e64a6ecf7dbd5ce3e557dcb05dedd5a4e2e"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/239/",
+      "status": 200,
+      "sha256": "d2e1d0a3405e92344ff842118147fbbb144089892730500fd80086b5b02e803b"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/240/",
+      "status": 200,
+      "sha256": "e9c9cfd24293adbf8a264c4a6addbe6bad2618c0fcbb7b96f95e1c704e7f8ee9"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/245/",
+      "status": 200,
+      "sha256": "15f2f4ee6be72eca3160ca4d93081a0ea1930aa80838150031d22cbe278f2864"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/249/",
+      "status": 200,
+      "sha256": "488031067c7ce69cc8ccfb64a54e4465f953d97aad55a0b420dc281cab1a481c"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/1/",
+      "status": 200,
+      "sha256": "7e66b3c83fa9fb044412ddad32fc4993cd6d79c5081796e0c44c02e28aaf5ec4"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/6/",
+      "status": 200,
+      "sha256": "1029b4059f13aa59e69d35b84e335dfbec68cc52891b2164510d3b45773c3944"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/7/",
+      "status": 200,
+      "sha256": "908da1400ca18fe7f8d932945c67722eac84e23b4efb5aef32e940a2462e7482"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/11/",
+      "status": 200,
+      "sha256": "d654b058506935c2966687bd38afb78b1e5ef6de6b6eaeca515a48350bac36ee"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/12/",
+      "status": 200,
+      "sha256": "06fc68f718c52e6ba32c864a6f5a1c3b30f5bacba59a03e0bfb2afd5b61575c8"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/13/",
+      "status": 200,
+      "sha256": "2a96558b3288482bdb3c252cf174ebc2f99a666323dd37e8bdb2c5025b3e4c2f"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/17/",
+      "status": 200,
+      "sha256": "9d653a9f9dcf04557ada6800473f3cdcd94e781449257d106830adc01f069fb4"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/18/",
+      "status": 200,
+      "sha256": "7e3cd319e19bf3126124b5afa081e1a333cd1b61826a7118b434c5687d618e9e"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/19/",
+      "status": 200,
+      "sha256": "f368bfb0d1fcddbcb4e673d02bc0a35d1b77e27b47f7f2eb2c0d5f1b741047ee"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/21/",
+      "status": 200,
+      "sha256": "1fe8e15b19975ff03250a89b79a19c3826123a7b1aed45eaaa8ca784f9438d8e"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/24/",
+      "status": 200,
+      "sha256": "5cff8696afbcf323fb9b444de626087c2a4737dfac268ab34adf279f33a6b5fe"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/27/",
+      "status": 200,
+      "sha256": "5ae165c75a829e2516b7e2e588295ee65c5174fbd6752947037d3453053c9dc9"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/29/",
+      "status": 200,
+      "sha256": "1038e56370f87279f38bd894c8b86eb6ed08f19571c97af568d11f1ed1258fac"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/31/",
+      "status": 200,
+      "sha256": "4d1f1b33a6c743941ff1c8e1c06677d5296bf7f5169cdb7cacf0678a69801dee"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/34/",
+      "status": 200,
+      "sha256": "09791321b593c8aedac91c9cd53c3226e40b27f2ec10cf421991d022b3ed3c5a"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/35/",
+      "status": 200,
+      "sha256": "ef443813628cc1017560910b8efd9d1172c7f72e0d3350c81d7d9ded34e0e6f3"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/37/",
+      "status": 200,
+      "sha256": "5db7d43098a3d1b16c1f826d58e2ef37af2de6ea360e6864e23c609de0b2f498"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/39/",
+      "status": 200,
+      "sha256": "ab5013b508f6b83fa4eb10770a306650cce70248c92f3ff4bae26b16b2dff787"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/43/",
+      "status": 200,
+      "sha256": "a0be9eb051803928d664646f22601bf5336f92c729f4e4a1f3c2e30e2eafc52e"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/44/",
+      "status": 200,
+      "sha256": "509ade530ca7158f31268c9df8031fa5525cc84f6045c0a3bcc06ab12b991802"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/46/",
+      "status": 200,
+      "sha256": "212a117577fdb39de40fd8af156ccb1851b685586abd83f7b1b776d4cf0a30dd"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/49/",
+      "status": 200,
+      "sha256": "83158543825f5973feeddf328af25296f0c0a8952cf8363d3258aaf534c090a8"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/51/",
+      "status": 200,
+      "sha256": "f54065a8368e9c494dd4df89d2bc1b8aca97222ecebb33084be1a7a0706c73c2"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/54/",
+      "status": 200,
+      "sha256": "94ccb33c439a231ed237873572e729f2438abbab7c545e482ca77949ab1d0627"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/58/",
+      "status": 200,
+      "sha256": "0b3688c48294191888723bbcaf7fd875419cbefcbd04cb6c93d0452a07c1fbc6"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/63/",
+      "status": 200,
+      "sha256": "ea2212ccfb2b7fd7bd9888e193f6c9a514c6b2b8b94cf4933b5252069721029d"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/67/",
+      "status": 200,
+      "sha256": "38ce997be11194ad24ec6e222e59cc54034c696dd3200d93a3bc04c6e3ffe5cf"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/73/",
+      "status": 200,
+      "sha256": "9f548f5d27d56fc17e69da67908ccb4fbe4d6a38df3dfb9ccb61c340d20883c4"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/92/",
+      "status": 200,
+      "sha256": "7f024dd89ddd4de20cd013dd311ec5143e92c4d61b0d3d7073b7753da54d32fb"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/98/",
+      "status": 200,
+      "sha256": "fa38223fde04bb2c4bea782e6984feca4ee157d7add220d702cc5d6b0ced5ee5"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/99/",
+      "status": 200,
+      "sha256": "acd5013e14222a083a53107768da72503c2a5817d25c003d09960dfce5e3dfe2"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/102/",
+      "status": 200,
+      "sha256": "1f50e283a2dbd1956b75ca4f08062c945dc0a17a37b7d5777750542745779489"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/103/",
+      "status": 200,
+      "sha256": "3348d33a3d1d3ec2148b537418d56b4496b8ba4b2b8d76b97657ca73ea3227d3"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/104/",
+      "status": 200,
+      "sha256": "54ed6ac13bd7bdd9d1df6cefc4eee4faec9405c55896c77656d30d234d465f4d"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/107/",
+      "status": 200,
+      "sha256": "0500e7d32ef3c42637b07993fdea7ee50df7a074b1023317ae1d3f339a263c1b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/108/",
+      "status": 200,
+      "sha256": "e3fd7ca6a7f2c428085470ce20edcdb56eb5f2c2efcee9432e9e7af2d220aa81"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/109/",
+      "status": 200,
+      "sha256": "a7696e3b44e9054eb3109091cd765ab6ffc1bdc301e041b0fb164ba024877d14"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/111/",
+      "status": 200,
+      "sha256": "2592dce8918fe02d2d4b2577ab6e6ed2d0246d66b43ae0cfb58bf69815d7e612"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/114/",
+      "status": 200,
+      "sha256": "4ebe8cb876673c25bd74124d638b88610c3bf1b101fe33c6600781260edf8057"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/116/",
+      "status": 200,
+      "sha256": "57f0e1abb2114c1de628447fdc2c0e934dada0e50f8e10b2d49468e9b4e2f1c6"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/118/",
+      "status": 200,
+      "sha256": "2e0f6e54f06fbdac53ca68461277243779d2a8d0548728429869506680f4b114"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/120/",
+      "status": 200,
+      "sha256": "eda86fbf8d564f05d907745ac46acccf05afcff3faafb10a442e1e8cf43eec04"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/121/",
+      "status": 200,
+      "sha256": "33ac2b5f23ff2cf62c70981a1f2d5bea72aa40b4d51bfe0938724154f709b605"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/123/",
+      "status": 200,
+      "sha256": "99fbbf3a549ebe43b243f0b44cbabdd543c7f8732bd390e8632f87dc32172c10"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/124/",
+      "status": 200,
+      "sha256": "ff06faa0c49a9e203e855712d981f3d83982639fd609c7c52af3ecdfd1c8b56c"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/126/",
+      "status": 200,
+      "sha256": "e68b09e72c8c213f959538383cc73375485f06470365076060207013df2269d3"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/127/",
+      "status": 200,
+      "sha256": "784a3bed27b5fa925f4ba9443bdb56f716b81297b06ce9b0833ed6ae7dcff78a"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/129/",
+      "status": 200,
+      "sha256": "7fae34080d7ed3bef4a887041f269fc33ff770428e122ff8be096ef75f2b4283"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/132/",
+      "status": 200,
+      "sha256": "aed0ead47c3ef13ab2891cdc4e954186b824941e711fbb3adf4d58f2edac8f01"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/133/",
+      "status": 200,
+      "sha256": "436c5fa81474953cbb9ab92dd84528f29c526a1990fe2899fca2e5211509f192"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/134/",
+      "status": 200,
+      "sha256": "7a80109c09bf6f56742b8a7cf000a99a3165d6de9e3bcff4458307d86c06a2a3"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/136/",
+      "status": 200,
+      "sha256": "40db170b6f83eca66a56618a33134031eba3c43c8395146814ae0726a3439fe4"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/137/",
+      "status": 200,
+      "sha256": "8bb5ec79965994cef6dbc705bc416fff26f4f64c9b233aef03d933b206cb0527"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/138/",
+      "status": 200,
+      "sha256": "15455b8f959e8d89859bc5b69db817e774114b179f14a894fceb3c8e07963dcc"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/139/",
+      "status": 200,
+      "sha256": "25d316b1f9accece7a650b64b00a95caf11dce80af5ea75ca2f544c998483d12"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/145/",
+      "status": 200,
+      "sha256": "2a0b825bc369245ffe4e6f5b72390b1e000b8b8572c17e783ba641a756e766d4"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/163/",
+      "status": 200,
+      "sha256": "77d2c50b47ba251f3b493738f645e20caf5f23d5d2e7abc08c3aaca74a4f521f"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/176/",
+      "status": 200,
+      "sha256": "8ec8f04abd55e096ca4d43ac8d31adf6eae6104de9a12848e8b4a40e88785f76"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/178/",
+      "status": 200,
+      "sha256": "fd8160c889f8ec60fa539b67781e2c8da529ad3fbcbfec5b196fcba9145a5fb2"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/189/",
+      "status": 200,
+      "sha256": "0359caa4c6c9acb7d8fcf693cea346644ddc6c814f8211bc33837d37dd6845aa"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/208/",
+      "status": 200,
+      "sha256": "ffdb2d93ce6ef7cf22b2755b36516e64a6ecf7dbd5ce3e557dcb05dedd5a4e2e"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/239/",
+      "status": 200,
+      "sha256": "d2e1d0a3405e92344ff842118147fbbb144089892730500fd80086b5b02e803b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/240/",
+      "status": 200,
+      "sha256": "e9c9cfd24293adbf8a264c4a6addbe6bad2618c0fcbb7b96f95e1c704e7f8ee9"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/245/",
+      "status": 200,
+      "sha256": "15f2f4ee6be72eca3160ca4d93081a0ea1930aa80838150031d22cbe278f2864"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/249/",
+      "status": 200,
+      "sha256": "488031067c7ce69cc8ccfb64a54e4465f953d97aad55a0b420dc281cab1a481c"
+    }
+  ],
+  "after_live": [
+    {
+      "url": "https://romanletters.org/letters/hormisdas/1/",
+      "status": 200,
+      "sha256": "bc8377fbbfb200eee3d3b4a164e1aa177945a03b084d6a111179ccc1d79fbcb3"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/6/",
+      "status": 200,
+      "sha256": "e1bf872156d9ef53281a65ee7da62f08970e49111b603cd340b84599321f9862"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/7/",
+      "status": 200,
+      "sha256": "4a4aa3cc39ee0668e2993f466085c4bdde352ccf655e0ecdac8386eda66f833b"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/11/",
+      "status": 200,
+      "sha256": "9be788bffa2637087871f1d7721cb32c92688ca3968ef7edd6c01ad03e49a8e0"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/12/",
+      "status": 200,
+      "sha256": "807022fc368f7bc7aae34df5d9567c60601c4bb48c1f245dd5388401f44cb3fd"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/13/",
+      "status": 200,
+      "sha256": "bac03ceec6fe2b3bb4b8495cb2398a43823eaafea22a13910f1039b190534ad6"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/17/",
+      "status": 200,
+      "sha256": "740948e3b325dc9ac221e8f4a068e8dea3c7b6808d63a66845e9a66c764f82f4"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/18/",
+      "status": 200,
+      "sha256": "afc71a33a71b243145e534b80baf6675c998af8a4b139ab1e384a40a43750ee0"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/19/",
+      "status": 200,
+      "sha256": "a750690c6fe6930394e0e5e6af72e18fe4c92a6503312e5d8fbbf8b3d77a65b1"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/21/",
+      "status": 200,
+      "sha256": "26ce1b6e95a896d4dd4ded1aa23f75141ae0d7c73a765c4b51b790cfea79b22c"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/24/",
+      "status": 200,
+      "sha256": "98f01462ebef6e7ab5f171f8f08406a0073d212e5cd6b0cb111bda468f7a79ae"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/27/",
+      "status": 200,
+      "sha256": "974a3d9d8e849917424f3bd219700bfbb90dcc529c32724411cba2cd40435452"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/29/",
+      "status": 200,
+      "sha256": "359dbc2e830b2c51e7c80497012e38a827399757c833a239f20ab82b764a0246"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/31/",
+      "status": 200,
+      "sha256": "fa0cf296166da10aa749acc245f2bf586f40ddb8e9aee3dd31f47a7551075539"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/34/",
+      "status": 200,
+      "sha256": "3fbcaad6a9ce0ac6229ce3ff29f87d1333c8c503baf12c05b080be9ea0f8c733"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/35/",
+      "status": 200,
+      "sha256": "901bd7f9f8d03a6a21cf1c4dc3c7a3843dffa48752297691537cf9044cf0dac6"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/37/",
+      "status": 200,
+      "sha256": "b071602f5a2b03ea0fefc43fe65ff2b7d6af8a46bbf9e32b2403ebc55890974c"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/39/",
+      "status": 200,
+      "sha256": "d358caf83bb5a8056f85ac7698aa54b46ffa9106a624336136d474d266eac533"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/43/",
+      "status": 200,
+      "sha256": "7b6b7589a0f5d96ce1c57a735cd7531b72e4cf473892080d0c4d54304b2942cb"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/44/",
+      "status": 200,
+      "sha256": "3b6a58ad73c4480845017751fa0485a56753bf464c89340080055e1a51547af9"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/46/",
+      "status": 200,
+      "sha256": "339f8c7325ebba123ff0095fb2125251bc78b7490ddc7aeb5b6e7a2d4b6954a3"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/49/",
+      "status": 200,
+      "sha256": "c5dc882d11ac074cb4b158e4c96c2f960e88ee5e91d14ba9b2ca89d3713057b7"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/51/",
+      "status": 200,
+      "sha256": "00a45f1735e1595df2dddb823053cc318ce560a1703ff9a4bd89dbc352e2e31b"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/54/",
+      "status": 200,
+      "sha256": "0ec290925b6b4c4445cfd20eeefd5b82653532b8c7e9f312584d529fb2e01ea5"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/58/",
+      "status": 200,
+      "sha256": "c973ebe499bc3b9dca63f6478896e615fde5932af7eb11a90db561c677b97e14"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/63/",
+      "status": 200,
+      "sha256": "8abc99dfaec60cbcdf54f5a5137cf9e809daa93842239050ccc4a5de749a5bfb"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/67/",
+      "status": 200,
+      "sha256": "821b31c2b44a92d534badcd83c0b38c32c0a36c365d21eb31d487785b097dc67"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/73/",
+      "status": 200,
+      "sha256": "073874f2ed11b1da4d41c4e9b72d19e7c36032e85ceb0a1cca93a98ca9233f68"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/92/",
+      "status": 200,
+      "sha256": "38b24dea5d4e0e7c73c6b4362eed7fb4b71947d9925c35c1138c8d170ac69136"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/98/",
+      "status": 200,
+      "sha256": "981ef2bd0a97e07e9beb73f0f97c61ab0d1485f7a88c0ee2978fc4f2091b8bfc"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/99/",
+      "status": 200,
+      "sha256": "2ce8ce51b0d61f75b60a611a5da40d31fe622f861e90837ebea995764286fba5"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/102/",
+      "status": 200,
+      "sha256": "8b0d093c87c161c8008d759487775243951e8fb72c1866a5a15e26d049377cd6"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/103/",
+      "status": 200,
+      "sha256": "4ed1c675d81ec50730db74529c188ee3ce3b4dbd669fc3a8d00250494e7ed42d"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/104/",
+      "status": 200,
+      "sha256": "63df9d5082afedd9ca9a1af4f26dcf2b68b58972b7ffeb5b0af140d35aec4bd9"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/107/",
+      "status": 200,
+      "sha256": "0f4f48a88f89e58fbbd03591f32e9ba0d578309b962a4cf794b78b4d88838860"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/108/",
+      "status": 200,
+      "sha256": "554eb6325133f075af4b77e9088880195e0fd4d20acbcac2b86c022cf129e04e"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/109/",
+      "status": 200,
+      "sha256": "6142a8dcd47db6b12e4279aa98a3cf2a7861f55b2a1edb88af663eb15cf13a07"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/111/",
+      "status": 200,
+      "sha256": "3876c814b9e6e493330c737dbed93303a2b2666f2e0a1c828fdad803f36e6b6e"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/114/",
+      "status": 200,
+      "sha256": "ff469357f8ebe58241856e28273249969651b2d69b3e8b265b2d1baaf5476e21"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/116/",
+      "status": 200,
+      "sha256": "8ee650cbbe67c40db89eb1d70f09a5794e8f312afd8dc8253a726edbec4aa178"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/118/",
+      "status": 200,
+      "sha256": "1cd2f9c8988514972f908de5bd0e5310e500b9f0f22489bc78ff8040c5071dba"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/120/",
+      "status": 200,
+      "sha256": "8a267f965d991b3f04b60ec4f993712bbff1ea473e9cdc32cbe05b818833c616"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/121/",
+      "status": 200,
+      "sha256": "23ad4c7ea222e9de25fc0229b8c4945ad661fa65ad39558854884528ef3b6bf3"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/123/",
+      "status": 200,
+      "sha256": "0567555acb2034521410b1aa3857e983e0a8bbfb64dba4ed45baf535d8600a97"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/124/",
+      "status": 200,
+      "sha256": "23ddc9a64251c760f956cda2435f688a8f572b73258634483652e85441cb6354"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/126/",
+      "status": 200,
+      "sha256": "d3d17c5540b75760ee2fb17210870877161a040d6c8a918f8875650c276ea416"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/127/",
+      "status": 200,
+      "sha256": "dbc1f108a37310a1ef196446cd6a9df2347127920f0646e226ec3f5967e8005b"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/129/",
+      "status": 200,
+      "sha256": "18883a94fb1a86af58175cfc42eba0c8b3bc42a624ca8ad17f156c421f0458d6"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/132/",
+      "status": 200,
+      "sha256": "aeb0da132e6861cd175cf2ac09fcf3d995506507f203073a534597a2fca698cd"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/133/",
+      "status": 200,
+      "sha256": "3cd3c74edbcbe803c4432c63c896559a6beb7a49ef0f32cada94f4d25cc18906"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/134/",
+      "status": 200,
+      "sha256": "d6d14bf5366ae38d3dba00feaf9c0d162dc2fbcc7358cca5adf76016ecaeab7e"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/136/",
+      "status": 200,
+      "sha256": "d1f7d5d8d42f969d4c2c4c391374f247b5387b8a4d34a4175863333a2046eed0"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/137/",
+      "status": 200,
+      "sha256": "4187771bcc3c88d1b1bb69244dec460e0030a04dbf5d16090e8158ce40aa620f"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/138/",
+      "status": 200,
+      "sha256": "905ec2de72db51b8cc8bb9ed5b6d937f302e630c2e96eed41bd49dfbabf9302a"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/139/",
+      "status": 200,
+      "sha256": "9d9e9fd05ad2eefeb32cd83bb1a1cf7f53eca47421dd61aa5dd4b381b7702c0b"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/145/",
+      "status": 200,
+      "sha256": "8d307485262f7d3c0c229e7cb42067da6a6a6baf05df5e7bd9eaa93094b52bcd"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/163/",
+      "status": 200,
+      "sha256": "42c06ab86af42399f2d75db480b11b3f203655524bd8b33ce6728b182a6bb600"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/176/",
+      "status": 200,
+      "sha256": "dc99f9d6550b6ef817b39c127c5c9062eae0fe0e28381b908b9c4b68251e46bf"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/178/",
+      "status": 200,
+      "sha256": "c6a46f7c18a1caa67fb216abb239f9487efaa9726b89bea79cd23fca989bc6b4"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/189/",
+      "status": 200,
+      "sha256": "98dcd2734af2fb04ddf18ae7d4868dd2b9aa515b7ddbe75d0c3107d0803f6a13"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/208/",
+      "status": 200,
+      "sha256": "b0559d3090f13978f680d30a2cdc64feb20b1e673543780a97bfaf3bd3448a35"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/239/",
+      "status": 200,
+      "sha256": "7762a7f91520ec91d1210de47ab7429d7f2d73a6f069f88b526247282c044090"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/240/",
+      "status": 200,
+      "sha256": "3286e3ba0885924f78897bc2752dc6a92c3feccdbf704fda9e576683ab8b774c"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/245/",
+      "status": 200,
+      "sha256": "31999a9d93c46d1b57d32f53fe5d54a136d5b5598fb9322398d26ba95d61a1cf"
+    },
+    {
+      "url": "https://romanletters.org/letters/hormisdas/249/",
+      "status": 200,
+      "sha256": "d6ff805dccee94baf938ab82e2e8c7fce986906cea58a926335412976f03f208"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/1/",
+      "status": 200,
+      "sha256": "bc8377fbbfb200eee3d3b4a164e1aa177945a03b084d6a111179ccc1d79fbcb3"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/6/",
+      "status": 200,
+      "sha256": "e1bf872156d9ef53281a65ee7da62f08970e49111b603cd340b84599321f9862"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/7/",
+      "status": 200,
+      "sha256": "4a4aa3cc39ee0668e2993f466085c4bdde352ccf655e0ecdac8386eda66f833b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/11/",
+      "status": 200,
+      "sha256": "9be788bffa2637087871f1d7721cb32c92688ca3968ef7edd6c01ad03e49a8e0"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/12/",
+      "status": 200,
+      "sha256": "807022fc368f7bc7aae34df5d9567c60601c4bb48c1f245dd5388401f44cb3fd"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/13/",
+      "status": 200,
+      "sha256": "bac03ceec6fe2b3bb4b8495cb2398a43823eaafea22a13910f1039b190534ad6"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/17/",
+      "status": 200,
+      "sha256": "740948e3b325dc9ac221e8f4a068e8dea3c7b6808d63a66845e9a66c764f82f4"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/18/",
+      "status": 200,
+      "sha256": "afc71a33a71b243145e534b80baf6675c998af8a4b139ab1e384a40a43750ee0"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/19/",
+      "status": 200,
+      "sha256": "a750690c6fe6930394e0e5e6af72e18fe4c92a6503312e5d8fbbf8b3d77a65b1"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/21/",
+      "status": 200,
+      "sha256": "26ce1b6e95a896d4dd4ded1aa23f75141ae0d7c73a765c4b51b790cfea79b22c"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/24/",
+      "status": 200,
+      "sha256": "98f01462ebef6e7ab5f171f8f08406a0073d212e5cd6b0cb111bda468f7a79ae"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/27/",
+      "status": 200,
+      "sha256": "974a3d9d8e849917424f3bd219700bfbb90dcc529c32724411cba2cd40435452"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/29/",
+      "status": 200,
+      "sha256": "359dbc2e830b2c51e7c80497012e38a827399757c833a239f20ab82b764a0246"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/31/",
+      "status": 200,
+      "sha256": "fa0cf296166da10aa749acc245f2bf586f40ddb8e9aee3dd31f47a7551075539"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/34/",
+      "status": 200,
+      "sha256": "3fbcaad6a9ce0ac6229ce3ff29f87d1333c8c503baf12c05b080be9ea0f8c733"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/35/",
+      "status": 200,
+      "sha256": "901bd7f9f8d03a6a21cf1c4dc3c7a3843dffa48752297691537cf9044cf0dac6"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/37/",
+      "status": 200,
+      "sha256": "b071602f5a2b03ea0fefc43fe65ff2b7d6af8a46bbf9e32b2403ebc55890974c"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/39/",
+      "status": 200,
+      "sha256": "d358caf83bb5a8056f85ac7698aa54b46ffa9106a624336136d474d266eac533"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/43/",
+      "status": 200,
+      "sha256": "7b6b7589a0f5d96ce1c57a735cd7531b72e4cf473892080d0c4d54304b2942cb"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/44/",
+      "status": 200,
+      "sha256": "3b6a58ad73c4480845017751fa0485a56753bf464c89340080055e1a51547af9"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/46/",
+      "status": 200,
+      "sha256": "339f8c7325ebba123ff0095fb2125251bc78b7490ddc7aeb5b6e7a2d4b6954a3"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/49/",
+      "status": 200,
+      "sha256": "c5dc882d11ac074cb4b158e4c96c2f960e88ee5e91d14ba9b2ca89d3713057b7"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/51/",
+      "status": 200,
+      "sha256": "00a45f1735e1595df2dddb823053cc318ce560a1703ff9a4bd89dbc352e2e31b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/54/",
+      "status": 200,
+      "sha256": "0ec290925b6b4c4445cfd20eeefd5b82653532b8c7e9f312584d529fb2e01ea5"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/58/",
+      "status": 200,
+      "sha256": "c973ebe499bc3b9dca63f6478896e615fde5932af7eb11a90db561c677b97e14"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/63/",
+      "status": 200,
+      "sha256": "8abc99dfaec60cbcdf54f5a5137cf9e809daa93842239050ccc4a5de749a5bfb"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/67/",
+      "status": 200,
+      "sha256": "821b31c2b44a92d534badcd83c0b38c32c0a36c365d21eb31d487785b097dc67"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/73/",
+      "status": 200,
+      "sha256": "073874f2ed11b1da4d41c4e9b72d19e7c36032e85ceb0a1cca93a98ca9233f68"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/92/",
+      "status": 200,
+      "sha256": "38b24dea5d4e0e7c73c6b4362eed7fb4b71947d9925c35c1138c8d170ac69136"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/98/",
+      "status": 200,
+      "sha256": "981ef2bd0a97e07e9beb73f0f97c61ab0d1485f7a88c0ee2978fc4f2091b8bfc"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/99/",
+      "status": 200,
+      "sha256": "2ce8ce51b0d61f75b60a611a5da40d31fe622f861e90837ebea995764286fba5"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/102/",
+      "status": 200,
+      "sha256": "8b0d093c87c161c8008d759487775243951e8fb72c1866a5a15e26d049377cd6"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/103/",
+      "status": 200,
+      "sha256": "4ed1c675d81ec50730db74529c188ee3ce3b4dbd669fc3a8d00250494e7ed42d"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/104/",
+      "status": 200,
+      "sha256": "63df9d5082afedd9ca9a1af4f26dcf2b68b58972b7ffeb5b0af140d35aec4bd9"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/107/",
+      "status": 200,
+      "sha256": "0f4f48a88f89e58fbbd03591f32e9ba0d578309b962a4cf794b78b4d88838860"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/108/",
+      "status": 200,
+      "sha256": "554eb6325133f075af4b77e9088880195e0fd4d20acbcac2b86c022cf129e04e"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/109/",
+      "status": 200,
+      "sha256": "6142a8dcd47db6b12e4279aa98a3cf2a7861f55b2a1edb88af663eb15cf13a07"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/111/",
+      "status": 200,
+      "sha256": "3876c814b9e6e493330c737dbed93303a2b2666f2e0a1c828fdad803f36e6b6e"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/114/",
+      "status": 200,
+      "sha256": "ff469357f8ebe58241856e28273249969651b2d69b3e8b265b2d1baaf5476e21"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/116/",
+      "status": 200,
+      "sha256": "8ee650cbbe67c40db89eb1d70f09a5794e8f312afd8dc8253a726edbec4aa178"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/118/",
+      "status": 200,
+      "sha256": "1cd2f9c8988514972f908de5bd0e5310e500b9f0f22489bc78ff8040c5071dba"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/120/",
+      "status": 200,
+      "sha256": "8a267f965d991b3f04b60ec4f993712bbff1ea473e9cdc32cbe05b818833c616"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/121/",
+      "status": 200,
+      "sha256": "23ad4c7ea222e9de25fc0229b8c4945ad661fa65ad39558854884528ef3b6bf3"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/123/",
+      "status": 200,
+      "sha256": "0567555acb2034521410b1aa3857e983e0a8bbfb64dba4ed45baf535d8600a97"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/124/",
+      "status": 200,
+      "sha256": "23ddc9a64251c760f956cda2435f688a8f572b73258634483652e85441cb6354"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/126/",
+      "status": 200,
+      "sha256": "d3d17c5540b75760ee2fb17210870877161a040d6c8a918f8875650c276ea416"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/127/",
+      "status": 200,
+      "sha256": "dbc1f108a37310a1ef196446cd6a9df2347127920f0646e226ec3f5967e8005b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/129/",
+      "status": 200,
+      "sha256": "18883a94fb1a86af58175cfc42eba0c8b3bc42a624ca8ad17f156c421f0458d6"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/132/",
+      "status": 200,
+      "sha256": "aeb0da132e6861cd175cf2ac09fcf3d995506507f203073a534597a2fca698cd"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/133/",
+      "status": 200,
+      "sha256": "3cd3c74edbcbe803c4432c63c896559a6beb7a49ef0f32cada94f4d25cc18906"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/134/",
+      "status": 200,
+      "sha256": "d6d14bf5366ae38d3dba00feaf9c0d162dc2fbcc7358cca5adf76016ecaeab7e"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/136/",
+      "status": 200,
+      "sha256": "d1f7d5d8d42f969d4c2c4c391374f247b5387b8a4d34a4175863333a2046eed0"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/137/",
+      "status": 200,
+      "sha256": "4187771bcc3c88d1b1bb69244dec460e0030a04dbf5d16090e8158ce40aa620f"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/138/",
+      "status": 200,
+      "sha256": "905ec2de72db51b8cc8bb9ed5b6d937f302e630c2e96eed41bd49dfbabf9302a"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/139/",
+      "status": 200,
+      "sha256": "9d9e9fd05ad2eefeb32cd83bb1a1cf7f53eca47421dd61aa5dd4b381b7702c0b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/145/",
+      "status": 200,
+      "sha256": "8d307485262f7d3c0c229e7cb42067da6a6a6baf05df5e7bd9eaa93094b52bcd"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/163/",
+      "status": 200,
+      "sha256": "42c06ab86af42399f2d75db480b11b3f203655524bd8b33ce6728b182a6bb600"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/176/",
+      "status": 200,
+      "sha256": "dc99f9d6550b6ef817b39c127c5c9062eae0fe0e28381b908b9c4b68251e46bf"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/178/",
+      "status": 200,
+      "sha256": "c6a46f7c18a1caa67fb216abb239f9487efaa9726b89bea79cd23fca989bc6b4"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/189/",
+      "status": 200,
+      "sha256": "98dcd2734af2fb04ddf18ae7d4868dd2b9aa515b7ddbe75d0c3107d0803f6a13"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/208/",
+      "status": 200,
+      "sha256": "b0559d3090f13978f680d30a2cdc64feb20b1e673543780a97bfaf3bd3448a35"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/239/",
+      "status": 200,
+      "sha256": "7762a7f91520ec91d1210de47ab7429d7f2d73a6f069f88b526247282c044090"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/240/",
+      "status": 200,
+      "sha256": "3286e3ba0885924f78897bc2752dc6a92c3feccdbf704fda9e576683ab8b774c"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/245/",
+      "status": 200,
+      "sha256": "31999a9d93c46d1b57d32f53fe5d54a136d5b5598fb9322398d26ba95d61a1cf"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/hormisdas/249/",
+      "status": 200,
+      "sha256": "d6ff805dccee94baf938ab82e2e8c7fce986906cea58a926335412976f03f208"
+    }
+  ],
+  "routes_before": 18153,
+  "routes_after": 18153,
+  "route_additions": [],
+  "local_readers": 65,
+  "queued_exceptions": 673
+}

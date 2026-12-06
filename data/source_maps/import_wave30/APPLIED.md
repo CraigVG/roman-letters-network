@@ -17,3 +17,7 @@ python3 -B data/source_maps/import_wave28/apply_wave28.py --packet "$packet" --r
 ```
 
 Add `--rollback` to the apply command on a release copy. Rehearsal changed 56 rows on apply and 56 on rollback, with zero changes on repeat. A stale L6208 was refused. A simulated error on the final update rolled the complete transaction back to wave 29. Full-table comparisons verified exactly the journaled fields changed, both ID sequences matched the baseline, and L6235 and L6192 were byte-identical in every column. SQLite integrity and foreign keys passed. The scholarly validator reported zero errors, 4,390 warnings (one fewer than wave 29) and 14 previously reviewed false positives. The sender/recipient-name warning cleared on L6023.
+
+## Publication
+
+Content commit `236c6dd04b86394841c2609542f0b858cc8d69f6` passed the Node 22.23.5 build. All 18,153 previous route indexes remain and the export contains 18,153. Both wave 29 backups matched their 32,410-file manifest. After rsync every one of the 32,410 files in each root matched the new export. All 130 post-deployment HTTPS checks passed, including every reviewed Hormisdas letter on both domains. [Deployment evidence](deployment.json)
