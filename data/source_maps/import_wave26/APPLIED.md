@@ -17,3 +17,7 @@ python3 -B data/source_maps/import_wave15/apply_wave15.py --packet "$packet"
 Add `--root PATH --rollback` to the apply command to restore a catalogue copy. Two preparations produced identical journal hashes. Rehearsal apply and rollback each changed 114 rows and no queues. Repeating either operation changed zero rows. A stale Ep. 960 Greek field blocked replay. SQLite integrity and foreign keys passed. Full-table comparisons found exactly 114 changed English and 59 changed Greek fields. All values matched the journal before and after. The entire Ep. 969 row matched wave 25.
 
 The scholarly validator returned zero errors and 14 previously reviewed false positives. Warnings rose from 4,392 to 4,393. The sender/recipient-name warning appeared on L15384, L15451 and L15502 and cleared on L15470 and L15471. Step 5 found 673 queued exceptions, zero untracked, zero translation headers, zero very short translations and zero duplicate groups above two.
+
+## Publication
+
+Content commit `0be5497da2ffb9401a6f4b875d4ea670e4d05751` passed the Node 22.23.5 production build. The export retained all 18,141 directory indexes. Each independent backup matched wave 25’s 32,395-file manifest. After rsync, all 32,391 files in each document root matched the verified export. All 230 HTTPS checks returned the expected reader bytes, including Epp. 929, 960, 987 and 989 and the retained Ep. 969 on each domain. See `deployment.json` for URLs, response digests and backup locations.
