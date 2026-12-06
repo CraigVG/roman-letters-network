@@ -564,7 +564,6 @@ id,collection,action,modern_present,already_in_quarantine,reason
 17078,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 17156,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 17246,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-17422,isidore_pelusium,prepare audited translation from verified witness,True,False,Wave 3 corrected original
 17499,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 17931,isidore_pelusium,catalogue only; do not translate editorial material,False,False,Previous modern body withdrawn; consult the catalogue disposition before translating
 17933,isidore_pelusium,catalogue only; do not translate editorial material,False,False,Previous modern body withdrawn; consult the catalogue disposition before translating

@@ -99,10 +99,12 @@ export function VersionTabs({
   const duncombe = translationUrl?.includes("libanius_02_16_letters_to_julian");
   const attributionUnverified = translationSource === 'project_english_unverified';
   const earlierProject = translationSource === "modern_libanius_retranslated_v1" && !duncombe;
+  const publishedSynesius = translationSource === 'roman_letters_project' &&
+    translationUrl?.startsWith('https://www.livius.org/sources/content/synesius/');
   const projectEnglish = englishWitness === 'project';
   const tabs: { key: TranslationKey; label: string }[] = [
     { key: 'modern', label: isScholarlyTranslation ? 'English Translation' : 'Modern English' },
-    { key: 'english', label: projectEnglish ? 'Project English' : englishWitness === 'shuckburgh' ? 'Shuckburgh' : duncombe ? 'Duncombe (1784)' : earlierProject ? 'Earlier project translation' : attributionUnverified ? 'Earlier English witness' : (isScholarlyTranslation || translationSource?.startsWith('modernized_existing_')) ? 'Published English' : '19th-Century Translation' },
+    { key: 'english', label: projectEnglish ? 'Project English' : englishWitness === 'shuckburgh' ? 'Shuckburgh' : publishedSynesius ? 'Published English (Livius)' : duncombe ? 'Duncombe (1784)' : earlierProject ? 'Earlier project translation' : attributionUnverified ? 'Earlier English witness' : (isScholarlyTranslation || translationSource?.startsWith('modernized_existing_')) ? 'Published English' : '19th-Century Translation' },
   ];
 
   const availableTabs = tabs.filter((tab) => {
