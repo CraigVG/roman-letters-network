@@ -28,3 +28,7 @@ python3 -B data/source_maps/import_wave15/verify_export.py --packet "$packet" --
 ```
 
 For database rollback pass `--root PATH --rollback` to the apply command on a release copy. Two preparations gave the same journal hash. Rehearsal apply and rollback each changed 40 rows. Repeated operations changed zero. Rollback restored the wave 19 fingerprint and both queue hashes. An altered English field on L282 blocked replay. The production receipt records the independent backups of the two wave 19 document roots.
+
+## Publication
+
+Content commit `f0e7dd3c0719c2cff29f9aaa19328453d81c03a8` passed the Node 22.23.5 production build. The export retained all 18,140 directory indexes. Each independent backup matched wave 19’s 32,394-file manifest. After rsync, all 32,392 files in each document root matched the verified export. All 80 HTTPS checks returned the expected reader bytes, including Jerome 113, 114, 137 and 146 on each domain. See `deployment.json` for URLs, response digests and backup locations.

@@ -1,0 +1,1044 @@
+{
+  "content_commit": "f0e7dd3c0719c2cff29f9aaa19328453d81c03a8",
+  "previous_receipt": "8e7158d91c607e91f2e003c52ac08c804694975c",
+  "verified_utc": "2026-12-06T09:44:26.614294+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32392,
+    "bytes": 1377139953,
+    "sha256": "53823768ac8d781f29b3639753e0c2e159df35ae05e51d2d1f3d0c5e9ea7a712"
+  },
+  "prior_manifest": {
+    "files": 32394,
+    "bytes": 1377149426,
+    "sha256": "24a4303eb36f99ed3792b48ecde96cce48fe8900126f84730297f6a92483c1bf"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave20-b329b6b",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave20-b329b6b"
+  },
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4389,
+      "REVIEWED FALSE POSITIVES": 14
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4393,
+      "REVIEWED FALSE POSITIVES": 14
+    }
+  },
+  "warning_changes": {
+    "166": {
+      "before": [],
+      "after": [
+        [
+          "WARNING",
+          "No sender/recipient names found in translation"
+        ]
+      ]
+    },
+    "170": {
+      "before": [],
+      "after": [
+        [
+          "WARNING",
+          "No sender/recipient names found in translation"
+        ]
+      ]
+    },
+    "178": {
+      "before": [],
+      "after": [
+        [
+          "WARNING",
+          "No sender/recipient names found in translation"
+        ]
+      ]
+    },
+    "227": {
+      "before": [],
+      "after": [
+        [
+          "WARNING",
+          "No sender/recipient names found in translation"
+        ]
+      ]
+    }
+  },
+  "audit_verdicts": {
+    "pass": 39,
+    "fix": 1
+  },
+  "held": {},
+  "modern_english_fields": 40,
+  "original_fields": 0,
+  "preserved_null_originals": 34,
+  "before_summary": "before: 40 imported readers and 0 exclusions verified; 18140 routes; 673 queued exceptions, zero untracked.",
+  "after_summary": "after: 40 imported readers and 0 exclusions verified; 18140 routes; 673 queued exceptions, zero untracked.",
+  "before_live": [
+    {
+      "id": 163,
+      "url": "https://romanletters.org/letters/jerome/2/",
+      "status": 200,
+      "sha256": "3e5e098ac5e96d43422974cc0b41e3db5584cde1d63c164908292f4a0fe68720"
+    },
+    {
+      "id": 165,
+      "url": "https://romanletters.org/letters/jerome/4/",
+      "status": 200,
+      "sha256": "f1c5e46ddb356bda2b366996d7a8a24cd506aa554cb753a9fb769644167f6ed3"
+    },
+    {
+      "id": 166,
+      "url": "https://romanletters.org/letters/jerome/5/",
+      "status": 200,
+      "sha256": "6e50163b310f7c6b39bc97442416dd3dc9a7a4dc7c07588e09cb23a2a8b6e91e"
+    },
+    {
+      "id": 167,
+      "url": "https://romanletters.org/letters/jerome/6/",
+      "status": 200,
+      "sha256": "d4e09ce354e81dbac08091dd4b866e637f8b5b045c8b05fb5ff9c6b8ce3859bc"
+    },
+    {
+      "id": 169,
+      "url": "https://romanletters.org/letters/jerome/8/",
+      "status": 200,
+      "sha256": "5061d893ea7eaf82804f032410540e94c99537806d43604947b40539fb597ad0"
+    },
+    {
+      "id": 170,
+      "url": "https://romanletters.org/letters/jerome/9/",
+      "status": 200,
+      "sha256": "a32cb3964ba74518b5822f8c41639d87a481a6d26e8fd99eb841b1b5c3a9e772"
+    },
+    {
+      "id": 172,
+      "url": "https://romanletters.org/letters/jerome/11/",
+      "status": 200,
+      "sha256": "84647191f45bf3de7d1193c234a7e187ee6d8472dc914466222147ca62a2f7d9"
+    },
+    {
+      "id": 173,
+      "url": "https://romanletters.org/letters/jerome/12/",
+      "status": 200,
+      "sha256": "7c10bc00c26bd0cba87b423a04cbecbfde2e7fcb9807cd3762e93beffc7a03ac"
+    },
+    {
+      "id": 174,
+      "url": "https://romanletters.org/letters/jerome/13/",
+      "status": 200,
+      "sha256": "dfce4d0ebcf788f0621b88ba020ef95fc8144360100e1e7c6262182a9b4c7a1a"
+    },
+    {
+      "id": 175,
+      "url": "https://romanletters.org/letters/jerome/14/",
+      "status": 200,
+      "sha256": "e880d098e0428fa254e5faf82d863faacfb3e1517c0ed5c65a7c3b373d1edfdc"
+    },
+    {
+      "id": 176,
+      "url": "https://romanletters.org/letters/jerome/15/",
+      "status": 200,
+      "sha256": "e8e77fcbef386615dca4140980538d6c64e7bf589b15a25e3d42a9832013a6f3"
+    },
+    {
+      "id": 177,
+      "url": "https://romanletters.org/letters/jerome/16/",
+      "status": 200,
+      "sha256": "69e4ef0104adb475f5feb0a4fd1614861cbcfa81e0e4dad7f552a22348893fe1"
+    },
+    {
+      "id": 178,
+      "url": "https://romanletters.org/letters/jerome/17/",
+      "status": 200,
+      "sha256": "119fb5d86c67a4e50473628f16682720926776d787f80e07921d8056befc3489"
+    },
+    {
+      "id": 184,
+      "url": "https://romanletters.org/letters/jerome/23/",
+      "status": 200,
+      "sha256": "e0f148b30953cb8e380f87521d71b6e56a24410c853aa85470db960a2eb37354"
+    },
+    {
+      "id": 185,
+      "url": "https://romanletters.org/letters/jerome/24/",
+      "status": 200,
+      "sha256": "39a0316440f514898d5acc14a0abc0890a6592e90cac81490c875a5f6301392d"
+    },
+    {
+      "id": 188,
+      "url": "https://romanletters.org/letters/jerome/27/",
+      "status": 200,
+      "sha256": "03265baa176b3c59159178e9e60d85340e2231f03165996e0510f2685c0bccbb"
+    },
+    {
+      "id": 192,
+      "url": "https://romanletters.org/letters/jerome/31/",
+      "status": 200,
+      "sha256": "1aa030b78ab1392fb01c6f2dd89130c6c04f946d804a32057c6dd0e52252267e"
+    },
+    {
+      "id": 193,
+      "url": "https://romanletters.org/letters/jerome/32/",
+      "status": 200,
+      "sha256": "314c97353582ced8d386f313bba974c027e87145b5f12e2586f3e068e7fb8587"
+    },
+    {
+      "id": 194,
+      "url": "https://romanletters.org/letters/jerome/33/",
+      "status": 200,
+      "sha256": "914e1788e354c70f6bfb76ac7cbc474faf70eeed8ae4fdc5e6b359d0add71df6"
+    },
+    {
+      "id": 201,
+      "url": "https://romanletters.org/letters/jerome/40/",
+      "status": 200,
+      "sha256": "855c27e7f3960ffd8c3ee4f568dd4fc8d85fb0e822659f44f53cdfd56db9158d"
+    },
+    {
+      "id": 202,
+      "url": "https://romanletters.org/letters/jerome/41/",
+      "status": 200,
+      "sha256": "845bf9ad6eec2f273d0ea678f2cdc895fa9e2e5e0030ef5e27297ef70a957c90"
+    },
+    {
+      "id": 203,
+      "url": "https://romanletters.org/letters/jerome/42/",
+      "status": 200,
+      "sha256": "46bbb15e0a8084f8e76ddb4ffb647e98a0919d9c77062ff238e79b136a7a0647"
+    },
+    {
+      "id": 204,
+      "url": "https://romanletters.org/letters/jerome/43/",
+      "status": 200,
+      "sha256": "9caab9fc414225e81eae9ffaf26f7638cf17ab9f1ae1a036804af919b41f0e18"
+    },
+    {
+      "id": 205,
+      "url": "https://romanletters.org/letters/jerome/44/",
+      "status": 200,
+      "sha256": "a0280489ae56a94b5f8c512bcba2ebe00b1571db25c7588766c559be180032ad"
+    },
+    {
+      "id": 206,
+      "url": "https://romanletters.org/letters/jerome/45/",
+      "status": 200,
+      "sha256": "24442f81629c0335b2bd2869a9297e5afe05c13ca7f0c38bf8f52b5a1077c7cc"
+    },
+    {
+      "id": 227,
+      "url": "https://romanletters.org/letters/jerome/68/",
+      "status": 200,
+      "sha256": "a4628e4b234ea95424cbd78c377135e1508df91b8677753e625a1e37e33833af"
+    },
+    {
+      "id": 234,
+      "url": "https://romanletters.org/letters/jerome/75/",
+      "status": 200,
+      "sha256": "c6f2614852ad5bf76a6ac5ce10244aa284c97e738cb2ea146cdc005bacbe526a"
+    },
+    {
+      "id": 236,
+      "url": "https://romanletters.org/letters/jerome/77/",
+      "status": 200,
+      "sha256": "8f95333acdd098e4fcaeb0bd9d89fcbb42c1f8ff90a6f1575d6f67a6c9b9b66c"
+    },
+    {
+      "id": 246,
+      "url": "https://romanletters.org/letters/jerome/87/",
+      "status": 200,
+      "sha256": "088061782b02c22213f8716f5a0bc14aaeee834c0e151309c6c599492b12adb2"
+    },
+    {
+      "id": 248,
+      "url": "https://romanletters.org/letters/jerome/89/",
+      "status": 200,
+      "sha256": "0c7b2af73db801c65ffb5d539309fc87f982eaf01f6d5f92623762ec5cbf0e13"
+    },
+    {
+      "id": 249,
+      "url": "https://romanletters.org/letters/jerome/90/",
+      "status": 200,
+      "sha256": "605e3e1f50bdf8536d990424ba14b6af8402d09edca44f17b053085794d23d72"
+    },
+    {
+      "id": 250,
+      "url": "https://romanletters.org/letters/jerome/91/",
+      "status": 200,
+      "sha256": "8acc18dbcfac5cf5ca0dbee29a5d21595dea86e0b615f0fcb47963fd620eb53b"
+    },
+    {
+      "id": 254,
+      "url": "https://romanletters.org/letters/jerome/95/",
+      "status": 200,
+      "sha256": "f862b99bdfb302c2020fc1d482fd40357556179e518289c5f68e346bdc2ad17d"
+    },
+    {
+      "id": 258,
+      "url": "https://romanletters.org/letters/jerome/99/",
+      "status": 200,
+      "sha256": "055d49068520ac4ba86f276d0a234f004b7b68d272c207d085287a8b053b9a02"
+    },
+    {
+      "id": 264,
+      "url": "https://romanletters.org/letters/jerome/113/",
+      "status": 200,
+      "sha256": "efcc3b8f4bf001bf87cdd8143573624ed32465acd9d86b15ab78b695be95b5ef"
+    },
+    {
+      "id": 265,
+      "url": "https://romanletters.org/letters/jerome/114/",
+      "status": 200,
+      "sha256": "f26abb61643ccb5bf5f0034528c99a06620139393ecc5c2db7c51f25fd38c9f6"
+    },
+    {
+      "id": 282,
+      "url": "https://romanletters.org/letters/jerome/137/",
+      "status": 200,
+      "sha256": "cdcc92d7ed0b1d2cb975eb70fc0b4c20200ae34ffd7d9b017af09c78e0f97d87"
+    },
+    {
+      "id": 283,
+      "url": "https://romanletters.org/letters/jerome/138/",
+      "status": 200,
+      "sha256": "87b24a3fb598b30c9718ba3d6308f17da184896a4f9d034ec8f48707bd12f1c7"
+    },
+    {
+      "id": 284,
+      "url": "https://romanletters.org/letters/jerome/139/",
+      "status": 200,
+      "sha256": "8341fd554730fbe9aea6cf5992057696486fc3eb43f11d4aa88df4fb186d7570"
+    },
+    {
+      "id": 288,
+      "url": "https://romanletters.org/letters/jerome/146/",
+      "status": 200,
+      "sha256": "6ea40a065ffdd89d5b30badb417a41dc4bdb8b0020e35f90d613eaf393a710fa"
+    },
+    {
+      "id": 163,
+      "url": "https://scholarly.romanletters.org/letters/jerome/2/",
+      "status": 200,
+      "sha256": "3e5e098ac5e96d43422974cc0b41e3db5584cde1d63c164908292f4a0fe68720"
+    },
+    {
+      "id": 165,
+      "url": "https://scholarly.romanletters.org/letters/jerome/4/",
+      "status": 200,
+      "sha256": "f1c5e46ddb356bda2b366996d7a8a24cd506aa554cb753a9fb769644167f6ed3"
+    },
+    {
+      "id": 166,
+      "url": "https://scholarly.romanletters.org/letters/jerome/5/",
+      "status": 200,
+      "sha256": "6e50163b310f7c6b39bc97442416dd3dc9a7a4dc7c07588e09cb23a2a8b6e91e"
+    },
+    {
+      "id": 167,
+      "url": "https://scholarly.romanletters.org/letters/jerome/6/",
+      "status": 200,
+      "sha256": "d4e09ce354e81dbac08091dd4b866e637f8b5b045c8b05fb5ff9c6b8ce3859bc"
+    },
+    {
+      "id": 169,
+      "url": "https://scholarly.romanletters.org/letters/jerome/8/",
+      "status": 200,
+      "sha256": "5061d893ea7eaf82804f032410540e94c99537806d43604947b40539fb597ad0"
+    },
+    {
+      "id": 170,
+      "url": "https://scholarly.romanletters.org/letters/jerome/9/",
+      "status": 200,
+      "sha256": "a32cb3964ba74518b5822f8c41639d87a481a6d26e8fd99eb841b1b5c3a9e772"
+    },
+    {
+      "id": 172,
+      "url": "https://scholarly.romanletters.org/letters/jerome/11/",
+      "status": 200,
+      "sha256": "84647191f45bf3de7d1193c234a7e187ee6d8472dc914466222147ca62a2f7d9"
+    },
+    {
+      "id": 173,
+      "url": "https://scholarly.romanletters.org/letters/jerome/12/",
+      "status": 200,
+      "sha256": "7c10bc00c26bd0cba87b423a04cbecbfde2e7fcb9807cd3762e93beffc7a03ac"
+    },
+    {
+      "id": 174,
+      "url": "https://scholarly.romanletters.org/letters/jerome/13/",
+      "status": 200,
+      "sha256": "dfce4d0ebcf788f0621b88ba020ef95fc8144360100e1e7c6262182a9b4c7a1a"
+    },
+    {
+      "id": 175,
+      "url": "https://scholarly.romanletters.org/letters/jerome/14/",
+      "status": 200,
+      "sha256": "e880d098e0428fa254e5faf82d863faacfb3e1517c0ed5c65a7c3b373d1edfdc"
+    },
+    {
+      "id": 176,
+      "url": "https://scholarly.romanletters.org/letters/jerome/15/",
+      "status": 200,
+      "sha256": "e8e77fcbef386615dca4140980538d6c64e7bf589b15a25e3d42a9832013a6f3"
+    },
+    {
+      "id": 177,
+      "url": "https://scholarly.romanletters.org/letters/jerome/16/",
+      "status": 200,
+      "sha256": "69e4ef0104adb475f5feb0a4fd1614861cbcfa81e0e4dad7f552a22348893fe1"
+    },
+    {
+      "id": 178,
+      "url": "https://scholarly.romanletters.org/letters/jerome/17/",
+      "status": 200,
+      "sha256": "119fb5d86c67a4e50473628f16682720926776d787f80e07921d8056befc3489"
+    },
+    {
+      "id": 184,
+      "url": "https://scholarly.romanletters.org/letters/jerome/23/",
+      "status": 200,
+      "sha256": "e0f148b30953cb8e380f87521d71b6e56a24410c853aa85470db960a2eb37354"
+    },
+    {
+      "id": 185,
+      "url": "https://scholarly.romanletters.org/letters/jerome/24/",
+      "status": 200,
+      "sha256": "39a0316440f514898d5acc14a0abc0890a6592e90cac81490c875a5f6301392d"
+    },
+    {
+      "id": 188,
+      "url": "https://scholarly.romanletters.org/letters/jerome/27/",
+      "status": 200,
+      "sha256": "03265baa176b3c59159178e9e60d85340e2231f03165996e0510f2685c0bccbb"
+    },
+    {
+      "id": 192,
+      "url": "https://scholarly.romanletters.org/letters/jerome/31/",
+      "status": 200,
+      "sha256": "1aa030b78ab1392fb01c6f2dd89130c6c04f946d804a32057c6dd0e52252267e"
+    },
+    {
+      "id": 193,
+      "url": "https://scholarly.romanletters.org/letters/jerome/32/",
+      "status": 200,
+      "sha256": "314c97353582ced8d386f313bba974c027e87145b5f12e2586f3e068e7fb8587"
+    },
+    {
+      "id": 194,
+      "url": "https://scholarly.romanletters.org/letters/jerome/33/",
+      "status": 200,
+      "sha256": "914e1788e354c70f6bfb76ac7cbc474faf70eeed8ae4fdc5e6b359d0add71df6"
+    },
+    {
+      "id": 201,
+      "url": "https://scholarly.romanletters.org/letters/jerome/40/",
+      "status": 200,
+      "sha256": "855c27e7f3960ffd8c3ee4f568dd4fc8d85fb0e822659f44f53cdfd56db9158d"
+    },
+    {
+      "id": 202,
+      "url": "https://scholarly.romanletters.org/letters/jerome/41/",
+      "status": 200,
+      "sha256": "845bf9ad6eec2f273d0ea678f2cdc895fa9e2e5e0030ef5e27297ef70a957c90"
+    },
+    {
+      "id": 203,
+      "url": "https://scholarly.romanletters.org/letters/jerome/42/",
+      "status": 200,
+      "sha256": "46bbb15e0a8084f8e76ddb4ffb647e98a0919d9c77062ff238e79b136a7a0647"
+    },
+    {
+      "id": 204,
+      "url": "https://scholarly.romanletters.org/letters/jerome/43/",
+      "status": 200,
+      "sha256": "9caab9fc414225e81eae9ffaf26f7638cf17ab9f1ae1a036804af919b41f0e18"
+    },
+    {
+      "id": 205,
+      "url": "https://scholarly.romanletters.org/letters/jerome/44/",
+      "status": 200,
+      "sha256": "a0280489ae56a94b5f8c512bcba2ebe00b1571db25c7588766c559be180032ad"
+    },
+    {
+      "id": 206,
+      "url": "https://scholarly.romanletters.org/letters/jerome/45/",
+      "status": 200,
+      "sha256": "24442f81629c0335b2bd2869a9297e5afe05c13ca7f0c38bf8f52b5a1077c7cc"
+    },
+    {
+      "id": 227,
+      "url": "https://scholarly.romanletters.org/letters/jerome/68/",
+      "status": 200,
+      "sha256": "a4628e4b234ea95424cbd78c377135e1508df91b8677753e625a1e37e33833af"
+    },
+    {
+      "id": 234,
+      "url": "https://scholarly.romanletters.org/letters/jerome/75/",
+      "status": 200,
+      "sha256": "c6f2614852ad5bf76a6ac5ce10244aa284c97e738cb2ea146cdc005bacbe526a"
+    },
+    {
+      "id": 236,
+      "url": "https://scholarly.romanletters.org/letters/jerome/77/",
+      "status": 200,
+      "sha256": "8f95333acdd098e4fcaeb0bd9d89fcbb42c1f8ff90a6f1575d6f67a6c9b9b66c"
+    },
+    {
+      "id": 246,
+      "url": "https://scholarly.romanletters.org/letters/jerome/87/",
+      "status": 200,
+      "sha256": "088061782b02c22213f8716f5a0bc14aaeee834c0e151309c6c599492b12adb2"
+    },
+    {
+      "id": 248,
+      "url": "https://scholarly.romanletters.org/letters/jerome/89/",
+      "status": 200,
+      "sha256": "0c7b2af73db801c65ffb5d539309fc87f982eaf01f6d5f92623762ec5cbf0e13"
+    },
+    {
+      "id": 249,
+      "url": "https://scholarly.romanletters.org/letters/jerome/90/",
+      "status": 200,
+      "sha256": "605e3e1f50bdf8536d990424ba14b6af8402d09edca44f17b053085794d23d72"
+    },
+    {
+      "id": 250,
+      "url": "https://scholarly.romanletters.org/letters/jerome/91/",
+      "status": 200,
+      "sha256": "8acc18dbcfac5cf5ca0dbee29a5d21595dea86e0b615f0fcb47963fd620eb53b"
+    },
+    {
+      "id": 254,
+      "url": "https://scholarly.romanletters.org/letters/jerome/95/",
+      "status": 200,
+      "sha256": "f862b99bdfb302c2020fc1d482fd40357556179e518289c5f68e346bdc2ad17d"
+    },
+    {
+      "id": 258,
+      "url": "https://scholarly.romanletters.org/letters/jerome/99/",
+      "status": 200,
+      "sha256": "055d49068520ac4ba86f276d0a234f004b7b68d272c207d085287a8b053b9a02"
+    },
+    {
+      "id": 264,
+      "url": "https://scholarly.romanletters.org/letters/jerome/113/",
+      "status": 200,
+      "sha256": "efcc3b8f4bf001bf87cdd8143573624ed32465acd9d86b15ab78b695be95b5ef"
+    },
+    {
+      "id": 265,
+      "url": "https://scholarly.romanletters.org/letters/jerome/114/",
+      "status": 200,
+      "sha256": "f26abb61643ccb5bf5f0034528c99a06620139393ecc5c2db7c51f25fd38c9f6"
+    },
+    {
+      "id": 282,
+      "url": "https://scholarly.romanletters.org/letters/jerome/137/",
+      "status": 200,
+      "sha256": "cdcc92d7ed0b1d2cb975eb70fc0b4c20200ae34ffd7d9b017af09c78e0f97d87"
+    },
+    {
+      "id": 283,
+      "url": "https://scholarly.romanletters.org/letters/jerome/138/",
+      "status": 200,
+      "sha256": "87b24a3fb598b30c9718ba3d6308f17da184896a4f9d034ec8f48707bd12f1c7"
+    },
+    {
+      "id": 284,
+      "url": "https://scholarly.romanletters.org/letters/jerome/139/",
+      "status": 200,
+      "sha256": "8341fd554730fbe9aea6cf5992057696486fc3eb43f11d4aa88df4fb186d7570"
+    },
+    {
+      "id": 288,
+      "url": "https://scholarly.romanletters.org/letters/jerome/146/",
+      "status": 200,
+      "sha256": "6ea40a065ffdd89d5b30badb417a41dc4bdb8b0020e35f90d613eaf393a710fa"
+    }
+  ],
+  "after_live": [
+    {
+      "id": 163,
+      "url": "https://romanletters.org/letters/jerome/2/",
+      "status": 200,
+      "sha256": "7b266ae0e5e22c4a4c0ce276cea10dc56138f433b0048d71e86fe97c5fd0e581"
+    },
+    {
+      "id": 165,
+      "url": "https://romanletters.org/letters/jerome/4/",
+      "status": 200,
+      "sha256": "9e5d642c3209b659bdebb7d7025eae6d44d0a2db54dff505337c44264e1d57b5"
+    },
+    {
+      "id": 166,
+      "url": "https://romanletters.org/letters/jerome/5/",
+      "status": 200,
+      "sha256": "915acb1bd6bc68983b5f34dd6e9eac71ad8ccdf75488acda33de1be1752fdeaf"
+    },
+    {
+      "id": 167,
+      "url": "https://romanletters.org/letters/jerome/6/",
+      "status": 200,
+      "sha256": "7b5b4d243a5dd72b6204a185b2338aa5b76abce5b8d055e1290e3bec3ab4dc0e"
+    },
+    {
+      "id": 169,
+      "url": "https://romanletters.org/letters/jerome/8/",
+      "status": 200,
+      "sha256": "7078a4088113200e9499894a9fe6c63068eb669c1c5aa81657dba786501a0e9d"
+    },
+    {
+      "id": 170,
+      "url": "https://romanletters.org/letters/jerome/9/",
+      "status": 200,
+      "sha256": "adae1e3037554e835a63622fa8d4f9b5dc9dfa78983bc0e51dfab46230158f9b"
+    },
+    {
+      "id": 172,
+      "url": "https://romanletters.org/letters/jerome/11/",
+      "status": 200,
+      "sha256": "58a18ba767e27562c559a7a811ad08b28051fa33149a0ddc137844ed2524498b"
+    },
+    {
+      "id": 173,
+      "url": "https://romanletters.org/letters/jerome/12/",
+      "status": 200,
+      "sha256": "014055e3a0f1325c4fcdea4a41c2ebb22ea60fdb52aec25fda79fbc238a75bfb"
+    },
+    {
+      "id": 174,
+      "url": "https://romanletters.org/letters/jerome/13/",
+      "status": 200,
+      "sha256": "4eb2511758396cc4597b3632ba74c61cc1b0cb05ab441d234c74c0572b882cb7"
+    },
+    {
+      "id": 175,
+      "url": "https://romanletters.org/letters/jerome/14/",
+      "status": 200,
+      "sha256": "28d2ab88d1333ffae55a40a0f28a36c3ba22673ce26925a9b8702f0cef4d228d"
+    },
+    {
+      "id": 176,
+      "url": "https://romanletters.org/letters/jerome/15/",
+      "status": 200,
+      "sha256": "11911437002abfc06d0a80c385d9f7014086e5e2bed178d70fb74ff655362a70"
+    },
+    {
+      "id": 177,
+      "url": "https://romanletters.org/letters/jerome/16/",
+      "status": 200,
+      "sha256": "746c70a7e0edf056b790372304c5117e3077168e580be4d64b7482deb82dd2e7"
+    },
+    {
+      "id": 178,
+      "url": "https://romanletters.org/letters/jerome/17/",
+      "status": 200,
+      "sha256": "d366718914e9fa1544eeb35ba1378f9d0defdc796017516f237082e40bf56f39"
+    },
+    {
+      "id": 184,
+      "url": "https://romanletters.org/letters/jerome/23/",
+      "status": 200,
+      "sha256": "ec42e4df92782eb2638c8a3a8d46a2856fdfbf8cce350b0ae4addac4afe9d068"
+    },
+    {
+      "id": 185,
+      "url": "https://romanletters.org/letters/jerome/24/",
+      "status": 200,
+      "sha256": "7b294a053693db72af36bcba1357694a15a8e0f1d923cc6a89192457b2c81174"
+    },
+    {
+      "id": 188,
+      "url": "https://romanletters.org/letters/jerome/27/",
+      "status": 200,
+      "sha256": "0fa2ce5fcce598a037c5cb9c45b94e72077ca35e1698ce359fa445760a7a4db4"
+    },
+    {
+      "id": 192,
+      "url": "https://romanletters.org/letters/jerome/31/",
+      "status": 200,
+      "sha256": "776f3c9e8ab387b6154052f8d64e28fd4e2a12a0aab7ce089265e6c76d366373"
+    },
+    {
+      "id": 193,
+      "url": "https://romanletters.org/letters/jerome/32/",
+      "status": 200,
+      "sha256": "85b7534e469944c76667f56b7fbd24d825125f755d8380fb74b439cc09e3b36d"
+    },
+    {
+      "id": 194,
+      "url": "https://romanletters.org/letters/jerome/33/",
+      "status": 200,
+      "sha256": "2effe3c209df4a2ea3d0e6b9e32625487030493bacc28abc815929367bd3603e"
+    },
+    {
+      "id": 201,
+      "url": "https://romanletters.org/letters/jerome/40/",
+      "status": 200,
+      "sha256": "8c71d4390d84f234eb2acef3316ef55f035a5e8280152912faa4df62696b6ff5"
+    },
+    {
+      "id": 202,
+      "url": "https://romanletters.org/letters/jerome/41/",
+      "status": 200,
+      "sha256": "726cc1d6ca3acc7ceb296f399acabe10566fae4154114f8bb5a0fcd2473342f8"
+    },
+    {
+      "id": 203,
+      "url": "https://romanletters.org/letters/jerome/42/",
+      "status": 200,
+      "sha256": "1608ca46b99416d7849c6c752dbd7cf3acdd722a353a95d6f79a6387975b8fa5"
+    },
+    {
+      "id": 204,
+      "url": "https://romanletters.org/letters/jerome/43/",
+      "status": 200,
+      "sha256": "089b786cd7923928317ba4278974c6e187dd41b450ab15c9c27eb1518def0969"
+    },
+    {
+      "id": 205,
+      "url": "https://romanletters.org/letters/jerome/44/",
+      "status": 200,
+      "sha256": "01714691b7670fcf7e683685e6ae3dc0d052b426263247421b1d3fbb9abbc209"
+    },
+    {
+      "id": 206,
+      "url": "https://romanletters.org/letters/jerome/45/",
+      "status": 200,
+      "sha256": "6181b0e439ec1d3fdb2ac999efe41b26d057349da417bfe114c4370d3b0c088b"
+    },
+    {
+      "id": 227,
+      "url": "https://romanletters.org/letters/jerome/68/",
+      "status": 200,
+      "sha256": "afd6abec1f169a399798db6107a8e02e10f07df5f286be31460b03873ac53cad"
+    },
+    {
+      "id": 234,
+      "url": "https://romanletters.org/letters/jerome/75/",
+      "status": 200,
+      "sha256": "85c8ce22689e5a8d88d638a1718aa4a31415eb3e6e9aeb568a7cd88e86da393c"
+    },
+    {
+      "id": 236,
+      "url": "https://romanletters.org/letters/jerome/77/",
+      "status": 200,
+      "sha256": "863604c997d6c2548dc852f73173a975e433a97686c806ab6131da693f5b2883"
+    },
+    {
+      "id": 246,
+      "url": "https://romanletters.org/letters/jerome/87/",
+      "status": 200,
+      "sha256": "ef7e0a31cbe72b7b7007cca19c4ab198a9eb436e297d0a0382ca4a3f846f0afe"
+    },
+    {
+      "id": 248,
+      "url": "https://romanletters.org/letters/jerome/89/",
+      "status": 200,
+      "sha256": "c68d63e32c3aaff913e975d5e3b2da002ce92351b9f177c0438eb77a262a90b6"
+    },
+    {
+      "id": 249,
+      "url": "https://romanletters.org/letters/jerome/90/",
+      "status": 200,
+      "sha256": "3caea2f93185a0e67481188d6f6311a2a68fc382cd09df35289ddf672bcc3248"
+    },
+    {
+      "id": 250,
+      "url": "https://romanletters.org/letters/jerome/91/",
+      "status": 200,
+      "sha256": "968f4d8467047069d48f3268f2288b750720eccc0a2962b63f273f7129ee2441"
+    },
+    {
+      "id": 254,
+      "url": "https://romanletters.org/letters/jerome/95/",
+      "status": 200,
+      "sha256": "3e1aa3a9f20d3b811bd532ec3bf2dd30ce40b06c0bb7bba6254932ad1072b2dd"
+    },
+    {
+      "id": 258,
+      "url": "https://romanletters.org/letters/jerome/99/",
+      "status": 200,
+      "sha256": "868e23c7f6b1a099ecfa4396d4acb879a5d4bac2e638eb243af8a7a56e57d6ba"
+    },
+    {
+      "id": 264,
+      "url": "https://romanletters.org/letters/jerome/113/",
+      "status": 200,
+      "sha256": "1345d05d99d95379e1bba29bbd5305b7bba27122cef011f62567b6dc8a62494b"
+    },
+    {
+      "id": 265,
+      "url": "https://romanletters.org/letters/jerome/114/",
+      "status": 200,
+      "sha256": "402efc7b5ad3400bd6fd638b24a82cda77f0964584eb1df2df45b75d504811fd"
+    },
+    {
+      "id": 282,
+      "url": "https://romanletters.org/letters/jerome/137/",
+      "status": 200,
+      "sha256": "e7ec160cc9cb09e307b500945cdc7a67b0f166ae41bec9b30a8aafb5bc026eed"
+    },
+    {
+      "id": 283,
+      "url": "https://romanletters.org/letters/jerome/138/",
+      "status": 200,
+      "sha256": "50367cc7272e5bbe12cd72c7aeeea20b7483eb98a932f0c20bcf382fa1ab4b98"
+    },
+    {
+      "id": 284,
+      "url": "https://romanletters.org/letters/jerome/139/",
+      "status": 200,
+      "sha256": "d0ec5c2fc915a592bed2c9ceffbcf73680b9e6ad8aecf22fc42130ba61e884e2"
+    },
+    {
+      "id": 288,
+      "url": "https://romanletters.org/letters/jerome/146/",
+      "status": 200,
+      "sha256": "376f0c325a9e2dbb913a85f7582dc96b2e97a19f1812ed51cb8e43cfc71817c2"
+    },
+    {
+      "id": 163,
+      "url": "https://scholarly.romanletters.org/letters/jerome/2/",
+      "status": 200,
+      "sha256": "7b266ae0e5e22c4a4c0ce276cea10dc56138f433b0048d71e86fe97c5fd0e581"
+    },
+    {
+      "id": 165,
+      "url": "https://scholarly.romanletters.org/letters/jerome/4/",
+      "status": 200,
+      "sha256": "9e5d642c3209b659bdebb7d7025eae6d44d0a2db54dff505337c44264e1d57b5"
+    },
+    {
+      "id": 166,
+      "url": "https://scholarly.romanletters.org/letters/jerome/5/",
+      "status": 200,
+      "sha256": "915acb1bd6bc68983b5f34dd6e9eac71ad8ccdf75488acda33de1be1752fdeaf"
+    },
+    {
+      "id": 167,
+      "url": "https://scholarly.romanletters.org/letters/jerome/6/",
+      "status": 200,
+      "sha256": "7b5b4d243a5dd72b6204a185b2338aa5b76abce5b8d055e1290e3bec3ab4dc0e"
+    },
+    {
+      "id": 169,
+      "url": "https://scholarly.romanletters.org/letters/jerome/8/",
+      "status": 200,
+      "sha256": "7078a4088113200e9499894a9fe6c63068eb669c1c5aa81657dba786501a0e9d"
+    },
+    {
+      "id": 170,
+      "url": "https://scholarly.romanletters.org/letters/jerome/9/",
+      "status": 200,
+      "sha256": "adae1e3037554e835a63622fa8d4f9b5dc9dfa78983bc0e51dfab46230158f9b"
+    },
+    {
+      "id": 172,
+      "url": "https://scholarly.romanletters.org/letters/jerome/11/",
+      "status": 200,
+      "sha256": "58a18ba767e27562c559a7a811ad08b28051fa33149a0ddc137844ed2524498b"
+    },
+    {
+      "id": 173,
+      "url": "https://scholarly.romanletters.org/letters/jerome/12/",
+      "status": 200,
+      "sha256": "014055e3a0f1325c4fcdea4a41c2ebb22ea60fdb52aec25fda79fbc238a75bfb"
+    },
+    {
+      "id": 174,
+      "url": "https://scholarly.romanletters.org/letters/jerome/13/",
+      "status": 200,
+      "sha256": "4eb2511758396cc4597b3632ba74c61cc1b0cb05ab441d234c74c0572b882cb7"
+    },
+    {
+      "id": 175,
+      "url": "https://scholarly.romanletters.org/letters/jerome/14/",
+      "status": 200,
+      "sha256": "28d2ab88d1333ffae55a40a0f28a36c3ba22673ce26925a9b8702f0cef4d228d"
+    },
+    {
+      "id": 176,
+      "url": "https://scholarly.romanletters.org/letters/jerome/15/",
+      "status": 200,
+      "sha256": "11911437002abfc06d0a80c385d9f7014086e5e2bed178d70fb74ff655362a70"
+    },
+    {
+      "id": 177,
+      "url": "https://scholarly.romanletters.org/letters/jerome/16/",
+      "status": 200,
+      "sha256": "746c70a7e0edf056b790372304c5117e3077168e580be4d64b7482deb82dd2e7"
+    },
+    {
+      "id": 178,
+      "url": "https://scholarly.romanletters.org/letters/jerome/17/",
+      "status": 200,
+      "sha256": "d366718914e9fa1544eeb35ba1378f9d0defdc796017516f237082e40bf56f39"
+    },
+    {
+      "id": 184,
+      "url": "https://scholarly.romanletters.org/letters/jerome/23/",
+      "status": 200,
+      "sha256": "ec42e4df92782eb2638c8a3a8d46a2856fdfbf8cce350b0ae4addac4afe9d068"
+    },
+    {
+      "id": 185,
+      "url": "https://scholarly.romanletters.org/letters/jerome/24/",
+      "status": 200,
+      "sha256": "7b294a053693db72af36bcba1357694a15a8e0f1d923cc6a89192457b2c81174"
+    },
+    {
+      "id": 188,
+      "url": "https://scholarly.romanletters.org/letters/jerome/27/",
+      "status": 200,
+      "sha256": "0fa2ce5fcce598a037c5cb9c45b94e72077ca35e1698ce359fa445760a7a4db4"
+    },
+    {
+      "id": 192,
+      "url": "https://scholarly.romanletters.org/letters/jerome/31/",
+      "status": 200,
+      "sha256": "776f3c9e8ab387b6154052f8d64e28fd4e2a12a0aab7ce089265e6c76d366373"
+    },
+    {
+      "id": 193,
+      "url": "https://scholarly.romanletters.org/letters/jerome/32/",
+      "status": 200,
+      "sha256": "85b7534e469944c76667f56b7fbd24d825125f755d8380fb74b439cc09e3b36d"
+    },
+    {
+      "id": 194,
+      "url": "https://scholarly.romanletters.org/letters/jerome/33/",
+      "status": 200,
+      "sha256": "2effe3c209df4a2ea3d0e6b9e32625487030493bacc28abc815929367bd3603e"
+    },
+    {
+      "id": 201,
+      "url": "https://scholarly.romanletters.org/letters/jerome/40/",
+      "status": 200,
+      "sha256": "8c71d4390d84f234eb2acef3316ef55f035a5e8280152912faa4df62696b6ff5"
+    },
+    {
+      "id": 202,
+      "url": "https://scholarly.romanletters.org/letters/jerome/41/",
+      "status": 200,
+      "sha256": "726cc1d6ca3acc7ceb296f399acabe10566fae4154114f8bb5a0fcd2473342f8"
+    },
+    {
+      "id": 203,
+      "url": "https://scholarly.romanletters.org/letters/jerome/42/",
+      "status": 200,
+      "sha256": "1608ca46b99416d7849c6c752dbd7cf3acdd722a353a95d6f79a6387975b8fa5"
+    },
+    {
+      "id": 204,
+      "url": "https://scholarly.romanletters.org/letters/jerome/43/",
+      "status": 200,
+      "sha256": "089b786cd7923928317ba4278974c6e187dd41b450ab15c9c27eb1518def0969"
+    },
+    {
+      "id": 205,
+      "url": "https://scholarly.romanletters.org/letters/jerome/44/",
+      "status": 200,
+      "sha256": "01714691b7670fcf7e683685e6ae3dc0d052b426263247421b1d3fbb9abbc209"
+    },
+    {
+      "id": 206,
+      "url": "https://scholarly.romanletters.org/letters/jerome/45/",
+      "status": 200,
+      "sha256": "6181b0e439ec1d3fdb2ac999efe41b26d057349da417bfe114c4370d3b0c088b"
+    },
+    {
+      "id": 227,
+      "url": "https://scholarly.romanletters.org/letters/jerome/68/",
+      "status": 200,
+      "sha256": "afd6abec1f169a399798db6107a8e02e10f07df5f286be31460b03873ac53cad"
+    },
+    {
+      "id": 234,
+      "url": "https://scholarly.romanletters.org/letters/jerome/75/",
+      "status": 200,
+      "sha256": "85c8ce22689e5a8d88d638a1718aa4a31415eb3e6e9aeb568a7cd88e86da393c"
+    },
+    {
+      "id": 236,
+      "url": "https://scholarly.romanletters.org/letters/jerome/77/",
+      "status": 200,
+      "sha256": "863604c997d6c2548dc852f73173a975e433a97686c806ab6131da693f5b2883"
+    },
+    {
+      "id": 246,
+      "url": "https://scholarly.romanletters.org/letters/jerome/87/",
+      "status": 200,
+      "sha256": "ef7e0a31cbe72b7b7007cca19c4ab198a9eb436e297d0a0382ca4a3f846f0afe"
+    },
+    {
+      "id": 248,
+      "url": "https://scholarly.romanletters.org/letters/jerome/89/",
+      "status": 200,
+      "sha256": "c68d63e32c3aaff913e975d5e3b2da002ce92351b9f177c0438eb77a262a90b6"
+    },
+    {
+      "id": 249,
+      "url": "https://scholarly.romanletters.org/letters/jerome/90/",
+      "status": 200,
+      "sha256": "3caea2f93185a0e67481188d6f6311a2a68fc382cd09df35289ddf672bcc3248"
+    },
+    {
+      "id": 250,
+      "url": "https://scholarly.romanletters.org/letters/jerome/91/",
+      "status": 200,
+      "sha256": "968f4d8467047069d48f3268f2288b750720eccc0a2962b63f273f7129ee2441"
+    },
+    {
+      "id": 254,
+      "url": "https://scholarly.romanletters.org/letters/jerome/95/",
+      "status": 200,
+      "sha256": "3e1aa3a9f20d3b811bd532ec3bf2dd30ce40b06c0bb7bba6254932ad1072b2dd"
+    },
+    {
+      "id": 258,
+      "url": "https://scholarly.romanletters.org/letters/jerome/99/",
+      "status": 200,
+      "sha256": "868e23c7f6b1a099ecfa4396d4acb879a5d4bac2e638eb243af8a7a56e57d6ba"
+    },
+    {
+      "id": 264,
+      "url": "https://scholarly.romanletters.org/letters/jerome/113/",
+      "status": 200,
+      "sha256": "1345d05d99d95379e1bba29bbd5305b7bba27122cef011f62567b6dc8a62494b"
+    },
+    {
+      "id": 265,
+      "url": "https://scholarly.romanletters.org/letters/jerome/114/",
+      "status": 200,
+      "sha256": "402efc7b5ad3400bd6fd638b24a82cda77f0964584eb1df2df45b75d504811fd"
+    },
+    {
+      "id": 282,
+      "url": "https://scholarly.romanletters.org/letters/jerome/137/",
+      "status": 200,
+      "sha256": "e7ec160cc9cb09e307b500945cdc7a67b0f166ae41bec9b30a8aafb5bc026eed"
+    },
+    {
+      "id": 283,
+      "url": "https://scholarly.romanletters.org/letters/jerome/138/",
+      "status": 200,
+      "sha256": "50367cc7272e5bbe12cd72c7aeeea20b7483eb98a932f0c20bcf382fa1ab4b98"
+    },
+    {
+      "id": 284,
+      "url": "https://scholarly.romanletters.org/letters/jerome/139/",
+      "status": 200,
+      "sha256": "d0ec5c2fc915a592bed2c9ceffbcf73680b9e6ad8aecf22fc42130ba61e884e2"
+    },
+    {
+      "id": 288,
+      "url": "https://scholarly.romanletters.org/letters/jerome/146/",
+      "status": 200,
+      "sha256": "376f0c325a9e2dbb913a85f7582dc96b2e97a19f1812ed51cb8e43cfc71817c2"
+    }
+  ]
+}
