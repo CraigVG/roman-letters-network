@@ -17,8 +17,8 @@ def plain(markup):
     return ' '.join(html.unescape(re.sub('<[^>]+>','',markup.replace('</p>',' ').replace('<br>',' '))).split())
 
 
-def verify(root, before, live):
-    h, entries = journal()
+def verify(root, before, live, packet=HERE):
+    h, entries = journal(packet)
     db = sqlite3.connect((root/'data/roman_letters.db').as_uri()+'?mode=ro',uri=True)
     db.row_factory = sqlite3.Row
     side = 'before' if before else 'after'
@@ -81,5 +81,6 @@ if __name__=='__main__':
     parser.add_argument('--root',type=Path,default=ROOT)
     parser.add_argument('--before',action='store_true')
     parser.add_argument('--live',action='store_true')
+    parser.add_argument("--packet",type=Path,default=HERE,help="Journal directory (defaults to wave 15)")
     args=parser.parse_args()
-    verify(args.root.resolve(),args.before,args.live)
+    verify(args.root.resolve(),args.before,args.live,args.packet)

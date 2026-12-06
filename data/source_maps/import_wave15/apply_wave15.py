@@ -14,9 +14,9 @@ sys.path.insert(0, str(HERE.parent / "import_wave1"))
 from apply_wave1 import digest, fingerprint, publish_queue, queue_bytes, require, sha, write_rows
 
 
-def journal():
-    raw = gzip.decompress((HERE / "changes.jsonl.gz").read_bytes())
-    require(sha(raw) == (HERE / "journal.sha256").read_text().strip(), "Journal checksum mismatch")
+def journal(packet=HERE):
+    raw = gzip.decompress((packet / "changes.jsonl.gz").read_bytes())
+    require(sha(raw) == (packet / "journal.sha256").read_text().strip(), "Journal checksum mismatch")
     header, *entries = map(json.loads, raw.splitlines())
     return header, entries
 
@@ -30,8 +30,8 @@ def write_database(db, entries, side):
     write_rows(db, entries, side)
 
 
-def migrate(root, rollback):
-    header, entries = journal()
+def migrate(root, rollback, packet=HERE):
+    header, entries = journal(packet)
     side, other = ("before", "after") if rollback else ("after", "before")
     path = (root / "data/roman_letters.db").resolve()
     with closing(sqlite3.connect(path.as_uri() + "?mode=rw", uri=True)) as db, db:
@@ -66,8 +66,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--rollback", action="store_true")
+    parser.add_argument("--packet", type=Path, default=HERE, help="Journal directory (defaults to wave 15)")
     args = parser.parse_args()
     try:
-        print(migrate(args.root, args.rollback))
+        print(migrate(args.root, args.rollback, args.packet))
     except (ValueError, OSError, sqlite3.Error) as error:
         parser.exit(1, f"Refused: {error}")
