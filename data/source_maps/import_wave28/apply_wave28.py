@@ -13,9 +13,9 @@ sys.path.insert(0, str(HERE.parent / "import_wave27"))
 from apply_wave27 import fingerprint, require, digest, sha
 
 
-def migrate(root, rollback=False):
-    raw = gzip.decompress((HERE / "changes.jsonl.gz").read_bytes())
-    require(sha(raw) == (HERE / "journal.sha256").read_text().strip(), "Journal checksum")
+def migrate(root, rollback=False, packet=HERE):
+    raw = gzip.decompress((packet / "changes.jsonl.gz").read_bytes())
+    require(sha(raw) == (packet / "journal.sha256").read_text().strip(), "Journal checksum")
     header, *ops = map(json.loads, raw.splitlines())
     source, target = ("after", "before") if rollback else ("before", "after")
     uri = (root / "data/roman_letters.db").resolve().as_uri() + "?mode=rw"
@@ -62,5 +62,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--rollback", action="store_true")
+    parser.add_argument("--packet", type=Path, default=HERE)
     args = parser.parse_args()
-    print(f"{migrate(args.root, args.rollback)} records changed")
+    print(f"{migrate(args.root, args.rollback, args.packet)} records changed")
