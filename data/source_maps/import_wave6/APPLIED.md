@@ -33,3 +33,7 @@ The importer checks the journal digest, old-value hashes, both catalogue fingerp
 The scholarly validator reported zero errors and 4,306 warnings, down from 4,308. Step 5 identified 813 documented exceptions, zero unqueued exceptions and zero prohibited headers. L4763 left the queue upon completion. Alcuin L7687's entry now identifies the full English tab. L12144 still has an open review on its separate modern tab.
 
 The Node 22.23.5 build produced all 18,121 baseline directory indexes. The static verifier checks every repaired body, the public reader's initial text, Pagefind's indexed texts, both Pliny fields and the archived Alcuin witness. Run `python3 -B data/source_maps/import_wave6/verify_export.py` against the completed export or add `--live` for sampled HTTPS comparisons. Local browser checks opened all 27 affected alternate translations and Sidonius L4657, and exercised scholarly mode on six sampled routes.
+
+## Production readback
+
+Both domains serve the Node 22 export of `fe4df5eaca8c070d2c25827bbab5d2da76ba06fc`. The two wave 5 backups matched their document roots before publication. All 32,331 deployed files in each document root matched the wave 6 export manifest. On each domain, 12 sampled HTTPS responses matched the export byte for byte. Six live browser checks opened the repaired or transferred English and verified scholarly-mode visibility, including Shuckburgh's heading at L13317. The receipt in `deployment.json` records the URLs, hashes and backup locations.
