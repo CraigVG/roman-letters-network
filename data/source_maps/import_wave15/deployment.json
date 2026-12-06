@@ -1,0 +1,822 @@
+{
+  "content_commit": "a46494861e7b70d497425e6f6c224d113eb54be5",
+  "previous_receipt": "6a2fd6436385b6ce7ae4f8b577e299f20dff4b69",
+  "node": "22.23.5",
+  "verified_utc": "2026-12-06T09:08:00.040085+00:00",
+  "export_manifest": {
+    "files": 32390,
+    "bytes": 1377128740,
+    "sha256": "a00c9a29f722a1221de8efb36ddb4d62681acf4717713e9bd0383e281e8a1963"
+  },
+  "prior_manifest": {
+    "files": 32393,
+    "bytes": 1377140247,
+    "sha256": "c003331c0aed18d9e6eb600266a8cc04058c1795945fac264f0904ad211097be"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave15-64ad037",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave15-64ad037"
+  },
+  "collections": {
+    "augustine_hippo": 8,
+    "basil_caesarea": 2,
+    "cassiodorus": 2,
+    "cicero_familiares": 2,
+    "isidore_pelusium": 1,
+    "jerome": 7,
+    "libanius": 5,
+    "theodore_studite": 1
+  },
+  "fields_changed": 28,
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4390,
+      "REVIEWED FALSE POSITIVES": 14
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4390,
+      "REVIEWED FALSE POSITIVES": 14
+    }
+  },
+  "preserved_basil_sentences": [
+    "I was grateful for two things: first, a greeting from someone who wishes to honor me, and second, the simple fact that you thought of me.",
+    "If you are set on having them appear before you, have them stop at Sasima [a small town in Cappadocia, in modern central Turkey].",
+    "I know you've sworn to hand them over for punishment under civil law."
+  ],
+  "before_summary": "before: 28 imported readers and 4 exclusions verified; 18140 routes; 673 queued exceptions, zero untracked.",
+  "after_summary": "after: 28 imported readers and 4 exclusions verified; 18140 routes; 673 queued exceptions, zero untracked.",
+  "before_live": [
+    {
+      "id": 162,
+      "url": "https://romanletters.org/letters/jerome/1/",
+      "status": 200,
+      "sha256": "c86e9330d823879e12e1ec8aebedd0d4e3531e57f1ded764644d42b4021d217f"
+    },
+    {
+      "id": 242,
+      "url": "https://romanletters.org/letters/jerome/83/",
+      "status": 200,
+      "sha256": "8a4c2be4616bfd567a4f67a6a7cb19ca1ce0f713dc28343a49394c86654caa86"
+    },
+    {
+      "id": 245,
+      "url": "https://romanletters.org/letters/jerome/86/",
+      "status": 200,
+      "sha256": "6ee72a04426cf69f43e396470b842c7d9688ad5d5b294cf4fb99aad9199bf51e"
+    },
+    {
+      "id": 251,
+      "url": "https://romanletters.org/letters/jerome/92/",
+      "status": 200,
+      "sha256": "bd91e8ceea2370120a82bdc35492b016466a6ce2440d5dc1df82cb2d7aace73b"
+    },
+    {
+      "id": 280,
+      "url": "https://romanletters.org/letters/jerome/135/",
+      "status": 200,
+      "sha256": "f51d0c0affa2673cf013242356e82bb83779f22f77953adc8be76893342d8f1e"
+    },
+    {
+      "id": 281,
+      "url": "https://romanletters.org/letters/jerome/136/",
+      "status": 200,
+      "sha256": "092cde81f17818a2773fb39632fc36edc375162b8160599bf7b48c956ef7acfb"
+    },
+    {
+      "id": 287,
+      "url": "https://romanletters.org/letters/jerome/145/",
+      "status": 200,
+      "sha256": "e0d7c6ad42af4917ddcdb1ea158ff346369f8745aa8069751453f9834f9e2d6f"
+    },
+    {
+      "id": 885,
+      "url": "https://romanletters.org/letters/basil_caesarea/73/",
+      "status": 200,
+      "sha256": "fbcc81efd4a85432901f8770e9fa5ceb6208553bdd8869f7a825a192fbcdee1d"
+    },
+    {
+      "id": 915,
+      "url": "https://romanletters.org/letters/basil_caesarea/103/",
+      "status": 200,
+      "sha256": "3c850e9c83916a2d71a4662966715ed7aadf9ff969df42d479c66a05402482e1"
+    },
+    {
+      "id": 1108,
+      "url": "https://romanletters.org/letters/basil_caesarea/303/",
+      "status": 200,
+      "sha256": "08be7229418bc39101bb204ea22d2b2079dde4b050d0473655d7287190990ea1"
+    },
+    {
+      "id": 1128,
+      "url": "https://romanletters.org/letters/basil_caesarea/352/",
+      "status": 200,
+      "sha256": "a14b955162b06291a05602ecdf720c6c9f5b6e790471e0cae54b29b247531237"
+    },
+    {
+      "id": 1130,
+      "url": "https://romanletters.org/letters/basil_caesarea/354/",
+      "status": 200,
+      "sha256": "1d0c61357f330acbc66ac627d4325572eeffac296500b0eaa2f429aa442f9a5d"
+    },
+    {
+      "id": 2598,
+      "url": "https://romanletters.org/letters/cassiodorus/2013/",
+      "status": 200,
+      "sha256": "65be060d9c9b00fcb8c0797092a22d0395dfef115537b9abe918ad1307e3c6de"
+    },
+    {
+      "id": 2715,
+      "url": "https://romanletters.org/letters/cassiodorus/4038/",
+      "status": 200,
+      "sha256": "98823cf349a5543828e07ce4a04e5323bd4df773fb51325cac374ad6abd76620"
+    },
+    {
+      "id": 13241,
+      "url": "https://romanletters.org/letters/cicero_familiares/cic.fam.8.iii/",
+      "status": 200,
+      "sha256": "de631a5b1a9beb521fd07924ebf2656561dfe6ddb23d8fc1c21b608a819182e7"
+    },
+    {
+      "id": 13513,
+      "url": "https://romanletters.org/letters/cicero_familiares/cic.fam.16.xiii/",
+      "status": 200,
+      "sha256": "deaae48c8d0d642a4be942cce9526ff9147b5332728c3249d98d471ac8c72006"
+    },
+    {
+      "id": 14476,
+      "url": "https://romanletters.org/letters/theodore_studite/419/",
+      "status": 200,
+      "sha256": "5fe3bb8b96bc0f25f06a8ed272e5aab51fe913fc98fcac978335e655ea905211"
+    },
+    {
+      "id": 15094,
+      "url": "https://romanletters.org/letters/augustine_hippo/154/",
+      "status": 200,
+      "sha256": "2ddb6d2d1f24ac068fccd93fe944475f0f1fda8f5b10089f0331abd4fc0a242d"
+    },
+    {
+      "id": 15099,
+      "url": "https://romanletters.org/letters/augustine_hippo/207/",
+      "status": 200,
+      "sha256": "978b2e8543cd08a023806f6c014059e92ba83f2545777e2ed4dc2be318be84ac"
+    },
+    {
+      "id": 15100,
+      "url": "https://romanletters.org/letters/augustine_hippo/223/",
+      "status": 200,
+      "sha256": "1b219eedc2cde8c4f01fab5ac46ecf9043edf777ea3710046d4f1e14fabe2508"
+    },
+    {
+      "id": 15101,
+      "url": "https://romanletters.org/letters/augustine_hippo/233/",
+      "status": 200,
+      "sha256": "90a70fab3cd9fbc825d1d8f0ccfb016223d5d8d0a0bc37de72b16fbe42bc3d87"
+    },
+    {
+      "id": 15105,
+      "url": "https://romanletters.org/letters/augustine_hippo/251/",
+      "status": 200,
+      "sha256": "40618b10f8ce27eb24c22e069443f2fffb4a0c4016d032895df56a88228da95e"
+    },
+    {
+      "id": 15106,
+      "url": "https://romanletters.org/letters/augustine_hippo/252/",
+      "status": 200,
+      "sha256": "fba8a89876e14538c0b08228104de4d445a282e6e8a63e245a1bbad1f6be37eb"
+    },
+    {
+      "id": 15109,
+      "url": "https://romanletters.org/letters/augustine_hippo/256/",
+      "status": 200,
+      "sha256": "86cf073facdb6b77beae1348f62644480eac73b0dbf5f3a48a92f63cdd7ed3a0"
+    },
+    {
+      "id": 15111,
+      "url": "https://romanletters.org/letters/augustine_hippo/260/",
+      "status": 200,
+      "sha256": "10f5b1103c5f060024af228cb0ba62c7e2b50edaa4ec4118c7b072ee85277624"
+    },
+    {
+      "id": 15397,
+      "url": "https://romanletters.org/letters/libanius/856/",
+      "status": 200,
+      "sha256": "a03ebf87d67c0325f09df71ea8dcc0678fd1ec3571986dfdd21a4b144cdb82e0"
+    },
+    {
+      "id": 15399,
+      "url": "https://romanletters.org/letters/libanius/858/",
+      "status": 200,
+      "sha256": "dc359e1a01c6f282530408699ff95e4d97b1d6c8dd956c1185108287cc978684"
+    },
+    {
+      "id": 15416,
+      "url": "https://romanletters.org/letters/libanius/875/",
+      "status": 200,
+      "sha256": "dab60b4fb15744181ca463376b98133ef0819159769be03b1d87ecaad833f265"
+    },
+    {
+      "id": 15434,
+      "url": "https://romanletters.org/letters/libanius/894/",
+      "status": 200,
+      "sha256": "a229daad41e1738e89a0aafca40b8fff43a65076a96a55105dd5c6952ef775de"
+    },
+    {
+      "id": 15440,
+      "url": "https://romanletters.org/letters/libanius/900/",
+      "status": 200,
+      "sha256": "037306d9292f85b74c79e2ad6ab929feb2890b60a195e63e46466781b2fc8845"
+    },
+    {
+      "id": 16684,
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-119/",
+      "status": 200,
+      "sha256": "89cdaff06b043ab542e41eed2b5ca325bd4bd48b01e44eaf8c6cbcf0732c40fb"
+    },
+    {
+      "id": 17123,
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-558/",
+      "status": 200,
+      "sha256": "f5e590775522e493a82ee7099e2b61c00c232bc78fa111bc5c29d9430cb00739"
+    },
+    {
+      "id": 162,
+      "url": "https://scholarly.romanletters.org/letters/jerome/1/",
+      "status": 200,
+      "sha256": "c86e9330d823879e12e1ec8aebedd0d4e3531e57f1ded764644d42b4021d217f"
+    },
+    {
+      "id": 242,
+      "url": "https://scholarly.romanletters.org/letters/jerome/83/",
+      "status": 200,
+      "sha256": "8a4c2be4616bfd567a4f67a6a7cb19ca1ce0f713dc28343a49394c86654caa86"
+    },
+    {
+      "id": 245,
+      "url": "https://scholarly.romanletters.org/letters/jerome/86/",
+      "status": 200,
+      "sha256": "6ee72a04426cf69f43e396470b842c7d9688ad5d5b294cf4fb99aad9199bf51e"
+    },
+    {
+      "id": 251,
+      "url": "https://scholarly.romanletters.org/letters/jerome/92/",
+      "status": 200,
+      "sha256": "bd91e8ceea2370120a82bdc35492b016466a6ce2440d5dc1df82cb2d7aace73b"
+    },
+    {
+      "id": 280,
+      "url": "https://scholarly.romanletters.org/letters/jerome/135/",
+      "status": 200,
+      "sha256": "f51d0c0affa2673cf013242356e82bb83779f22f77953adc8be76893342d8f1e"
+    },
+    {
+      "id": 281,
+      "url": "https://scholarly.romanletters.org/letters/jerome/136/",
+      "status": 200,
+      "sha256": "092cde81f17818a2773fb39632fc36edc375162b8160599bf7b48c956ef7acfb"
+    },
+    {
+      "id": 287,
+      "url": "https://scholarly.romanletters.org/letters/jerome/145/",
+      "status": 200,
+      "sha256": "e0d7c6ad42af4917ddcdb1ea158ff346369f8745aa8069751453f9834f9e2d6f"
+    },
+    {
+      "id": 885,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/73/",
+      "status": 200,
+      "sha256": "fbcc81efd4a85432901f8770e9fa5ceb6208553bdd8869f7a825a192fbcdee1d"
+    },
+    {
+      "id": 915,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/103/",
+      "status": 200,
+      "sha256": "3c850e9c83916a2d71a4662966715ed7aadf9ff969df42d479c66a05402482e1"
+    },
+    {
+      "id": 1108,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/303/",
+      "status": 200,
+      "sha256": "08be7229418bc39101bb204ea22d2b2079dde4b050d0473655d7287190990ea1"
+    },
+    {
+      "id": 1128,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/352/",
+      "status": 200,
+      "sha256": "a14b955162b06291a05602ecdf720c6c9f5b6e790471e0cae54b29b247531237"
+    },
+    {
+      "id": 1130,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/354/",
+      "status": 200,
+      "sha256": "1d0c61357f330acbc66ac627d4325572eeffac296500b0eaa2f429aa442f9a5d"
+    },
+    {
+      "id": 2598,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2013/",
+      "status": 200,
+      "sha256": "65be060d9c9b00fcb8c0797092a22d0395dfef115537b9abe918ad1307e3c6de"
+    },
+    {
+      "id": 2715,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4038/",
+      "status": 200,
+      "sha256": "98823cf349a5543828e07ce4a04e5323bd4df773fb51325cac374ad6abd76620"
+    },
+    {
+      "id": 13241,
+      "url": "https://scholarly.romanletters.org/letters/cicero_familiares/cic.fam.8.iii/",
+      "status": 200,
+      "sha256": "de631a5b1a9beb521fd07924ebf2656561dfe6ddb23d8fc1c21b608a819182e7"
+    },
+    {
+      "id": 13513,
+      "url": "https://scholarly.romanletters.org/letters/cicero_familiares/cic.fam.16.xiii/",
+      "status": 200,
+      "sha256": "deaae48c8d0d642a4be942cce9526ff9147b5332728c3249d98d471ac8c72006"
+    },
+    {
+      "id": 14476,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/419/",
+      "status": 200,
+      "sha256": "5fe3bb8b96bc0f25f06a8ed272e5aab51fe913fc98fcac978335e655ea905211"
+    },
+    {
+      "id": 15094,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/154/",
+      "status": 200,
+      "sha256": "2ddb6d2d1f24ac068fccd93fe944475f0f1fda8f5b10089f0331abd4fc0a242d"
+    },
+    {
+      "id": 15099,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/207/",
+      "status": 200,
+      "sha256": "978b2e8543cd08a023806f6c014059e92ba83f2545777e2ed4dc2be318be84ac"
+    },
+    {
+      "id": 15100,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/223/",
+      "status": 200,
+      "sha256": "1b219eedc2cde8c4f01fab5ac46ecf9043edf777ea3710046d4f1e14fabe2508"
+    },
+    {
+      "id": 15101,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/233/",
+      "status": 200,
+      "sha256": "90a70fab3cd9fbc825d1d8f0ccfb016223d5d8d0a0bc37de72b16fbe42bc3d87"
+    },
+    {
+      "id": 15105,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/251/",
+      "status": 200,
+      "sha256": "40618b10f8ce27eb24c22e069443f2fffb4a0c4016d032895df56a88228da95e"
+    },
+    {
+      "id": 15106,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/252/",
+      "status": 200,
+      "sha256": "fba8a89876e14538c0b08228104de4d445a282e6e8a63e245a1bbad1f6be37eb"
+    },
+    {
+      "id": 15109,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/256/",
+      "status": 200,
+      "sha256": "86cf073facdb6b77beae1348f62644480eac73b0dbf5f3a48a92f63cdd7ed3a0"
+    },
+    {
+      "id": 15111,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/260/",
+      "status": 200,
+      "sha256": "10f5b1103c5f060024af228cb0ba62c7e2b50edaa4ec4118c7b072ee85277624"
+    },
+    {
+      "id": 15397,
+      "url": "https://scholarly.romanletters.org/letters/libanius/856/",
+      "status": 200,
+      "sha256": "a03ebf87d67c0325f09df71ea8dcc0678fd1ec3571986dfdd21a4b144cdb82e0"
+    },
+    {
+      "id": 15399,
+      "url": "https://scholarly.romanletters.org/letters/libanius/858/",
+      "status": 200,
+      "sha256": "dc359e1a01c6f282530408699ff95e4d97b1d6c8dd956c1185108287cc978684"
+    },
+    {
+      "id": 15416,
+      "url": "https://scholarly.romanletters.org/letters/libanius/875/",
+      "status": 200,
+      "sha256": "dab60b4fb15744181ca463376b98133ef0819159769be03b1d87ecaad833f265"
+    },
+    {
+      "id": 15434,
+      "url": "https://scholarly.romanletters.org/letters/libanius/894/",
+      "status": 200,
+      "sha256": "a229daad41e1738e89a0aafca40b8fff43a65076a96a55105dd5c6952ef775de"
+    },
+    {
+      "id": 15440,
+      "url": "https://scholarly.romanletters.org/letters/libanius/900/",
+      "status": 200,
+      "sha256": "037306d9292f85b74c79e2ad6ab929feb2890b60a195e63e46466781b2fc8845"
+    },
+    {
+      "id": 16684,
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-119/",
+      "status": 200,
+      "sha256": "89cdaff06b043ab542e41eed2b5ca325bd4bd48b01e44eaf8c6cbcf0732c40fb"
+    },
+    {
+      "id": 17123,
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-558/",
+      "status": 200,
+      "sha256": "f5e590775522e493a82ee7099e2b61c00c232bc78fa111bc5c29d9430cb00739"
+    }
+  ],
+  "after_live": [
+    {
+      "id": 162,
+      "url": "https://romanletters.org/letters/jerome/1/",
+      "status": 200,
+      "sha256": "633bbfbe4c2f1bba075d45bfc326485a9327b23f9017c3aeab1e73f443d41d6f"
+    },
+    {
+      "id": 242,
+      "url": "https://romanletters.org/letters/jerome/83/",
+      "status": 200,
+      "sha256": "6f7e0bb13e2295385f3e492f3a4de34441a1bcbf09ef8dca38652cf25c0c258f"
+    },
+    {
+      "id": 245,
+      "url": "https://romanletters.org/letters/jerome/86/",
+      "status": 200,
+      "sha256": "91e40323d39f91373ee553a6beb56f1a085d6d8ab6e3ca69b62eba5be5311714"
+    },
+    {
+      "id": 251,
+      "url": "https://romanletters.org/letters/jerome/92/",
+      "status": 200,
+      "sha256": "2ea746b7db4023219ea90707e0504e646fcb7a9668d9c4c0acdb891f3b3385d6"
+    },
+    {
+      "id": 280,
+      "url": "https://romanletters.org/letters/jerome/135/",
+      "status": 200,
+      "sha256": "d65a06552cac70a486b85d38d0b617b3c45d63a2963dd74ed668784ff3c8f209"
+    },
+    {
+      "id": 281,
+      "url": "https://romanletters.org/letters/jerome/136/",
+      "status": 200,
+      "sha256": "cb8a8c11a70f9d56942ed2d1e37327ba63b83f3af7aaef11e182aac340269975"
+    },
+    {
+      "id": 287,
+      "url": "https://romanletters.org/letters/jerome/145/",
+      "status": 200,
+      "sha256": "f4c7cc4f1af981d0d585167b2dffda6f9fbcca1eb6552c4d17b23e51efffe062"
+    },
+    {
+      "id": 885,
+      "url": "https://romanletters.org/letters/basil_caesarea/73/",
+      "status": 200,
+      "sha256": "188e61e19bbfa9e282e21e0c8295783d135035ace417acee132a3c68e10db033"
+    },
+    {
+      "id": 915,
+      "url": "https://romanletters.org/letters/basil_caesarea/103/",
+      "status": 200,
+      "sha256": "59643e286bc3d73ea36b13d87fdf7161fd74513a4b395ecd522d2c1a8088ba63"
+    },
+    {
+      "id": 1108,
+      "url": "https://romanletters.org/letters/basil_caesarea/303/",
+      "status": 200,
+      "sha256": "ea24da0895e57e8e359b324902eb90dab7c5d29b09c6f12cf1a2ef8e2ff2075d"
+    },
+    {
+      "id": 1128,
+      "url": "https://romanletters.org/letters/basil_caesarea/352/",
+      "status": 200,
+      "sha256": "3693eaadd3722d588900d2deeaf7433b772a1859acd95c427a74ab148374916b"
+    },
+    {
+      "id": 1130,
+      "url": "https://romanletters.org/letters/basil_caesarea/354/",
+      "status": 200,
+      "sha256": "97b1ba6173ef40a8d34358f310278162855d631045c3c0814347b0aa115dfef8"
+    },
+    {
+      "id": 2598,
+      "url": "https://romanletters.org/letters/cassiodorus/2013/",
+      "status": 200,
+      "sha256": "f001700c55f7b081ba841bd8a0eb5b7f8fa550f51141b8b010ba714bb951d7fe"
+    },
+    {
+      "id": 2715,
+      "url": "https://romanletters.org/letters/cassiodorus/4038/",
+      "status": 200,
+      "sha256": "698793ab6b9d3b9ed444fdaf06ad041bb75aa6b9726c9e373d823fce140afda2"
+    },
+    {
+      "id": 13241,
+      "url": "https://romanletters.org/letters/cicero_familiares/cic.fam.8.iii/",
+      "status": 200,
+      "sha256": "b5a6150fed9c77ff1d2f3ec7910d962ffe95012987bdfb67599bb6b96476bb00"
+    },
+    {
+      "id": 13513,
+      "url": "https://romanletters.org/letters/cicero_familiares/cic.fam.16.xiii/",
+      "status": 200,
+      "sha256": "a0cb19fc40a1a01cac4306cc223dd41c096c0d4956808458ea0c21e9ea0ea53c"
+    },
+    {
+      "id": 14476,
+      "url": "https://romanletters.org/letters/theodore_studite/419/",
+      "status": 200,
+      "sha256": "801aa3fb228a5534c6c85fe2a696f5ea9da9122442c51437f159739efd9aeb84"
+    },
+    {
+      "id": 15094,
+      "url": "https://romanletters.org/letters/augustine_hippo/154/",
+      "status": 200,
+      "sha256": "d7249a5cee2382ace5413c81e3b8a17696c4bb524c0ef437b386ff2cd47f60a5"
+    },
+    {
+      "id": 15099,
+      "url": "https://romanletters.org/letters/augustine_hippo/207/",
+      "status": 200,
+      "sha256": "fb670859e9babc16694f0845a9a70cc773020ff75a24e077b5cc93e62ea537c9"
+    },
+    {
+      "id": 15100,
+      "url": "https://romanletters.org/letters/augustine_hippo/223/",
+      "status": 200,
+      "sha256": "6d5c5be92ff2f0fae540efbb4962ccef0624b2ef5015da0de7b391ffc72231bf"
+    },
+    {
+      "id": 15101,
+      "url": "https://romanletters.org/letters/augustine_hippo/233/",
+      "status": 200,
+      "sha256": "ed261dc3e5af5389fa0dc0df5e311fb1a095547febee7c40ad852ae4859ba832"
+    },
+    {
+      "id": 15105,
+      "url": "https://romanletters.org/letters/augustine_hippo/251/",
+      "status": 200,
+      "sha256": "4f3b9d4cc60a47949d18657a300add95a334621af6def64def8a1bb4dacd2187"
+    },
+    {
+      "id": 15106,
+      "url": "https://romanletters.org/letters/augustine_hippo/252/",
+      "status": 200,
+      "sha256": "1bcba1e637e14861b242b01c7819d7ea9ec7a76818a0d487a926aab235e6b765"
+    },
+    {
+      "id": 15109,
+      "url": "https://romanletters.org/letters/augustine_hippo/256/",
+      "status": 200,
+      "sha256": "9c31d37859f90e1ac79e01d93f48a068b8139c27205febc2ea6dd7f2919ac296"
+    },
+    {
+      "id": 15111,
+      "url": "https://romanletters.org/letters/augustine_hippo/260/",
+      "status": 200,
+      "sha256": "d694747a6e044deef7f410eee13b1b8d2629d511a357c332aa7a9e90a1750788"
+    },
+    {
+      "id": 15397,
+      "url": "https://romanletters.org/letters/libanius/856/",
+      "status": 200,
+      "sha256": "4e4e55ead87f443e1dfbe1e7a7ac6bb47fc75f2cae0d5146ab3765dae10e5f1e"
+    },
+    {
+      "id": 15399,
+      "url": "https://romanletters.org/letters/libanius/858/",
+      "status": 200,
+      "sha256": "ee1fcbafbbdef2e2e040dceb7402e1df82edac221ff6ae51e9c7d61982933589"
+    },
+    {
+      "id": 15416,
+      "url": "https://romanletters.org/letters/libanius/875/",
+      "status": 200,
+      "sha256": "b41e6d2f61bc43f624119a64c9e1d0eaf19d329d84fc5913159fbf7982624408"
+    },
+    {
+      "id": 15434,
+      "url": "https://romanletters.org/letters/libanius/894/",
+      "status": 200,
+      "sha256": "559d31e5c5b700e8056440be8c09eb5157617c5e07a7c15f030b3a40a553f04f"
+    },
+    {
+      "id": 15440,
+      "url": "https://romanletters.org/letters/libanius/900/",
+      "status": 200,
+      "sha256": "903686db9a26ba9f1c0490fb5ba816227b3ea0cc0c004662f8fa4da7f35108e0"
+    },
+    {
+      "id": 16684,
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-119/",
+      "status": 200,
+      "sha256": "99decaee2e6baf6b70b99818cadd62e54a615fe8cae895261732176652ce158c"
+    },
+    {
+      "id": 17123,
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-558/",
+      "status": 200,
+      "sha256": "5155d9b5813c82a708461a8249b9907acfb4b9b033051d8ea7f41ae22d90d393"
+    },
+    {
+      "id": 162,
+      "url": "https://scholarly.romanletters.org/letters/jerome/1/",
+      "status": 200,
+      "sha256": "633bbfbe4c2f1bba075d45bfc326485a9327b23f9017c3aeab1e73f443d41d6f"
+    },
+    {
+      "id": 242,
+      "url": "https://scholarly.romanletters.org/letters/jerome/83/",
+      "status": 200,
+      "sha256": "6f7e0bb13e2295385f3e492f3a4de34441a1bcbf09ef8dca38652cf25c0c258f"
+    },
+    {
+      "id": 245,
+      "url": "https://scholarly.romanletters.org/letters/jerome/86/",
+      "status": 200,
+      "sha256": "91e40323d39f91373ee553a6beb56f1a085d6d8ab6e3ca69b62eba5be5311714"
+    },
+    {
+      "id": 251,
+      "url": "https://scholarly.romanletters.org/letters/jerome/92/",
+      "status": 200,
+      "sha256": "2ea746b7db4023219ea90707e0504e646fcb7a9668d9c4c0acdb891f3b3385d6"
+    },
+    {
+      "id": 280,
+      "url": "https://scholarly.romanletters.org/letters/jerome/135/",
+      "status": 200,
+      "sha256": "d65a06552cac70a486b85d38d0b617b3c45d63a2963dd74ed668784ff3c8f209"
+    },
+    {
+      "id": 281,
+      "url": "https://scholarly.romanletters.org/letters/jerome/136/",
+      "status": 200,
+      "sha256": "cb8a8c11a70f9d56942ed2d1e37327ba63b83f3af7aaef11e182aac340269975"
+    },
+    {
+      "id": 287,
+      "url": "https://scholarly.romanletters.org/letters/jerome/145/",
+      "status": 200,
+      "sha256": "f4c7cc4f1af981d0d585167b2dffda6f9fbcca1eb6552c4d17b23e51efffe062"
+    },
+    {
+      "id": 885,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/73/",
+      "status": 200,
+      "sha256": "188e61e19bbfa9e282e21e0c8295783d135035ace417acee132a3c68e10db033"
+    },
+    {
+      "id": 915,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/103/",
+      "status": 200,
+      "sha256": "59643e286bc3d73ea36b13d87fdf7161fd74513a4b395ecd522d2c1a8088ba63"
+    },
+    {
+      "id": 1108,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/303/",
+      "status": 200,
+      "sha256": "ea24da0895e57e8e359b324902eb90dab7c5d29b09c6f12cf1a2ef8e2ff2075d"
+    },
+    {
+      "id": 1128,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/352/",
+      "status": 200,
+      "sha256": "3693eaadd3722d588900d2deeaf7433b772a1859acd95c427a74ab148374916b"
+    },
+    {
+      "id": 1130,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/354/",
+      "status": 200,
+      "sha256": "97b1ba6173ef40a8d34358f310278162855d631045c3c0814347b0aa115dfef8"
+    },
+    {
+      "id": 2598,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2013/",
+      "status": 200,
+      "sha256": "f001700c55f7b081ba841bd8a0eb5b7f8fa550f51141b8b010ba714bb951d7fe"
+    },
+    {
+      "id": 2715,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4038/",
+      "status": 200,
+      "sha256": "698793ab6b9d3b9ed444fdaf06ad041bb75aa6b9726c9e373d823fce140afda2"
+    },
+    {
+      "id": 13241,
+      "url": "https://scholarly.romanletters.org/letters/cicero_familiares/cic.fam.8.iii/",
+      "status": 200,
+      "sha256": "b5a6150fed9c77ff1d2f3ec7910d962ffe95012987bdfb67599bb6b96476bb00"
+    },
+    {
+      "id": 13513,
+      "url": "https://scholarly.romanletters.org/letters/cicero_familiares/cic.fam.16.xiii/",
+      "status": 200,
+      "sha256": "a0cb19fc40a1a01cac4306cc223dd41c096c0d4956808458ea0c21e9ea0ea53c"
+    },
+    {
+      "id": 14476,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/419/",
+      "status": 200,
+      "sha256": "801aa3fb228a5534c6c85fe2a696f5ea9da9122442c51437f159739efd9aeb84"
+    },
+    {
+      "id": 15094,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/154/",
+      "status": 200,
+      "sha256": "d7249a5cee2382ace5413c81e3b8a17696c4bb524c0ef437b386ff2cd47f60a5"
+    },
+    {
+      "id": 15099,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/207/",
+      "status": 200,
+      "sha256": "fb670859e9babc16694f0845a9a70cc773020ff75a24e077b5cc93e62ea537c9"
+    },
+    {
+      "id": 15100,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/223/",
+      "status": 200,
+      "sha256": "6d5c5be92ff2f0fae540efbb4962ccef0624b2ef5015da0de7b391ffc72231bf"
+    },
+    {
+      "id": 15101,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/233/",
+      "status": 200,
+      "sha256": "ed261dc3e5af5389fa0dc0df5e311fb1a095547febee7c40ad852ae4859ba832"
+    },
+    {
+      "id": 15105,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/251/",
+      "status": 200,
+      "sha256": "4f3b9d4cc60a47949d18657a300add95a334621af6def64def8a1bb4dacd2187"
+    },
+    {
+      "id": 15106,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/252/",
+      "status": 200,
+      "sha256": "1bcba1e637e14861b242b01c7819d7ea9ec7a76818a0d487a926aab235e6b765"
+    },
+    {
+      "id": 15109,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/256/",
+      "status": 200,
+      "sha256": "9c31d37859f90e1ac79e01d93f48a068b8139c27205febc2ea6dd7f2919ac296"
+    },
+    {
+      "id": 15111,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/260/",
+      "status": 200,
+      "sha256": "d694747a6e044deef7f410eee13b1b8d2629d511a357c332aa7a9e90a1750788"
+    },
+    {
+      "id": 15397,
+      "url": "https://scholarly.romanletters.org/letters/libanius/856/",
+      "status": 200,
+      "sha256": "4e4e55ead87f443e1dfbe1e7a7ac6bb47fc75f2cae0d5146ab3765dae10e5f1e"
+    },
+    {
+      "id": 15399,
+      "url": "https://scholarly.romanletters.org/letters/libanius/858/",
+      "status": 200,
+      "sha256": "ee1fcbafbbdef2e2e040dceb7402e1df82edac221ff6ae51e9c7d61982933589"
+    },
+    {
+      "id": 15416,
+      "url": "https://scholarly.romanletters.org/letters/libanius/875/",
+      "status": 200,
+      "sha256": "b41e6d2f61bc43f624119a64c9e1d0eaf19d329d84fc5913159fbf7982624408"
+    },
+    {
+      "id": 15434,
+      "url": "https://scholarly.romanletters.org/letters/libanius/894/",
+      "status": 200,
+      "sha256": "559d31e5c5b700e8056440be8c09eb5157617c5e07a7c15f030b3a40a553f04f"
+    },
+    {
+      "id": 15440,
+      "url": "https://scholarly.romanletters.org/letters/libanius/900/",
+      "status": 200,
+      "sha256": "903686db9a26ba9f1c0490fb5ba816227b3ea0cc0c004662f8fa4da7f35108e0"
+    },
+    {
+      "id": 16684,
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-119/",
+      "status": 200,
+      "sha256": "99decaee2e6baf6b70b99818cadd62e54a615fe8cae895261732176652ce158c"
+    },
+    {
+      "id": 17123,
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-558/",
+      "status": 200,
+      "sha256": "5155d9b5813c82a708461a8249b9907acfb4b9b033051d8ea7f41ae22d90d393"
+    }
+  ]
+}
