@@ -20,7 +20,7 @@ import { getLetterRevisions } from '@/lib/letter-revisions';
 import { formatApproxYear } from '@/lib/date-format';
 import { TextProvenance } from '@/components/letters/TextProvenance';
 import { RevisionHistory } from '@/components/letters/RevisionHistory';
-import { englishWitnessKind } from '@/lib/englishWitness';
+import { englishWitnessKind, gregoryFragmentReference } from '@/lib/englishWitness';
 import { VersionTabs } from './VersionTabs';
 
 interface Props {
@@ -115,6 +115,7 @@ export default async function LetterPage({ params }: Props) {
     7538: ['pliny-7538-appendices.txt', 'Pliny X.86a and X.86b · earlier and modern English'],
   };
   const supplement = supplements[letter.id];
+  const fragmentReference = gregoryFragmentReference(letter.id, letter.latin_text);
   const englishWitness = englishWitnessKind(letter.id, letter.english_text);
 
   return (
@@ -259,6 +260,19 @@ export default async function LetterPage({ params }: Props) {
           translationUrl={letter.translation_url}
           englishWitness={englishWitness}
         />
+        {fragmentReference && (
+          <p className="mt-4 text-sm text-theme-muted">
+            The Latin attached here contains an incomplete fragment of Gregory XI.33.{' '}
+            <a className="text-theme-accent hover:underline" href={fragmentReference}>
+              Read Gregory XI.33 in English.
+            </a>
+          </p>
+        )}
+        {letter.id === 7206 && englishWitness === 'project' && letter.translation_url && (
+          <a className="text-sm text-theme-accent hover:underline" href={letter.translation_url}>
+            W. R. W. Stephens’s earlier English at CCEL
+          </a>
+        )}
         {supplement && (
           <a className="text-sm text-theme-accent hover:underline" href={`/data/${supplement[0]}`}>
             {supplement[1]}

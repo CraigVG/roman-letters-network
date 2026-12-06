@@ -362,7 +362,7 @@ id,collection,action,modern_present,already_in_quarantine,reason
 7201,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7202,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7203,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
-7206,chrysostom,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7206,chrysostom,complete audited project translation in english_text,False,False,Wave 11 direct Greek translation; modern field intentionally empty.
 7337,pliny_younger,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 7347,pliny_younger,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 7579,ambrose_milan,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
