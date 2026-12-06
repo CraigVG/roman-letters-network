@@ -1,0 +1,603 @@
+{
+  "verified_utc": "2026-12-06T15:34:28.291137+00:00",
+  "content_commit": "28b0b0e880ee6ddc4505e47a9b2ec5c1e06ecd0a",
+  "previous_receipt": "99750c0bd254c3a74a92ea771611c004b36764af",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32410,
+    "bytes": 1377513974,
+    "sha256": "c6f1476fdd4cef147851fb4a3b91f52827058b854c7cfe8a06058f1e63b002a1"
+  },
+  "prior_manifest": {
+    "files": 32403,
+    "bytes": 1377284764,
+    "sha256": "f5e724fb88a7b45818cdba95458f1307d43b8b42f4c51fddcdb26e0c6d3c36d1"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave29-99750c0",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave29-99750c0"
+  },
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4392,
+      "REVIEWED FALSE POSITIVES": 14
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4391,
+      "REVIEWED FALSE POSITIVES": 14
+    }
+  },
+  "journal_sha256": "3ece5365f07e723df52a8dc92510471e270dc2ed56321c18be6456c6095e3103",
+  "changed_rows": 182,
+  "holds": [
+    {
+      "id": 11999,
+      "field": "modern_english",
+      "packets": [
+        "census6/verify_atticus_winstedt",
+        "prevalence3/verify"
+      ],
+      "outputs": [
+        "774896e02733f00705242a1350f33639411de7a001e38339fb24d196d23db8b9",
+        "cc8487c5ab0fba3325276db3964ed072588926469d7896455d6dea3d96e1ba92"
+      ]
+    },
+    {
+      "id": 12115,
+      "field": "modern_english",
+      "packets": [
+        "census6/verify_atticus_workflow",
+        "prevalence3/verify"
+      ],
+      "outputs": [
+        "1e11b8bd252d61569fd92df7a6f5f86f1189c6cb43b8856c1f5074567f33d9f3",
+        "ab5e8baab36c4ab6f733dc84a7810bcbd04a963b15cd3fd40a2d14f7f87e7561"
+      ]
+    },
+    {
+      "id": 9496,
+      "field": "modern_english",
+      "packets": [
+        "census6/verify_venantius_sidonius",
+        "prevalence3/verify"
+      ],
+      "outputs": [
+        "711383abcc529466694c456f5f58062341662577bb56f5d924a3b07565f4c842",
+        "d3cbac55c6f0e98e117f8007ebd76dc2dbfe76c0245397f27e068a3b206b9444"
+      ]
+    },
+    {
+      "id": 9504,
+      "field": "modern_english",
+      "packets": [
+        "census6/verify_venantius_sidonius",
+        "prevalence3/verify"
+      ],
+      "outputs": [
+        "2a2b251c464029f3b409015bc424bd487b88785b515eec75455ed6c9d00d1216",
+        "6112014d02ff03c6b648eb86ab96763774a2e869a80ae39d17512ea80f447866"
+      ]
+    },
+    {
+      "id": 14641,
+      "field": "modern_english",
+      "packets": [
+        "census6/verify_procopius_chrysostom",
+        "prevalence3/verify"
+      ],
+      "outputs": [
+        "8fb9744704b058281d2aba2a7a7877e2b5f1a17837a69da424af7d0e7a915fe6",
+        "08fbd245e5626cb665c4a8817316f6dda044d203f9e041d7acc7c44750321693"
+      ]
+    },
+    {
+      "id": 14670,
+      "field": "modern_english",
+      "packets": [
+        "census6/verify_procopius_chrysostom",
+        "prevalence3/verify"
+      ],
+      "outputs": [
+        "8832cead75efde6494aff821d6f1fc06acb47301464c797c4e607b2bbd9eb0b1",
+        "cb81b828d84d3770ab964a80db6dbee31273900afb8a93613f709ee1b26a17e4"
+      ]
+    }
+  ],
+  "duplicates": [
+    {
+      "id": 11948,
+      "field": "modern_english",
+      "packets": [
+        "census6/verify_atticus_winstedt",
+        "prevalence3/verify"
+      ],
+      "outputs": [
+        "b700a6030b70af077fcd548f3c500f79527188d97fac7012d09cdcb656c5a3bd",
+        "b700a6030b70af077fcd548f3c500f79527188d97fac7012d09cdcb656c5a3bd"
+      ]
+    },
+    {
+      "id": 12207,
+      "field": "modern_english",
+      "packets": [
+        "census6/verify_atticus_workflow",
+        "prevalence3/verify"
+      ],
+      "outputs": [
+        "222baecf7d312e1be4ba0ebccc56055c9ab20f18162b85daa23d3b00fa8d93c7",
+        "222baecf7d312e1be4ba0ebccc56055c9ab20f18162b85daa23d3b00fa8d93c7"
+      ]
+    },
+    {
+      "id": 4627,
+      "field": "modern_english",
+      "packets": [
+        "census6/verify_venantius_sidonius",
+        "prevalence3/verify"
+      ],
+      "outputs": [
+        "65c53984dcbc98a822c2f7b94b5274fa6ff779001eb468467e3ce9b9accead82",
+        "65c53984dcbc98a822c2f7b94b5274fa6ff779001eb468467e3ce9b9accead82"
+      ]
+    },
+    {
+      "id": 4697,
+      "field": "modern_english",
+      "packets": [
+        "census6/verify_venantius_sidonius",
+        "prevalence3/verify"
+      ],
+      "outputs": [
+        "03e2f32a7ac458e3185d817fc568e8091c6202ee01833ce7e3c6a4d443827d65",
+        "03e2f32a7ac458e3185d817fc568e8091c6202ee01833ce7e3c6a4d443827d65"
+      ]
+    }
+  ],
+  "before_live": [
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/",
+      "status": 200,
+      "sha256": "c353c4ee377c8caadc78b3cf04a47589acab34a0a695fb59fd773da97adbf627"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/3004/",
+      "status": 200,
+      "sha256": "d07a9d607dbac6a0831b16aea4662525d95dff28fee18dae82a7daadfc9a1dd2"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/3019/",
+      "status": 200,
+      "sha256": "0f43dbcfd56453f85a5a7543348318c819b85dc18eaf0079d13ff49b81666169"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9007/",
+      "status": 200,
+      "sha256": "3abe572e3e8c2c12c4c229eafb10533fe8e4629b6339d2af78e866797348940a"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9008/",
+      "status": 200,
+      "sha256": "164ca8c442c49ed9c170256dfdc729e6265f2df59ff5c59d44453a7d22b39d51"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9009/",
+      "status": 200,
+      "sha256": "4450a0c0c7302cddd7adfd0dc1afa3f46d3a7916711fc823de472902e433bea0"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9010/",
+      "status": 200,
+      "sha256": "f51c1fe82d39c6d550af296eff762ad58975ed4811a756fa4510b0d8687fb822"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9011/",
+      "status": 200,
+      "sha256": "95de5510535006717275de15aa87712caf691ef4b54409e88381734f3cb521ec"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9014/",
+      "status": 200,
+      "sha256": "e5eabf9d613dd4b21583e3467f3ee88bb97fdb9d29f8323488a1b97bec38f33d"
+    },
+    {
+      "url": "https://romanletters.org/letters/cicero_atticus/201/",
+      "status": 200,
+      "sha256": "98da94df26abaaf3b739dc6e81b3972f043ab1448f07b6c55fa91bd189985264"
+    },
+    {
+      "url": "https://romanletters.org/letters/cicero_atticus/238/",
+      "status": 200,
+      "sha256": "415c3199f5cbe0e47d3826f90c4532bf3b292672f210232fdaf593c6ddff8942"
+    },
+    {
+      "url": "https://romanletters.org/letters/cicero_atticus/317/",
+      "status": 200,
+      "sha256": "b3de40c52aa5655dd2856a72a9306e533fc000eebe8c9ad86fc4e59d69c1518b"
+    },
+    {
+      "url": "https://romanletters.org/letters/cicero_atticus/338/",
+      "status": 200,
+      "sha256": "40317f8ba46641c26577dc4cea2d710cf0cdcfafa20b0ff16234638d56833e4e"
+    },
+    {
+      "url": "https://romanletters.org/letters/procopius_gaza/2/",
+      "status": 200,
+      "sha256": "8a3e1993c4cd57fa78f6aa0cc18b30d6e506d882dc8d0940ab4cc7647af5bbde"
+    },
+    {
+      "url": "https://romanletters.org/letters/procopius_gaza/9/",
+      "status": 200,
+      "sha256": "4e59caf56126d7d04d6773cc87b1b920baa9f8ad12713ea820287ae7f5fed3eb"
+    },
+    {
+      "url": "https://romanletters.org/letters/procopius_gaza/38/",
+      "status": 200,
+      "sha256": "bbd51e3bb74d4354b11efecb97f63de9a8358a5c6f07d60fc9151a0cf1ac7688"
+    },
+    {
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-500/",
+      "status": 200,
+      "sha256": "9d7d76248b48e1264a65969a7523df6956a86f1fd0e85f7dd127ea6971246ca7"
+    },
+    {
+      "url": "https://romanletters.org/authors/nilus-correspondent-of-isidore-of-pelusium/",
+      "status": 200,
+      "sha256": "fe49e60cd4db3574bc0eeeecc306fb53375517661ab652ba4db464eba3422732"
+    },
+    {
+      "url": "https://romanletters.org/authors/sophronius-correspondent-of-isidore-of-pelusium/",
+      "status": 200,
+      "sha256": "b8827056a640a1505ef815646418fa4bb83d82424b26f777b941fddd607cb179"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/",
+      "status": 200,
+      "sha256": "c353c4ee377c8caadc78b3cf04a47589acab34a0a695fb59fd773da97adbf627"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/3004/",
+      "status": 200,
+      "sha256": "d07a9d607dbac6a0831b16aea4662525d95dff28fee18dae82a7daadfc9a1dd2"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/3019/",
+      "status": 200,
+      "sha256": "0f43dbcfd56453f85a5a7543348318c819b85dc18eaf0079d13ff49b81666169"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9007/",
+      "status": 200,
+      "sha256": "3abe572e3e8c2c12c4c229eafb10533fe8e4629b6339d2af78e866797348940a"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9008/",
+      "status": 200,
+      "sha256": "164ca8c442c49ed9c170256dfdc729e6265f2df59ff5c59d44453a7d22b39d51"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9009/",
+      "status": 200,
+      "sha256": "4450a0c0c7302cddd7adfd0dc1afa3f46d3a7916711fc823de472902e433bea0"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9010/",
+      "status": 200,
+      "sha256": "f51c1fe82d39c6d550af296eff762ad58975ed4811a756fa4510b0d8687fb822"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9011/",
+      "status": 200,
+      "sha256": "95de5510535006717275de15aa87712caf691ef4b54409e88381734f3cb521ec"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9014/",
+      "status": 200,
+      "sha256": "e5eabf9d613dd4b21583e3467f3ee88bb97fdb9d29f8323488a1b97bec38f33d"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/cicero_atticus/201/",
+      "status": 200,
+      "sha256": "98da94df26abaaf3b739dc6e81b3972f043ab1448f07b6c55fa91bd189985264"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/cicero_atticus/238/",
+      "status": 200,
+      "sha256": "415c3199f5cbe0e47d3826f90c4532bf3b292672f210232fdaf593c6ddff8942"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/cicero_atticus/317/",
+      "status": 200,
+      "sha256": "b3de40c52aa5655dd2856a72a9306e533fc000eebe8c9ad86fc4e59d69c1518b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/cicero_atticus/338/",
+      "status": 200,
+      "sha256": "40317f8ba46641c26577dc4cea2d710cf0cdcfafa20b0ff16234638d56833e4e"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/procopius_gaza/2/",
+      "status": 200,
+      "sha256": "8a3e1993c4cd57fa78f6aa0cc18b30d6e506d882dc8d0940ab4cc7647af5bbde"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/procopius_gaza/9/",
+      "status": 200,
+      "sha256": "4e59caf56126d7d04d6773cc87b1b920baa9f8ad12713ea820287ae7f5fed3eb"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/procopius_gaza/38/",
+      "status": 200,
+      "sha256": "bbd51e3bb74d4354b11efecb97f63de9a8358a5c6f07d60fc9151a0cf1ac7688"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-500/",
+      "status": 200,
+      "sha256": "9d7d76248b48e1264a65969a7523df6956a86f1fd0e85f7dd127ea6971246ca7"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/authors/nilus-correspondent-of-isidore-of-pelusium/",
+      "status": 200,
+      "sha256": "fe49e60cd4db3574bc0eeeecc306fb53375517661ab652ba4db464eba3422732"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/authors/sophronius-correspondent-of-isidore-of-pelusium/",
+      "status": 200,
+      "sha256": "b8827056a640a1505ef815646418fa4bb83d82424b26f777b941fddd607cb179"
+    }
+  ],
+  "after_live": [
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/",
+      "status": 200,
+      "sha256": "f655626ca8c862a5cd11d811dc5cfd870af1238c8ba6fbc839461a3a7505a2b6"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/3004/",
+      "status": 200,
+      "sha256": "e87fad28e43f53817082c9812f02a3bb53273ccfc73f99e896118ae26efa3a0b"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/3019/",
+      "status": 200,
+      "sha256": "4b024a812599c7b25998aca2eba1d181d1b25a3fe470dcc6a9a300aee4060137"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9007/",
+      "status": 200,
+      "sha256": "376b1d80022b584562ab7a25f3d92826a94a6d38509e6d7e1a7d154ff5bad23b"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9010/",
+      "status": 200,
+      "sha256": "77d72b758ce0d68e63f0f729714c8436d55327ce6b798dabd08e7c23e097bed2"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9011/",
+      "status": 200,
+      "sha256": "5e4318d8b863baf20b179f15291413ecaca363176437aa82343d08e26352a6ec"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9012/",
+      "status": 200,
+      "sha256": "e397aeb034f43c8c07806e22db741e3368f6cd026b3c1b602a4b59b1eceef5e5"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9013/",
+      "status": 200,
+      "sha256": "a7ca0c3dac8d226087122707ef4016bb7da63345caa7c6f67415b5523b84bccf"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9016/",
+      "status": 200,
+      "sha256": "33c107ea2eda8388b22b8f9097f281acc9871e5205d8f106d8f3c06d5dc5bd73"
+    },
+    {
+      "url": "https://romanletters.org/letters/cicero_atticus/201/",
+      "status": 200,
+      "sha256": "b012894e27c7d9b96b60e1bdd385c49ab2865dc4c9f8baa666db63e3cf357f99"
+    },
+    {
+      "url": "https://romanletters.org/letters/cicero_atticus/238/",
+      "status": 200,
+      "sha256": "7bdaf849ef68596dd583ff9f6c4cf3cdc5fcb46d3dcb72bf81757dd9ef86b751"
+    },
+    {
+      "url": "https://romanletters.org/letters/cicero_atticus/317/",
+      "status": 200,
+      "sha256": "ebafa28cd4443918fe94b9865573aa25a46d6c34f3dab07156e950a13c9d8f2f"
+    },
+    {
+      "url": "https://romanletters.org/letters/cicero_atticus/338/",
+      "status": 200,
+      "sha256": "196b323e30fd0475fb71b8b51ae7ffa2f710b2a103d7baee45ae422d235608b8"
+    },
+    {
+      "url": "https://romanletters.org/letters/procopius_gaza/2/",
+      "status": 200,
+      "sha256": "da402bfa6aa29db7a0af5c14b4edcf529210b281237815a3a5f051b8102f1a3f"
+    },
+    {
+      "url": "https://romanletters.org/letters/procopius_gaza/9/",
+      "status": 200,
+      "sha256": "748eb08eb6270a5cb9044c6a651a6d6c1617a10d5462f92e7dff99abfc6563ba"
+    },
+    {
+      "url": "https://romanletters.org/letters/procopius_gaza/38/",
+      "status": 200,
+      "sha256": "be30eb864ee1c7b57b31ccd8e314d47b86e62570f2070e0a79af469cfde96ead"
+    },
+    {
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-500/",
+      "status": 200,
+      "sha256": "aa78b09320a20baa0ac95bacdc2546b4fed0af41cc1e9883f44a5c7561515881"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9008/",
+      "status": 200,
+      "sha256": "f024c3a8f4b9a156d46ee9b2b6827e07e668c14f45067a6e92cbe5f7480b263f"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9009/",
+      "status": 200,
+      "sha256": "21204053db0687579ac5b21d83d62d46d64c6d79a0af8a2d54073e2fe5174185"
+    },
+    {
+      "url": "https://romanletters.org/authors/nilus-correspondent-of-isidore-of-pelusium/",
+      "status": 200,
+      "sha256": "a7c06e544907489f87d6b5bcc548b595a3aeaa8d565f9d6a3087de33df9b9172"
+    },
+    {
+      "url": "https://romanletters.org/authors/sophronius-correspondent-of-isidore-of-pelusium/",
+      "status": 200,
+      "sha256": "5e0187461a5d8b66a2b3b0cdf0aa5056a27b4e27fef524e0f16f333af74a53f9"
+    },
+    {
+      "url": "https://romanletters.org/authors/baudoaldus/",
+      "status": 200,
+      "sha256": "57b26be2c09ac890946b9e2b921415dc69a5194f3e46b5adc503fbc721a0e2ce"
+    },
+    {
+      "url": "https://romanletters.org/authors/sidonius-of-mainz/",
+      "status": 200,
+      "sha256": "2475a63d42dc468990ec3b755ca6739a9b8c1736346ac4466ca6c702b2d260d4"
+    },
+    {
+      "url": "https://romanletters.org/letters/venantius_fortunatus/9014/",
+      "status": 200,
+      "sha256": "611d08cfdb64f2d96339273b545b245e157710119914b82a36aee474793f898b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/",
+      "status": 200,
+      "sha256": "f655626ca8c862a5cd11d811dc5cfd870af1238c8ba6fbc839461a3a7505a2b6"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/3004/",
+      "status": 200,
+      "sha256": "e87fad28e43f53817082c9812f02a3bb53273ccfc73f99e896118ae26efa3a0b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/3019/",
+      "status": 200,
+      "sha256": "4b024a812599c7b25998aca2eba1d181d1b25a3fe470dcc6a9a300aee4060137"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9007/",
+      "status": 200,
+      "sha256": "376b1d80022b584562ab7a25f3d92826a94a6d38509e6d7e1a7d154ff5bad23b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9010/",
+      "status": 200,
+      "sha256": "77d72b758ce0d68e63f0f729714c8436d55327ce6b798dabd08e7c23e097bed2"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9011/",
+      "status": 200,
+      "sha256": "5e4318d8b863baf20b179f15291413ecaca363176437aa82343d08e26352a6ec"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9012/",
+      "status": 200,
+      "sha256": "e397aeb034f43c8c07806e22db741e3368f6cd026b3c1b602a4b59b1eceef5e5"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9013/",
+      "status": 200,
+      "sha256": "a7ca0c3dac8d226087122707ef4016bb7da63345caa7c6f67415b5523b84bccf"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9016/",
+      "status": 200,
+      "sha256": "33c107ea2eda8388b22b8f9097f281acc9871e5205d8f106d8f3c06d5dc5bd73"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/cicero_atticus/201/",
+      "status": 200,
+      "sha256": "b012894e27c7d9b96b60e1bdd385c49ab2865dc4c9f8baa666db63e3cf357f99"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/cicero_atticus/238/",
+      "status": 200,
+      "sha256": "7bdaf849ef68596dd583ff9f6c4cf3cdc5fcb46d3dcb72bf81757dd9ef86b751"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/cicero_atticus/317/",
+      "status": 200,
+      "sha256": "ebafa28cd4443918fe94b9865573aa25a46d6c34f3dab07156e950a13c9d8f2f"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/cicero_atticus/338/",
+      "status": 200,
+      "sha256": "196b323e30fd0475fb71b8b51ae7ffa2f710b2a103d7baee45ae422d235608b8"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/procopius_gaza/2/",
+      "status": 200,
+      "sha256": "da402bfa6aa29db7a0af5c14b4edcf529210b281237815a3a5f051b8102f1a3f"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/procopius_gaza/9/",
+      "status": 200,
+      "sha256": "748eb08eb6270a5cb9044c6a651a6d6c1617a10d5462f92e7dff99abfc6563ba"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/procopius_gaza/38/",
+      "status": 200,
+      "sha256": "be30eb864ee1c7b57b31ccd8e314d47b86e62570f2070e0a79af469cfde96ead"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-500/",
+      "status": 200,
+      "sha256": "aa78b09320a20baa0ac95bacdc2546b4fed0af41cc1e9883f44a5c7561515881"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9008/",
+      "status": 200,
+      "sha256": "f024c3a8f4b9a156d46ee9b2b6827e07e668c14f45067a6e92cbe5f7480b263f"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9009/",
+      "status": 200,
+      "sha256": "21204053db0687579ac5b21d83d62d46d64c6d79a0af8a2d54073e2fe5174185"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/authors/nilus-correspondent-of-isidore-of-pelusium/",
+      "status": 200,
+      "sha256": "a7c06e544907489f87d6b5bcc548b595a3aeaa8d565f9d6a3087de33df9b9172"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/authors/sophronius-correspondent-of-isidore-of-pelusium/",
+      "status": 200,
+      "sha256": "5e0187461a5d8b66a2b3b0cdf0aa5056a27b4e27fef524e0f16f333af74a53f9"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/authors/baudoaldus/",
+      "status": 200,
+      "sha256": "57b26be2c09ac890946b9e2b921415dc69a5194f3e46b5adc503fbc721a0e2ce"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/authors/sidonius-of-mainz/",
+      "status": 200,
+      "sha256": "2475a63d42dc468990ec3b755ca6739a9b8c1736346ac4466ca6c702b2d260d4"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/venantius_fortunatus/9014/",
+      "status": 200,
+      "sha256": "611d08cfdb64f2d96339273b545b245e157710119914b82a36aee474793f898b"
+    }
+  ],
+  "routes_before": 18148,
+  "routes_after": 18153,
+  "route_additions": [
+    "site/out/authors/baudoaldus/index.html",
+    "site/out/authors/sidonius-of-mainz/index.html",
+    "site/out/letters/venantius_fortunatus/9012/index.html",
+    "site/out/letters/venantius_fortunatus/9013/index.html",
+    "site/out/letters/venantius_fortunatus/9016/index.html"
+  ],
+  "local_readers": 185,
+  "queued_exceptions": 673
+}

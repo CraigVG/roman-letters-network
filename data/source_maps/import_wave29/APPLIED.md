@@ -17,3 +17,7 @@ python3 -B data/source_maps/import_wave28/apply_wave28.py --packet "$packet" --r
 ```
 
 Use the same apply command with `--rollback` on a release copy to reverse the journal. Rehearsal changed 182 rows on apply and 182 on rollback, with zero on repeat. A stale L17065 failed its guard. A separate trigger forced a late failure on L17065 and verified the transaction restored the complete preceding catalogue. SQLite integrity and foreign keys passed. Full-table comparisons verified all changed fields and both sequences. The scholarly validator returned zero errors, 4,391 warnings (down one), and 14 previously reviewed false positives. The pre-deploy checks found 673 queued exceptions, zero untracked, no translation headers, no very short translations and no duplicate English groups above two.
+
+## Publication
+
+Content commit `28b0b0e880ee6ddc4505e47a9b2ec5c1e06ecd0a` passed the Node 22.23.5 build. All 18,148 previous route indexes remain and the export contains 18,153. Both wave 28 backups matched their 32,403-file manifest. After rsync every one of the 32,410 files in each root matched the new export. All 48 post-deployment HTTPS checks passed, including both new Fortunatus readers, Nilus’s profile and letters from every packet. [Deployment evidence](deployment.json)
