@@ -25,3 +25,7 @@ The importer validates pinned Discovery inputs, all three field guards for each 
 Run `python3 -B data/source_maps/import_wave12/apply_wave12.py` from the repository root. Repeat application changed zero rows. The isolated `--root PATH --rollback` rehearsal restored the previous catalogue fingerprint and both queue files. A deliberate L762 change caused replay to refuse the database. Repeat journal generation produced the same digest.
 
 The scholarly validator returned zero errors and 4,390 warnings. The one additional warning was a sender/recipient name-match flag on L806. Fourteen previously adjudicated findings were reported separately. After a Node 22 build, run `python3 -B data/source_maps/import_wave12/verify_export.py` to compare all entries, their rendered translations, indexed texts and prior routes. Add `--live` to check the 28 readers on both domains. The deployment receipt lists both wave 11 backups for production rollback.
+
+## Production readback
+
+The deployed content commit is `3ac5b1617ea2dbd11c9b1cefcc05ab225bc0e52a`. Both independent backups matched wave 11. All 32,355 files per deployed root matched the wave 12 export manifest. All 56 live pages matched the export. On both domains, the L762 sentence and the complete L442 paragraph were verified in rendered text. L739's alternate English passed live browser checks in general and scholarly modes. The receipt contains the URLs, file digests, passages and backup locations.

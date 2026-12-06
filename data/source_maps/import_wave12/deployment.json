@@ -1,0 +1,317 @@
+{
+  "content_commit": "3ac5b1617ea2dbd11c9b1cefcc05ab225bc0e52a",
+  "verified_utc": "2026-12-06T08:23:27.658080+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32355,
+    "bytes": 1375771686,
+    "sha256": "982223eaf9be0ceed299f24cacd41609542b369fd18d4df4ed8dd8e59450478d"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave12-e9cbcd3",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave12-e9cbcd3"
+  },
+  "validator": {
+    "errors": 0,
+    "warnings": 4390,
+    "prior_warnings": 4389,
+    "reviewed_false_positives": 14
+  },
+  "verified": [
+    "Step 5: 673 queued exceptions, zero untracked and zero headers.",
+    "18121 directory indexes. All 28 reader texts, the exact Leo sentence and the full restored Gregory paragraph verified."
+  ],
+  "live": [
+    {
+      "id": 409,
+      "url": "https://romanletters.org/letters/gregory_great/3066/",
+      "sha256": "dca0671aba186be8c99dc1d8ef1adc64248471785ffa0279e593088d01aa2f29"
+    },
+    {
+      "id": 421,
+      "url": "https://romanletters.org/letters/gregory_great/4011/",
+      "sha256": "0f6d847a4f947a1363dc30049fa7450504904fb3adb7064d20032ed5e685e49a"
+    },
+    {
+      "id": 442,
+      "url": "https://romanletters.org/letters/gregory_great/4047/",
+      "sha256": "fda9f1d9398b362f54dcf13a15c8e98f24d8859e55a52cbea3277d12d666bb85",
+      "checked_passage": "Tell Lord Romanus that, as he requested, God willing I shall write to the most excellent Master on behalf of Felix and send the letter by my own man. Since I am writing to no one else just now, I found it difficult to write to the Master alone. Tell Romanus also that, according to Virigantinus, Catellus, the palace official, is squandering his estate. I could scarcely prevail on Catellus to give Virigantinus even a little from his mother’s estate for his expenses in the monastery, where he devotes himself to reading and cannot work.",
+      "passage_sha256": "2b1187e7caf45992dcae52420e9f9bcf35a016d172524c0a73d4d0e21308601d"
+    },
+    {
+      "id": 559,
+      "url": "https://romanletters.org/letters/gregory_great/7027/",
+      "sha256": "3cda7e5a2be85d8cbdf2a89748ea0a67462a2f103b9696684c37eb9f63955ec1"
+    },
+    {
+      "id": 569,
+      "url": "https://romanletters.org/letters/gregory_great/7040/",
+      "sha256": "6ff1ebc60092f614e93a90598f3522d8b2d1bcb74713b79cede06371ed8bcd81"
+    },
+    {
+      "id": 599,
+      "url": "https://romanletters.org/letters/gregory_great/9007/",
+      "sha256": "dd3fd34b1519e27110c6dae555d205a52613e8d3d9d3419d95cfa3487ab96249"
+    },
+    {
+      "id": 624,
+      "url": "https://romanletters.org/letters/gregory_great/9065/",
+      "sha256": "6d4b490be1bf969e3c05b9c82ba1fcc36fd03f53eb119c209c7b567a6ab77710"
+    },
+    {
+      "id": 635,
+      "url": "https://romanletters.org/letters/gregory_great/9098/",
+      "sha256": "ade6e72729ead32a96328353cec48a62e79e9718e181d6d7a45abdaa87c1efd5"
+    },
+    {
+      "id": 640,
+      "url": "https://romanletters.org/letters/gregory_great/9109/",
+      "sha256": "47e4b0eded2383c5d1d7cbe1824ab066f65138744c6ff1c20a33fd027ab9f424"
+    },
+    {
+      "id": 666,
+      "url": "https://romanletters.org/letters/gregory_great/10063/",
+      "sha256": "d02c709203ad46fe19fc4537da540fe99878f6035910509510ff0bbc9c5f6744"
+    },
+    {
+      "id": 672,
+      "url": "https://romanletters.org/letters/gregory_great/11029/",
+      "sha256": "0679202ebc06442d0ea6a0b0633390a868e4ce0d6a2c9e10a7effc1bccc0dbf5"
+    },
+    {
+      "id": 687,
+      "url": "https://romanletters.org/letters/gregory_great/11055/",
+      "sha256": "9747f3f2fe7a11164dfb1680db2a6e4422c52953fa22d9484a4a7d37c6dd0621"
+    },
+    {
+      "id": 731,
+      "url": "https://romanletters.org/letters/gregory_great/13042/",
+      "sha256": "147f638c3c92719e5ea006b56f10145cbb2824b5abbcde1ad34e002c5cebe7d2"
+    },
+    {
+      "id": 737,
+      "url": "https://romanletters.org/letters/gregory_great/14013/",
+      "sha256": "c0b461aebe4b3ef81f80bbdce2a1551cf5992ed7fd00006de101fe9d60b0d5f3"
+    },
+    {
+      "id": 739,
+      "url": "https://romanletters.org/letters/gregory_great/14017/",
+      "sha256": "a6ff1e2ed2ea78d664ca2b67c2d9fe77108c30f18c02a679b51e9932b0074a92"
+    },
+    {
+      "id": 762,
+      "url": "https://romanletters.org/letters/leo_great/31/",
+      "sha256": "ebfa5a515c6e294f556d4f48634f5a7b96726c8febfbcb2216e743306c35c8fb",
+      "checked_passage": "that loving‑kindness must not be forgotten if the error is dispelled.",
+      "passage_sha256": "713f060411e8cbcc068466be82d36981e9f6b630fa4b1bdc0fe08013bc09572d"
+    },
+    {
+      "id": 772,
+      "url": "https://romanletters.org/letters/leo_great/43/",
+      "sha256": "7da02c1ae23ff59baf31f195cd08bdb729d743f94ca743d83ad061d47e38e0e3"
+    },
+    {
+      "id": 781,
+      "url": "https://romanletters.org/letters/leo_great/69/",
+      "sha256": "780bc86426cc070c3d607cf4c624f2d45c92468048190bda7b6240789a2cc670"
+    },
+    {
+      "id": 792,
+      "url": "https://romanletters.org/letters/leo_great/105/",
+      "sha256": "a390f5e0aaeb8c0cd680370bfe847c7dcb5a7ea6053d56e424a0b854adeca7b3"
+    },
+    {
+      "id": 793,
+      "url": "https://romanletters.org/letters/leo_great/106/",
+      "sha256": "d8775024137c1f768a5de7ec6834e600525058e7272333d78b80a7965669c196"
+    },
+    {
+      "id": 802,
+      "url": "https://romanletters.org/letters/leo_great/129/",
+      "sha256": "fba61474ea04d617bdd98a6c55b1caec39a9f7adf0013b9ffaa797d0497ba77e"
+    },
+    {
+      "id": 806,
+      "url": "https://romanletters.org/letters/leo_great/159/",
+      "sha256": "be7666216716509505b0204ea574c393c0c01e63ff2cc3fb9dcccd6ffe16c286"
+    },
+    {
+      "id": 1194,
+      "url": "https://romanletters.org/letters/gregory_nazianzus/23/",
+      "sha256": "e3ee60119241489009367534ea1612eff100c65239962d503c49b1c206d9032d"
+    },
+    {
+      "id": 1207,
+      "url": "https://romanletters.org/letters/gregory_nazianzus/21/",
+      "sha256": "ffdf8c3e7cfbbc943a08617a7aef06eb8fdc01e8cd019bb85f4c07a736d0a3b6"
+    },
+    {
+      "id": 6491,
+      "url": "https://romanletters.org/letters/synesius_cyrene/5/",
+      "sha256": "70820f3a85e70d52615b661320bbce61a9ac95d0d706c818006d9b989bb4034a"
+    },
+    {
+      "id": 6511,
+      "url": "https://romanletters.org/letters/synesius_cyrene/25/",
+      "sha256": "c4767f7e062575339b69b9f828ee6a462a21e3c79907873ae19597aca7d441c3"
+    },
+    {
+      "id": 6615,
+      "url": "https://romanletters.org/letters/synesius_cyrene/129/",
+      "sha256": "40cfc504cc35defefe9c82752b6861892540d34527d1deb713db476d061eb8c2"
+    },
+    {
+      "id": 6616,
+      "url": "https://romanletters.org/letters/synesius_cyrene/130/",
+      "sha256": "f31c8f2f34d81bcbfca154c67f9d5552697998f5bc2130cfbaf744e97ee5b571"
+    },
+    {
+      "id": 409,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/3066/",
+      "sha256": "dca0671aba186be8c99dc1d8ef1adc64248471785ffa0279e593088d01aa2f29"
+    },
+    {
+      "id": 421,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/4011/",
+      "sha256": "0f6d847a4f947a1363dc30049fa7450504904fb3adb7064d20032ed5e685e49a"
+    },
+    {
+      "id": 442,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/4047/",
+      "sha256": "fda9f1d9398b362f54dcf13a15c8e98f24d8859e55a52cbea3277d12d666bb85",
+      "checked_passage": "Tell Lord Romanus that, as he requested, God willing I shall write to the most excellent Master on behalf of Felix and send the letter by my own man. Since I am writing to no one else just now, I found it difficult to write to the Master alone. Tell Romanus also that, according to Virigantinus, Catellus, the palace official, is squandering his estate. I could scarcely prevail on Catellus to give Virigantinus even a little from his mother’s estate for his expenses in the monastery, where he devotes himself to reading and cannot work.",
+      "passage_sha256": "2b1187e7caf45992dcae52420e9f9bcf35a016d172524c0a73d4d0e21308601d"
+    },
+    {
+      "id": 559,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/7027/",
+      "sha256": "3cda7e5a2be85d8cbdf2a89748ea0a67462a2f103b9696684c37eb9f63955ec1"
+    },
+    {
+      "id": 569,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/7040/",
+      "sha256": "6ff1ebc60092f614e93a90598f3522d8b2d1bcb74713b79cede06371ed8bcd81"
+    },
+    {
+      "id": 599,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/9007/",
+      "sha256": "dd3fd34b1519e27110c6dae555d205a52613e8d3d9d3419d95cfa3487ab96249"
+    },
+    {
+      "id": 624,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/9065/",
+      "sha256": "6d4b490be1bf969e3c05b9c82ba1fcc36fd03f53eb119c209c7b567a6ab77710"
+    },
+    {
+      "id": 635,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/9098/",
+      "sha256": "ade6e72729ead32a96328353cec48a62e79e9718e181d6d7a45abdaa87c1efd5"
+    },
+    {
+      "id": 640,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/9109/",
+      "sha256": "47e4b0eded2383c5d1d7cbe1824ab066f65138744c6ff1c20a33fd027ab9f424"
+    },
+    {
+      "id": 666,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/10063/",
+      "sha256": "d02c709203ad46fe19fc4537da540fe99878f6035910509510ff0bbc9c5f6744"
+    },
+    {
+      "id": 672,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/11029/",
+      "sha256": "0679202ebc06442d0ea6a0b0633390a868e4ce0d6a2c9e10a7effc1bccc0dbf5"
+    },
+    {
+      "id": 687,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/11055/",
+      "sha256": "9747f3f2fe7a11164dfb1680db2a6e4422c52953fa22d9484a4a7d37c6dd0621"
+    },
+    {
+      "id": 731,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/13042/",
+      "sha256": "147f638c3c92719e5ea006b56f10145cbb2824b5abbcde1ad34e002c5cebe7d2"
+    },
+    {
+      "id": 737,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/14013/",
+      "sha256": "c0b461aebe4b3ef81f80bbdce2a1551cf5992ed7fd00006de101fe9d60b0d5f3"
+    },
+    {
+      "id": 739,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/14017/",
+      "sha256": "a6ff1e2ed2ea78d664ca2b67c2d9fe77108c30f18c02a679b51e9932b0074a92"
+    },
+    {
+      "id": 762,
+      "url": "https://scholarly.romanletters.org/letters/leo_great/31/",
+      "sha256": "ebfa5a515c6e294f556d4f48634f5a7b96726c8febfbcb2216e743306c35c8fb",
+      "checked_passage": "that loving‑kindness must not be forgotten if the error is dispelled.",
+      "passage_sha256": "713f060411e8cbcc068466be82d36981e9f6b630fa4b1bdc0fe08013bc09572d"
+    },
+    {
+      "id": 772,
+      "url": "https://scholarly.romanletters.org/letters/leo_great/43/",
+      "sha256": "7da02c1ae23ff59baf31f195cd08bdb729d743f94ca743d83ad061d47e38e0e3"
+    },
+    {
+      "id": 781,
+      "url": "https://scholarly.romanletters.org/letters/leo_great/69/",
+      "sha256": "780bc86426cc070c3d607cf4c624f2d45c92468048190bda7b6240789a2cc670"
+    },
+    {
+      "id": 792,
+      "url": "https://scholarly.romanletters.org/letters/leo_great/105/",
+      "sha256": "a390f5e0aaeb8c0cd680370bfe847c7dcb5a7ea6053d56e424a0b854adeca7b3"
+    },
+    {
+      "id": 793,
+      "url": "https://scholarly.romanletters.org/letters/leo_great/106/",
+      "sha256": "d8775024137c1f768a5de7ec6834e600525058e7272333d78b80a7965669c196"
+    },
+    {
+      "id": 802,
+      "url": "https://scholarly.romanletters.org/letters/leo_great/129/",
+      "sha256": "fba61474ea04d617bdd98a6c55b1caec39a9f7adf0013b9ffaa797d0497ba77e"
+    },
+    {
+      "id": 806,
+      "url": "https://scholarly.romanletters.org/letters/leo_great/159/",
+      "sha256": "be7666216716509505b0204ea574c393c0c01e63ff2cc3fb9dcccd6ffe16c286"
+    },
+    {
+      "id": 1194,
+      "url": "https://scholarly.romanletters.org/letters/gregory_nazianzus/23/",
+      "sha256": "e3ee60119241489009367534ea1612eff100c65239962d503c49b1c206d9032d"
+    },
+    {
+      "id": 1207,
+      "url": "https://scholarly.romanletters.org/letters/gregory_nazianzus/21/",
+      "sha256": "ffdf8c3e7cfbbc943a08617a7aef06eb8fdc01e8cd019bb85f4c07a736d0a3b6"
+    },
+    {
+      "id": 6491,
+      "url": "https://scholarly.romanletters.org/letters/synesius_cyrene/5/",
+      "sha256": "70820f3a85e70d52615b661320bbce61a9ac95d0d706c818006d9b989bb4034a"
+    },
+    {
+      "id": 6511,
+      "url": "https://scholarly.romanletters.org/letters/synesius_cyrene/25/",
+      "sha256": "c4767f7e062575339b69b9f828ee6a462a21e3c79907873ae19597aca7d441c3"
+    },
+    {
+      "id": 6615,
+      "url": "https://scholarly.romanletters.org/letters/synesius_cyrene/129/",
+      "sha256": "40cfc504cc35defefe9c82752b6861892540d34527d1deb713db476d061eb8c2"
+    },
+    {
+      "id": 6616,
+      "url": "https://scholarly.romanletters.org/letters/synesius_cyrene/130/",
+      "sha256": "f31c8f2f34d81bcbfca154c67f9d5552697998f5bc2130cfbaf744e97ee5b571"
+    }
+  ],
+  "browser": [
+    "L739 /letters/gregory_great/14017/ passed"
+  ]
+}
