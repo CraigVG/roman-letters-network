@@ -1,0 +1,130 @@
+{
+  "content_commit": "0960ebb198a28cbeb97d65d7f51970f6e1731752",
+  "verified_utc": "2026-12-06T08:44:49.262816+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32351,
+    "bytes": 1375703222,
+    "sha256": "658e4bc4d73722ed17e395a1e401cdd78e1bfac1e1a13d01d396770536261aa0"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave14-3ac5b16",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave14-3ac5b16"
+  },
+  "validator": {
+    "errors": 0,
+    "warnings": 4390,
+    "prior_warnings": 4390,
+    "reviewed_false_positives": 14
+  },
+  "verified": [
+    "Step 5: 673 queued exceptions, zero untracked and zero headers.",
+    "18121 directory indexes. Verified 6 readers and 10 substitutions."
+  ],
+  "live": [
+    {
+      "id": 846,
+      "url": "https://romanletters.org/letters/basil_caesarea/34/",
+      "sha256": "11958c29dce71430289354fbe85cd6267aaffaa79ec7e457a184468ccf28ea73",
+      "checked_passages": [
+        "a city linking the Isaurians and Cilicians, Cappadocians and Syrians",
+        "the recklessness of one or two people"
+      ]
+    },
+    {
+      "id": 883,
+      "url": "https://romanletters.org/letters/basil_caesarea/71/",
+      "sha256": "0955ec7aebdc9cb7a02bde1817a597dd1ec6a8d50fb784b9345c8c441db5805d",
+      "checked_passages": [
+        "If I have not yet given the brothers there evidence of my convictions about God, I have no answer to give now."
+      ]
+    },
+    {
+      "id": 885,
+      "url": "https://romanletters.org/letters/basil_caesarea/73/",
+      "sha256": "c3fc9b374fbc0688589ee3e483145bbd2357cf878b2a28753ff66711f6934536",
+      "checked_passages": [
+        "a greeting from someone who wishes to honor me",
+        "If you are set on having them appear before you",
+        "hand them over for punishment under civil law"
+      ]
+    },
+    {
+      "id": 9826,
+      "url": "https://romanletters.org/letters/gregory_great/8050/",
+      "sha256": "e819a548c24d885c081ff889ac250975f2745313cbf300e512077214de5b7984",
+      "checked_passages": [
+        "handed over by a certain Christian to a Samaritan",
+        "slaves of men of a superstitious sect be returned to their service when the slaves came to the faith before their masters"
+      ]
+    },
+    {
+      "id": 13487,
+      "url": "https://romanletters.org/letters/cicero_familiares/cic.fam.15.vi/",
+      "sha256": "f88ec9516dee3351583e97e14166c8890efeb1329ab0df950c275c03819f6a15",
+      "checked_passages": [
+        "by you, father, a man who has himself won praise"
+      ]
+    },
+    {
+      "id": 17123,
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-558/",
+      "sha256": "1815da708afb72961807b7aa5c5c7cd9bd7f7fc4772039cf2f0968c530feec91",
+      "checked_passages": [
+        "If even in deep old age you still sing no recantation"
+      ]
+    },
+    {
+      "id": 846,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/34/",
+      "sha256": "11958c29dce71430289354fbe85cd6267aaffaa79ec7e457a184468ccf28ea73",
+      "checked_passages": [
+        "a city linking the Isaurians and Cilicians, Cappadocians and Syrians",
+        "the recklessness of one or two people"
+      ]
+    },
+    {
+      "id": 883,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/71/",
+      "sha256": "0955ec7aebdc9cb7a02bde1817a597dd1ec6a8d50fb784b9345c8c441db5805d",
+      "checked_passages": [
+        "If I have not yet given the brothers there evidence of my convictions about God, I have no answer to give now."
+      ]
+    },
+    {
+      "id": 885,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/73/",
+      "sha256": "c3fc9b374fbc0688589ee3e483145bbd2357cf878b2a28753ff66711f6934536",
+      "checked_passages": [
+        "a greeting from someone who wishes to honor me",
+        "If you are set on having them appear before you",
+        "hand them over for punishment under civil law"
+      ]
+    },
+    {
+      "id": 9826,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/8050/",
+      "sha256": "e819a548c24d885c081ff889ac250975f2745313cbf300e512077214de5b7984",
+      "checked_passages": [
+        "handed over by a certain Christian to a Samaritan",
+        "slaves of men of a superstitious sect be returned to their service when the slaves came to the faith before their masters"
+      ]
+    },
+    {
+      "id": 13487,
+      "url": "https://scholarly.romanletters.org/letters/cicero_familiares/cic.fam.15.vi/",
+      "sha256": "f88ec9516dee3351583e97e14166c8890efeb1329ab0df950c275c03819f6a15",
+      "checked_passages": [
+        "by you, father, a man who has himself won praise"
+      ]
+    },
+    {
+      "id": 17123,
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-558/",
+      "sha256": "1815da708afb72961807b7aa5c5c7cd9bd7f7fc4772039cf2f0968c530feec91",
+      "checked_passages": [
+        "If even in deep old age you still sing no recantation"
+      ]
+    }
+  ]
+}

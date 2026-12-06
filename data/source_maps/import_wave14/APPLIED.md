@@ -20,3 +20,7 @@ Gregory VIII.50 now says Felix was handed over by a Christian to a Samaritan and
 Run `python3 -B data/source_maps/import_wave14/apply_wave14.py` from the repository root. The transaction checks catalogue fingerprints, field SHA-256 guards and queue hashes. The second apply changed zero rows. The isolated `--root PATH --rollback` rehearsal restored the wave 12 catalogue fingerprint and queue bytes. A deliberate alteration to Gregory L9826 prevented replay. Repeated generation produced the same journal digest.
 
 The scholarly validator returned zero errors and 4,390 warnings, matching wave 12. It reported fourteen previously reviewed false positives separately. After a Node 22 build, `python3 -B data/source_maps/import_wave14/verify_export.py` compares every changed text with the reader and search export. With `--live`, it checks the six pages on both domains and verifies every approved passage in the visible English. Use the wave 12 document-root backups listed in the receipt for production rollback.
+
+## Production readback
+
+The deployed content commit is `0960ebb198a28cbeb97d65d7f51970f6e1731752`. Independent backups matched wave 12. All 32,351 files in each deployed root matched the export manifest. All 12 HTTPS pages matched the verified export. Each of the ten substitutions was also verified in visible text on each domain. See `deployment.json` for the URLs, passages, individual response digests and backups.
