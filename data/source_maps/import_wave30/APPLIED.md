@@ -25,3 +25,7 @@ Content commit `236c6dd04b86394841c2609542f0b858cc8d69f6` passed the Node 22.23.
 ## Wave 29 conflict resolutions
 
 A second wave 30 transaction publishes the six English fields previously held in wave 29. The combined wave has 120 edits in 62 letters. The separately reproducible [resolution journal and publication receipt](resolutions/APPLIED.md) start from the initial wave 30 receipt, leaving the Hormisdas journal replayable against its original baseline. For a full wave 30 rollback, reverse the resolution journal first, then the Hormisdas journal.
+
+## Thiel 54 clearance
+
+The final wave 30 transaction publishes both fields of L6235. Its [journal and receipt](6235/APPLIED.md) follow the conflict resolutions in replay order. Wave 30 totals 122 edits in 63 letters.

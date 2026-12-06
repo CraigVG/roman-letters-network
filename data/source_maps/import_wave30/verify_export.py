@@ -59,7 +59,10 @@ def verify(root, before, live, packet=HERE):
     require(set(browse) == {r[0] for r in db.execute("select id from letters")}, "Browse coverage")
     ids=set(header['audit_ids'])
     hormisdas_ids=set(json.loads(gzip.open(HERE/'changes.jsonl.gz').readline())['audit_ids'])
-    require(len(hormisdas_ids)==65 and {6235,6192}<=hormisdas_ids and ids==hormisdas_ids|{e['id'] for e in entries}, 'Wave 30 audit scope')
+    original_hormisdas_ids=hormisdas_ids.copy()
+    if packet.resolve()==(HERE/'6235').resolve():
+        hormisdas_ids.update(json.loads(gzip.open(HERE/'resolutions/changes.jsonl.gz').readline())['audit_ids'])
+    require(len(hormisdas_ids) in (65,71) and {6235,6192}<=hormisdas_ids and ids==hormisdas_ids|{e['id'] for e in entries}, 'Wave 30 audit scope')
     for i in sorted(ids):
         r=db.execute("select * from letters where id=?",(i,)).fetchone()
         item=browse[i]
@@ -69,7 +72,7 @@ def verify(root, before, live, packet=HERE):
         require(indexed==Counter(r[k] for k in ('latin_text','english_text','modern_english') if r[k]),f'Index {route}')
         rendered=[" ".join(html.unescape(re.sub(r"<[^>]+>","",t.replace("</p>"," ").replace("<br>"," "))).split()) for t in re.findall(r'<div class="prose-letter">(.*?)</div>',m,re.S)]
         require(rendered==[" ".join(r[k].split()) for k in ('modern_english','latin_text') if r[k]],f'Rendered witness {route}')
-        require((i not in hormisdas_ids or r['collection']=='hormisdas') and item['c']==r['collection'] and item['n']==r['letter_number'],f'Identity L{i}')
+        require((i not in original_hormisdas_ids or r['collection']=='hormisdas') and item['c']==r['collection'] and item['n']==r['letter_number'],f'Identity L{i}')
     db.close()
 
     def fetch(pair):
