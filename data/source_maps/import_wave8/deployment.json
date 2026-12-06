@@ -1,0 +1,175 @@
+{
+  "verified_utc": "2026-12-06T05:16:38.258525+00:00",
+  "content_commit": "482882fcee6f3210534a93bd51de2f39f091c8b6",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32332,
+    "bytes": 1364817250,
+    "sha256": "7b129c87135dfb9af10dc6e123b58097b3b51ddb9dcded5da8c98aadc7772f8c"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave8-bfefccc",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave8-bfefccc"
+  },
+  "validator": {
+    "errors": 0,
+    "warnings": 4340,
+    "baseline_warnings": 4339
+  },
+  "verified": [
+    "Step 5: 752 queued exceptions, zero untracked and zero headers.",
+    "18121 directory indexes. Verified all 14 originals, ten new English fields, fifteen kept English fields and three SQL NULLs."
+  ],
+  "live": [
+    {
+      "id": 389,
+      "url": "https://romanletters.org/letters/gregory_great/3029/",
+      "sha256": "6ab3a6ae04a842da891d3495073db410e0ca438dd881c1a353aa30d6b40bdcec"
+    },
+    {
+      "id": 417,
+      "url": "https://romanletters.org/letters/gregory_great/4007/",
+      "sha256": "26597d36a5159c7ad9a1a84fb87a24894fe0dc9654fd3ebe3a09c7ef2db1b55a"
+    },
+    {
+      "id": 437,
+      "url": "https://romanletters.org/letters/gregory_great/4035/",
+      "sha256": "d93d1320a5a12e85c268304df6699df8e8a29c8d30a67ea318d3854df08a86f8"
+    },
+    {
+      "id": 520,
+      "url": "https://romanletters.org/letters/gregory_great/6032/",
+      "sha256": "51e89ca37a41d3530787961e29a60eea09f3bf44a36cf8973731ac81c08e0a7c"
+    },
+    {
+      "id": 557,
+      "url": "https://romanletters.org/letters/gregory_great/7025/",
+      "sha256": "c41b5e2e9dbadadb2f76135fddb2a52c1fb6d4d4e17f5170f49c1c9d6955f689"
+    },
+    {
+      "id": 602,
+      "url": "https://romanletters.org/letters/gregory_great/9010/",
+      "sha256": "cd6d3551361908c02a8e652a2de7ee0a0081c3a41fe2c47a91d84e60aa35e6a2"
+    },
+    {
+      "id": 611,
+      "url": "https://romanletters.org/letters/gregory_great/9027/",
+      "sha256": "3b5eff9a8cc43ea6a1b466824a3258a84cd3e4a3e109ec1303c73d8b29a1c913"
+    },
+    {
+      "id": 722,
+      "url": "https://romanletters.org/letters/gregory_great/13022/",
+      "sha256": "79820d85ce6193f78ed46d99bbaf9dffcb3bfc5ec24f46601192f970cd9fe603"
+    },
+    {
+      "id": 723,
+      "url": "https://romanletters.org/letters/gregory_great/13026/",
+      "sha256": "11515af8e0aec33536e9701b8486a322d5aeee90491e548bc2fb22afdc5bd454"
+    },
+    {
+      "id": 732,
+      "url": "https://romanletters.org/letters/gregory_great/14002/",
+      "sha256": "87acd22cbc6f121327ca3953918e771cdcc26efa535b33afbf26eecc851d286d"
+    },
+    {
+      "id": 734,
+      "url": "https://romanletters.org/letters/gregory_great/14007/",
+      "sha256": "6e2af19be42d5427a157a83153c6369e1f13a07053033760dae3eea75f36b032"
+    },
+    {
+      "id": 736,
+      "url": "https://romanletters.org/letters/gregory_great/14012/",
+      "sha256": "a6564f8f1b5dcf56480e2e8c5f6d0c3d57740b4f8290a3b1395602fc1b4c918b"
+    },
+    {
+      "id": 6458,
+      "url": "https://romanletters.org/letters/julian_emperor/55/",
+      "sha256": "5bda8fbb9074b9e3469bb29eb8a94dd983feffe808fced2326abc2a5e661a2cc"
+    },
+    {
+      "id": 13900,
+      "url": "https://romanletters.org/letters/fronto/fronto.ad.amicos.ii.3/",
+      "sha256": "fa71d816a3d331a17b87629782c2a6596b87d01aa7f1bc95fda30787a0fd5160"
+    },
+    {
+      "id": 389,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/3029/",
+      "sha256": "6ab3a6ae04a842da891d3495073db410e0ca438dd881c1a353aa30d6b40bdcec"
+    },
+    {
+      "id": 417,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/4007/",
+      "sha256": "26597d36a5159c7ad9a1a84fb87a24894fe0dc9654fd3ebe3a09c7ef2db1b55a"
+    },
+    {
+      "id": 437,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/4035/",
+      "sha256": "d93d1320a5a12e85c268304df6699df8e8a29c8d30a67ea318d3854df08a86f8"
+    },
+    {
+      "id": 520,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/6032/",
+      "sha256": "51e89ca37a41d3530787961e29a60eea09f3bf44a36cf8973731ac81c08e0a7c"
+    },
+    {
+      "id": 557,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/7025/",
+      "sha256": "c41b5e2e9dbadadb2f76135fddb2a52c1fb6d4d4e17f5170f49c1c9d6955f689"
+    },
+    {
+      "id": 602,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/9010/",
+      "sha256": "cd6d3551361908c02a8e652a2de7ee0a0081c3a41fe2c47a91d84e60aa35e6a2"
+    },
+    {
+      "id": 611,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/9027/",
+      "sha256": "3b5eff9a8cc43ea6a1b466824a3258a84cd3e4a3e109ec1303c73d8b29a1c913"
+    },
+    {
+      "id": 722,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/13022/",
+      "sha256": "79820d85ce6193f78ed46d99bbaf9dffcb3bfc5ec24f46601192f970cd9fe603"
+    },
+    {
+      "id": 723,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/13026/",
+      "sha256": "11515af8e0aec33536e9701b8486a322d5aeee90491e548bc2fb22afdc5bd454"
+    },
+    {
+      "id": 732,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/14002/",
+      "sha256": "87acd22cbc6f121327ca3953918e771cdcc26efa535b33afbf26eecc851d286d"
+    },
+    {
+      "id": 734,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/14007/",
+      "sha256": "6e2af19be42d5427a157a83153c6369e1f13a07053033760dae3eea75f36b032"
+    },
+    {
+      "id": 736,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/14012/",
+      "sha256": "a6564f8f1b5dcf56480e2e8c5f6d0c3d57740b4f8290a3b1395602fc1b4c918b"
+    },
+    {
+      "id": 6458,
+      "url": "https://scholarly.romanletters.org/letters/julian_emperor/55/",
+      "sha256": "5bda8fbb9074b9e3469bb29eb8a94dd983feffe808fced2326abc2a5e661a2cc"
+    },
+    {
+      "id": 13900,
+      "url": "https://scholarly.romanletters.org/letters/fronto/fronto.ad.amicos.ii.3/",
+      "sha256": "fa71d816a3d331a17b87629782c2a6596b87d01aa7f1bc95fda30787a0fd5160"
+    }
+  ],
+  "browser": {
+    "id": 13900,
+    "host": "romanletters.org",
+    "modes": [
+      "general",
+      "scholarly"
+    ],
+    "ai_label": true,
+    "project_english_hidden_in_scholarly_mode": true
+  }
+}
