@@ -12,6 +12,7 @@
 
 interface LetterTextProps {
   text: string;
+  markSymmachusIX27?: boolean;
 }
 
 /* Lines that look like metadata headers at the very top of a letter */
@@ -71,7 +72,7 @@ function parseLetterText(raw: string): { headerLines: string[]; body: string } {
  * Convert body text into HTML paragraphs.
  * Double newlines become paragraph breaks; single newlines become <br>.
  */
-function bodyToHtml(body: string): string {
+function bodyToHtml(body: string, markSymmachusIX27: boolean): string {
   // Split on double newlines (with optional whitespace between)
   const paragraphs = body.split(/\n\s*\n/).filter((p) => p.trim());
 
@@ -82,7 +83,9 @@ function bodyToHtml(body: string): string {
       const withBreaks = escaped.replace(/\n/g, '<br>');
       // Style inline annotations
       const styled = styleInlineAnnotations(withBreaks);
-      return `<p>${styled}</p>`;
+      const anchor = markSymmachusIX27 && para.trim().startsWith('Silentium circa te meum nullo iure culpabis')
+        ? ' id="symmachus-ix-27"' : '';
+      return `<p${anchor}>${styled}</p>`;
     })
     .join('\n');
 }
@@ -103,9 +106,9 @@ function headerToHtml(headerLines: string[]): string {
   return `<div class="letter-header-block">${rows.join('\n')}</div>`;
 }
 
-export function LetterText({ text }: LetterTextProps) {
+export function LetterText({ text, markSymmachusIX27 = false }: LetterTextProps) {
   const { headerLines, body } = parseLetterText(text);
-  const html = headerToHtml(headerLines) + bodyToHtml(body);
+  const html = headerToHtml(headerLines) + bodyToHtml(body, markSymmachusIX27);
 
   return (
     <div

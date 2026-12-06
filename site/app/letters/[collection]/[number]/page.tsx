@@ -86,6 +86,25 @@ export default async function LetterPage({ params }: Props) {
   if (!letter) notFound();
 
   const collection = getCollectionBySlug(collectionSlug);
+  if (letter.id === 5438 && letter.source_url === '/letters/symmachus/9014/#symmachus-ix-27') {
+    return (
+      <article className="max-w-4xl mx-auto px-4 sm:px-6 py-8" data-pagefind-body>
+        <h1 className="text-3xl" data-pagefind-meta="title">Symmachus IX.27 to Alexander</h1>
+        <p className="mt-4">
+          <a className="text-theme-accent underline" href={letter.source_url}>Read IX.27 in the original text on L5425.</a>
+          {' '}Seeck marks a gap after <i>qui ob rem</i> on p. 243. The catalogue transcription runs across it.
+        </p>
+        <h2 className="mt-8 text-xl">Letters formerly printed together on this page</h2>
+        <ul className="mt-3 leading-relaxed">
+          <li><a href="/letters/symmachus/9026/">IX.67 · end of L5437</a></li>
+          {Array.from({ length: 19 }, (_, i) => i + 68).map(n => (
+            <li key={n}><a href={`/letters/symmachus/${9000 + n}/`}>IX.{n}</a></li>
+          ))}
+          <li><a href="/letters/symmachus/9028/">IX.87 · beginning of L5439</a></li>
+        </ul>
+      </article>
+    );
+  }
   const adjacent = getAdjacentLetters(collectionSlug, letter.id);
   const related = getRelatedLetters(
     letter.id,
@@ -252,6 +271,7 @@ export default async function LetterPage({ params }: Props) {
       <section>
         <TextProvenance letter={letter} collection={collection} englishWitness={englishWitness} />
         <VersionTabs
+          markSymmachusIX27={letter.id === 5425}
           modernEnglish={letter.modern_english}
           english={letter.english_text}
           latin={letter.latin_text}

@@ -16,6 +16,7 @@ interface VersionTabsProps {
   translationUrl?: string | null;
   englishWitness?: EnglishWitnessKind;
   sourceUrl?: string | null;
+  markSymmachusIX27?: boolean;
 }
 
 const SOURCE_LABELS: Record<string, string> = {
@@ -37,14 +38,16 @@ const SOURCE_LABELS: Record<string, string> = {
 function OriginalTextBlock({
   latin,
   sourceUrl,
+  markSymmachusIX27,
 }: {
   latin: string | null;
   sourceUrl?: string | null;
+  markSymmachusIX27?: boolean;
 }) {
   if (latin) {
     return (
       <div className="mt-4 italic" style={{ fontFamily: 'var(--font-serif)' }}>
-        <LetterText text={latin} />
+        <LetterText text={latin} markSymmachusIX27={markSymmachusIX27} />
       </div>
     );
   }
@@ -81,6 +84,7 @@ export function VersionTabs({
   translationUrl,
   englishWitness,
   sourceUrl,
+  markSymmachusIX27,
 }: VersionTabsProps) {
   const { scholarlyMode } = useScholarlyMode();
   const [mounted, setMounted] = useState(false);
@@ -149,7 +153,7 @@ export function VersionTabs({
           >
             Latin / Greek Original
           </h2>
-          <OriginalTextBlock latin={latin} sourceUrl={sourceUrl} />
+          <OriginalTextBlock latin={latin} sourceUrl={sourceUrl} markSymmachusIX27={markSymmachusIX27} />
         </section>
       )}
 
@@ -239,7 +243,7 @@ export function VersionTabs({
             </svg>
             Latin / Greek Original
           </summary>
-          <OriginalTextBlock latin={latin} sourceUrl={sourceUrl} />
+          <OriginalTextBlock latin={latin} sourceUrl={sourceUrl} markSymmachusIX27={markSymmachusIX27} />
         </details>
       )}
     </div>

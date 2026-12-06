@@ -82,6 +82,9 @@ export function getLetterHref(letter: LetterRouteFields): string {
 
 export function getLetterDisplayNumber(letter: LetterRouteFields): string {
   const routeSegment = getLetterRouteSegment(letter);
+  if (letter.collection === 'symmachus' && letter.book === 9 && letter.letter_number >= 9068 && letter.letter_number <= 9086) {
+    return `IX.${letter.letter_number - 9000}`;
+  }
   if (routeSegment.startsWith("capo")) return "Capo " + routeSegment.slice(4);
   if (routeSegment.startsWith("zambicari-2-")) return "Zambicari II." + routeSegment.slice('zambicari-2-'.length);
   if (letter.book != null && routeSegment !== String(letter.letter_number)) {
