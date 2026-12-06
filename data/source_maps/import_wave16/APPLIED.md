@@ -39,3 +39,7 @@ For database rollback, pass `--rollback` to the apply command on a release copy.
 ## Validation
 
 Before applying the database changes, all 56 reader URLs on both domains matched wave 15. The scholarly validator returned zero errors, 4,390 warnings and 14 previously reviewed false positives before and after. SQLite integrity and foreign keys passed. Step 5 found 673 known queue exceptions, zero untracked, zero headers, zero very short translations and zero duplicate English groups of more than two.
+
+## Publication
+
+Content commit `00057e14f1ad90bcfd0b92ebfb1a1f03af90e914` passed the Node 22.23.5 production build. The export retained all 18,140 directory indexes. Each independent backup matched wave 15’s 32,390-file manifest. After rsync, all 32,390 files in each document root matched the verified export. All 112 HTTPS checks returned the expected reader bytes, including the complete Basil 14 text on each domain. See `deployment.json` for URLs, response digests and backup locations.

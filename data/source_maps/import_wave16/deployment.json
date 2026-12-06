@@ -1,0 +1,1406 @@
+{
+  "content_commit": "00057e14f1ad90bcfd0b92ebfb1a1f03af90e914",
+  "previous_receipt": "5425ed338b0f0f11ef6d80a80a044115012ac249",
+  "verified_utc": "2026-12-06T09:15:25.381465+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32390,
+    "bytes": 1377166839,
+    "sha256": "e83b511f48535d059ca70a6a96197cf243f72ad2ec985c2eccc6d45ce1e6a1a0"
+  },
+  "prior_manifest": {
+    "files": 32390,
+    "bytes": 1377128740,
+    "sha256": "a00c9a29f722a1221de8efb36ddb4d62681acf4717713e9bd0383e281e8a1963"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave16-a464948",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave16-a464948"
+  },
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4390,
+      "REVIEWED FALSE POSITIVES": 14
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4390,
+      "REVIEWED FALSE POSITIVES": 14
+    }
+  },
+  "rerun_verdicts": {
+    "fix": 10,
+    "reject": 135,
+    "pass": 61
+  },
+  "held": {},
+  "collections": {
+    "augustine_hippo": {
+      "rows": 13,
+      "edits": 16
+    },
+    "gregory_great": {
+      "rows": 3,
+      "edits": 4
+    },
+    "basil_caesarea": {
+      "rows": 17,
+      "edits": 21
+    },
+    "cassiodorus": {
+      "rows": 23,
+      "edits": 30
+    }
+  },
+  "before_summary": "before: 56 imported readers and 0 exclusions verified; 18140 routes; 673 queued exceptions, zero untracked.",
+  "after_summary": "after: 56 imported readers and 0 exclusions verified; 18140 routes; 673 queued exceptions, zero untracked.",
+  "before_live": [
+    {
+      "id": 3,
+      "url": "https://romanletters.org/letters/augustine_hippo/3/",
+      "status": 200,
+      "sha256": "3ce749a2c9b1234a29bf2721ba9b69f4be6eaf140138ab96c3cabc518837deff"
+    },
+    {
+      "id": 7,
+      "url": "https://romanletters.org/letters/augustine_hippo/7/",
+      "status": 200,
+      "sha256": "7862ea56e7ba1aeb6fc2529454b5ddd4e09aed7210cffb38864d62fee7ff9ba5"
+    },
+    {
+      "id": 9,
+      "url": "https://romanletters.org/letters/augustine_hippo/9/",
+      "status": 200,
+      "sha256": "e41444961dd5cf652c88962907667a8c96721d530f39de0ae7e04bf39111e647"
+    },
+    {
+      "id": 13,
+      "url": "https://romanletters.org/letters/augustine_hippo/14/",
+      "status": 200,
+      "sha256": "3f1e52c2eae5db0ae7ad94d4fb5015339e16d7bb74caefebdbadc37a0dbd886d"
+    },
+    {
+      "id": 20,
+      "url": "https://romanletters.org/letters/augustine_hippo/21/",
+      "status": 200,
+      "sha256": "ee7c5887f08daaa8237f3365bb3baf974f8bc3e59d813b4d21a1d8bccf3b379a"
+    },
+    {
+      "id": 45,
+      "url": "https://romanletters.org/letters/augustine_hippo/50/",
+      "status": 200,
+      "sha256": "3415c6870ef46fc81c9d51a99dfc4dfe8dfd8613cb03dc346b476637621e3139"
+    },
+    {
+      "id": 50,
+      "url": "https://romanletters.org/letters/augustine_hippo/58/",
+      "status": 200,
+      "sha256": "ceb5373d3ce8074ae5400ac127c28d6d8afc6836cd0eeb4de5813a85f7242fba"
+    },
+    {
+      "id": 53,
+      "url": "https://romanletters.org/letters/augustine_hippo/61/",
+      "status": 200,
+      "sha256": "1a2671b5fc5ba88febf4fd198c60b65b8b917e0006cd7a09ab8824a370e0be68"
+    },
+    {
+      "id": 55,
+      "url": "https://romanletters.org/letters/augustine_hippo/63/",
+      "status": 200,
+      "sha256": "e84b665572ad818f1ce3c1b4d907f048594452d4c2418a1f3ea125259ecf5b9c"
+    },
+    {
+      "id": 99,
+      "url": "https://romanletters.org/letters/augustine_hippo/122/",
+      "status": 200,
+      "sha256": "6a4353b4b484947edc50cb69489768be18753c7dddab04caff52049ff0120fa0"
+    },
+    {
+      "id": 114,
+      "url": "https://romanletters.org/letters/augustine_hippo/144/",
+      "status": 200,
+      "sha256": "698fd175388024b9a9ac99557b1ad9f6ff0c6da69ca7c4949b989d602d84e005"
+    },
+    {
+      "id": 117,
+      "url": "https://romanletters.org/letters/augustine_hippo/148/",
+      "status": 200,
+      "sha256": "c7ea6089f840791c1a58a6072b59e5b5b6054a418818c50ff00364eb90e6214d"
+    },
+    {
+      "id": 122,
+      "url": "https://romanletters.org/letters/augustine_hippo/163/",
+      "status": 200,
+      "sha256": "f359bfb9b89825d90a20f40cddd2970f13af822d152aafc77817527863101b2b"
+    },
+    {
+      "id": 425,
+      "url": "https://romanletters.org/letters/gregory_great/4021/",
+      "status": 200,
+      "sha256": "80d55601c54f2522dcc58fda588047bb1cb1744b540bbb7bb6c45aac842b678a"
+    },
+    {
+      "id": 428,
+      "url": "https://romanletters.org/letters/gregory_great/4025/",
+      "status": 200,
+      "sha256": "416c47f3c365701ac7ec5b05fde461cd3e400eeccef127e372180e7bb59bddc8"
+    },
+    {
+      "id": 583,
+      "url": "https://romanletters.org/letters/gregory_great/8020/",
+      "status": 200,
+      "sha256": "77f48efe1e8fe3499ae32b58ebc35c6ea034ed8c57269779400c7b7c45a7ad99"
+    },
+    {
+      "id": 814,
+      "url": "https://romanletters.org/letters/basil_caesarea/2/",
+      "status": 200,
+      "sha256": "e2b0c330a70ae5f9645b885cb3bd2983479a2b666073e0b434f31a910803c31f"
+    },
+    {
+      "id": 817,
+      "url": "https://romanletters.org/letters/basil_caesarea/5/",
+      "status": 200,
+      "sha256": "145deef288eb35684381b61bf6458302646cafe69f94cd71e04c41b68828ce19"
+    },
+    {
+      "id": 818,
+      "url": "https://romanletters.org/letters/basil_caesarea/6/",
+      "status": 200,
+      "sha256": "5ec3ec5c96ac4b58ab2accee727aae31ff8772164895ffa10806df636bdbb540"
+    },
+    {
+      "id": 821,
+      "url": "https://romanletters.org/letters/basil_caesarea/9/",
+      "status": 200,
+      "sha256": "386a5217ffeac7137ade4e7de46279c3363a285961823a624f16db7dfed8c758"
+    },
+    {
+      "id": 826,
+      "url": "https://romanletters.org/letters/basil_caesarea/14/",
+      "status": 200,
+      "sha256": "448df99096722faac3ba0d5625f9732f82625e3f584bfd754737f0be983c99a1"
+    },
+    {
+      "id": 836,
+      "url": "https://romanletters.org/letters/basil_caesarea/24/",
+      "status": 200,
+      "sha256": "c76d14ec4a4b85ccc2a31dc37685be4e16b4bdd149a0c8f14edfd7d3b3d32ae3"
+    },
+    {
+      "id": 837,
+      "url": "https://romanletters.org/letters/basil_caesarea/25/",
+      "status": 200,
+      "sha256": "4f2c5ebc1a6f334d882e156d63caf7a817a0b8551a12216352e68dc6c87a929b"
+    },
+    {
+      "id": 849,
+      "url": "https://romanletters.org/letters/basil_caesarea/37/",
+      "status": 200,
+      "sha256": "7c4273e2b8ede961232e2c8379c33df69cae825dee2bf11adf23863282ba2283"
+    },
+    {
+      "id": 867,
+      "url": "https://romanletters.org/letters/basil_caesarea/55/",
+      "status": 200,
+      "sha256": "5afcd85c04a47ca20eb8aaa415005075c765d30e4773756c0ba6bfd5a7cd344e"
+    },
+    {
+      "id": 878,
+      "url": "https://romanletters.org/letters/basil_caesarea/66/",
+      "status": 200,
+      "sha256": "0761c69f9907c4bccd24068f21e197b44630d11bbe7851b2719ea0de02e1242e"
+    },
+    {
+      "id": 894,
+      "url": "https://romanletters.org/letters/basil_caesarea/82/",
+      "status": 200,
+      "sha256": "e66bd76714c74b336c73e09c08e4b3290536d1c230fc8ec27c8c5027c8ecbc73"
+    },
+    {
+      "id": 901,
+      "url": "https://romanletters.org/letters/basil_caesarea/89/",
+      "status": 200,
+      "sha256": "81f5aaa39f9351e8cb40d10eca0d7260e33b3bece452d9d418a616ff27a598e8"
+    },
+    {
+      "id": 902,
+      "url": "https://romanletters.org/letters/basil_caesarea/90/",
+      "status": 200,
+      "sha256": "8a56d08a79c63336e8de095b1e39230ec02c987115f7bd1e0c9f2c8e02d73a3a"
+    },
+    {
+      "id": 913,
+      "url": "https://romanletters.org/letters/basil_caesarea/101/",
+      "status": 200,
+      "sha256": "61191fcfed8d7855c91d0da21db80649a96227eae5d7e0cf03c8917e7fa0c6c2"
+    },
+    {
+      "id": 914,
+      "url": "https://romanletters.org/letters/basil_caesarea/102/",
+      "status": 200,
+      "sha256": "ff4238679551dd76d9ae74348a59913f90070b63d25601ef5ad6672a4db5d3e3"
+    },
+    {
+      "id": 920,
+      "url": "https://romanletters.org/letters/basil_caesarea/108/",
+      "status": 200,
+      "sha256": "60c628084c4ef45ee7ff43b87f4eb3aaa9c2694ce4d6b9d39f6c34af59afb732"
+    },
+    {
+      "id": 926,
+      "url": "https://romanletters.org/letters/basil_caesarea/114/",
+      "status": 200,
+      "sha256": "bfe056e827fb6c2e2fffc8f86d1ca4db4e536aac006a9b569181d8980d1306a1"
+    },
+    {
+      "id": 2557,
+      "url": "https://romanletters.org/letters/cassiodorus/1018/",
+      "status": 200,
+      "sha256": "58aedd8f70d2fc43b2d49774be5af7912a8e393d1ae8bde6322400f4d1697a96"
+    },
+    {
+      "id": 2560,
+      "url": "https://romanletters.org/letters/cassiodorus/1021/",
+      "status": 200,
+      "sha256": "0feb53785087def8f7d00b197c85843fc17f79005004b8ad3d57ab678bdad149"
+    },
+    {
+      "id": 2561,
+      "url": "https://romanletters.org/letters/cassiodorus/1022/",
+      "status": 200,
+      "sha256": "13826e67d491251f374e1f274ba214b76b8f0350e712133f45742eb53ee841c7"
+    },
+    {
+      "id": 2565,
+      "url": "https://romanletters.org/letters/cassiodorus/1026/",
+      "status": 200,
+      "sha256": "6e18423ac22530bbe1454699cd9e9e36905bb86c99999a18dea9bcbc238e450d"
+    },
+    {
+      "id": 2568,
+      "url": "https://romanletters.org/letters/cassiodorus/1029/",
+      "status": 200,
+      "sha256": "aa5c131d2e11c7d6284ff5eeb8ba4838aee3c88483373cf94bcee3d736838782"
+    },
+    {
+      "id": 2576,
+      "url": "https://romanletters.org/letters/cassiodorus/1037/",
+      "status": 200,
+      "sha256": "b38c79dcfc74a1e76f00b6d161754ec5da97421bc73687f86cf9f3f1d8c70a8c"
+    },
+    {
+      "id": 2580,
+      "url": "https://romanletters.org/letters/cassiodorus/1041/",
+      "status": 200,
+      "sha256": "b5f95ab2752548f62b22be1670f3ce623011f178b2f159119bbf0c7ca751ad0b"
+    },
+    {
+      "id": 2589,
+      "url": "https://romanletters.org/letters/cassiodorus/2004/",
+      "status": 200,
+      "sha256": "0e7bee783ac7904a73f036688c7e4ef47a6ff3884dd82176ab8cd8407461bdce"
+    },
+    {
+      "id": 2592,
+      "url": "https://romanletters.org/letters/cassiodorus/2007/",
+      "status": 200,
+      "sha256": "ddadbf05baa8ac9031eb631d97eb423bfcd48348687c838e2f7e006a4fe994e7"
+    },
+    {
+      "id": 2597,
+      "url": "https://romanletters.org/letters/cassiodorus/2012/",
+      "status": 200,
+      "sha256": "84c7bee22c8381e64f2a60cbeb62f84c255b01c409f991cd100afe071b60e706"
+    },
+    {
+      "id": 2599,
+      "url": "https://romanletters.org/letters/cassiodorus/2014/",
+      "status": 200,
+      "sha256": "6d9e398ee6eea44f09854c319953b9024f3c1724a638432a2b465a33fa46d599"
+    },
+    {
+      "id": 2600,
+      "url": "https://romanletters.org/letters/cassiodorus/2015/",
+      "status": 200,
+      "sha256": "59891686579ec165ef31a8f4cf8ca7bd8ab7427f68c87308d1e3d32e958f2409"
+    },
+    {
+      "id": 2617,
+      "url": "https://romanletters.org/letters/cassiodorus/2033/",
+      "status": 200,
+      "sha256": "4ca3cc5c3b6cb44c979662f2dc0e61bf13b3f15dcbf24d7a5e853271b76ff54b"
+    },
+    {
+      "id": 2622,
+      "url": "https://romanletters.org/letters/cassiodorus/2039/",
+      "status": 200,
+      "sha256": "beade98a63cfa1ddc89aa5c9ca5ec3b96d316db1dd32588745324bf2d14f077c"
+    },
+    {
+      "id": 2627,
+      "url": "https://romanletters.org/letters/cassiodorus/3003/",
+      "status": 200,
+      "sha256": "9d547f0f07ebd5c8cb6d93cb2b553dddc9b623c1369e14c9192d6dbcc0058d52"
+    },
+    {
+      "id": 2644,
+      "url": "https://romanletters.org/letters/cassiodorus/3020/",
+      "status": 200,
+      "sha256": "13c8cbbda07182809aae17dc422cd66d556af7d209e78162890f785b94c4c174"
+    },
+    {
+      "id": 2660,
+      "url": "https://romanletters.org/letters/cassiodorus/3036/",
+      "status": 200,
+      "sha256": "c960e6ff74aafba7deccd23903e859f61fe2b18363df85828864b5c79caf429f"
+    },
+    {
+      "id": 2662,
+      "url": "https://romanletters.org/letters/cassiodorus/3038/",
+      "status": 200,
+      "sha256": "e22c896a00a48cd1539fb1d2d21ceb6afe1966bd6cb78eb0e97f13c20cc1bea5"
+    },
+    {
+      "id": 2688,
+      "url": "https://romanletters.org/letters/cassiodorus/4011/",
+      "status": 200,
+      "sha256": "2dee00bae806c10fcf748238d7c3696f7984c0baaacf6486b4848c35ae87cc1c"
+    },
+    {
+      "id": 2689,
+      "url": "https://romanletters.org/letters/cassiodorus/4012/",
+      "status": 200,
+      "sha256": "720d43a5182ed6382d4c8f0519173d7846902aa5ff3dcaaa5bbde7b4df8abdab"
+    },
+    {
+      "id": 2690,
+      "url": "https://romanletters.org/letters/cassiodorus/4013/",
+      "status": 200,
+      "sha256": "1bc2be8c082f2df40ea634d4674624d814e27d7aff9a3641ff71c22d491af776"
+    },
+    {
+      "id": 2692,
+      "url": "https://romanletters.org/letters/cassiodorus/4015/",
+      "status": 200,
+      "sha256": "7536320c14e278258716d247a8c64419ad3a77229d98aa7a2c6b0b1b91eb8cbb"
+    },
+    {
+      "id": 2705,
+      "url": "https://romanletters.org/letters/cassiodorus/4028/",
+      "status": 200,
+      "sha256": "cac02d6af1ecd36969645df22e15eb162ea5e94c4ab8db4c00a1ab1287a12bce"
+    },
+    {
+      "id": 3,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/3/",
+      "status": 200,
+      "sha256": "3ce749a2c9b1234a29bf2721ba9b69f4be6eaf140138ab96c3cabc518837deff"
+    },
+    {
+      "id": 7,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/7/",
+      "status": 200,
+      "sha256": "7862ea56e7ba1aeb6fc2529454b5ddd4e09aed7210cffb38864d62fee7ff9ba5"
+    },
+    {
+      "id": 9,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/9/",
+      "status": 200,
+      "sha256": "e41444961dd5cf652c88962907667a8c96721d530f39de0ae7e04bf39111e647"
+    },
+    {
+      "id": 13,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/14/",
+      "status": 200,
+      "sha256": "3f1e52c2eae5db0ae7ad94d4fb5015339e16d7bb74caefebdbadc37a0dbd886d"
+    },
+    {
+      "id": 20,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/21/",
+      "status": 200,
+      "sha256": "ee7c5887f08daaa8237f3365bb3baf974f8bc3e59d813b4d21a1d8bccf3b379a"
+    },
+    {
+      "id": 45,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/50/",
+      "status": 200,
+      "sha256": "3415c6870ef46fc81c9d51a99dfc4dfe8dfd8613cb03dc346b476637621e3139"
+    },
+    {
+      "id": 50,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/58/",
+      "status": 200,
+      "sha256": "ceb5373d3ce8074ae5400ac127c28d6d8afc6836cd0eeb4de5813a85f7242fba"
+    },
+    {
+      "id": 53,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/61/",
+      "status": 200,
+      "sha256": "1a2671b5fc5ba88febf4fd198c60b65b8b917e0006cd7a09ab8824a370e0be68"
+    },
+    {
+      "id": 55,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/63/",
+      "status": 200,
+      "sha256": "e84b665572ad818f1ce3c1b4d907f048594452d4c2418a1f3ea125259ecf5b9c"
+    },
+    {
+      "id": 99,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/122/",
+      "status": 200,
+      "sha256": "6a4353b4b484947edc50cb69489768be18753c7dddab04caff52049ff0120fa0"
+    },
+    {
+      "id": 114,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/144/",
+      "status": 200,
+      "sha256": "698fd175388024b9a9ac99557b1ad9f6ff0c6da69ca7c4949b989d602d84e005"
+    },
+    {
+      "id": 117,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/148/",
+      "status": 200,
+      "sha256": "c7ea6089f840791c1a58a6072b59e5b5b6054a418818c50ff00364eb90e6214d"
+    },
+    {
+      "id": 122,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/163/",
+      "status": 200,
+      "sha256": "f359bfb9b89825d90a20f40cddd2970f13af822d152aafc77817527863101b2b"
+    },
+    {
+      "id": 425,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/4021/",
+      "status": 200,
+      "sha256": "80d55601c54f2522dcc58fda588047bb1cb1744b540bbb7bb6c45aac842b678a"
+    },
+    {
+      "id": 428,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/4025/",
+      "status": 200,
+      "sha256": "416c47f3c365701ac7ec5b05fde461cd3e400eeccef127e372180e7bb59bddc8"
+    },
+    {
+      "id": 583,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/8020/",
+      "status": 200,
+      "sha256": "77f48efe1e8fe3499ae32b58ebc35c6ea034ed8c57269779400c7b7c45a7ad99"
+    },
+    {
+      "id": 814,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/2/",
+      "status": 200,
+      "sha256": "e2b0c330a70ae5f9645b885cb3bd2983479a2b666073e0b434f31a910803c31f"
+    },
+    {
+      "id": 817,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/5/",
+      "status": 200,
+      "sha256": "145deef288eb35684381b61bf6458302646cafe69f94cd71e04c41b68828ce19"
+    },
+    {
+      "id": 818,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/6/",
+      "status": 200,
+      "sha256": "5ec3ec5c96ac4b58ab2accee727aae31ff8772164895ffa10806df636bdbb540"
+    },
+    {
+      "id": 821,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/9/",
+      "status": 200,
+      "sha256": "386a5217ffeac7137ade4e7de46279c3363a285961823a624f16db7dfed8c758"
+    },
+    {
+      "id": 826,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/14/",
+      "status": 200,
+      "sha256": "448df99096722faac3ba0d5625f9732f82625e3f584bfd754737f0be983c99a1"
+    },
+    {
+      "id": 836,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/24/",
+      "status": 200,
+      "sha256": "c76d14ec4a4b85ccc2a31dc37685be4e16b4bdd149a0c8f14edfd7d3b3d32ae3"
+    },
+    {
+      "id": 837,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/25/",
+      "status": 200,
+      "sha256": "4f2c5ebc1a6f334d882e156d63caf7a817a0b8551a12216352e68dc6c87a929b"
+    },
+    {
+      "id": 849,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/37/",
+      "status": 200,
+      "sha256": "7c4273e2b8ede961232e2c8379c33df69cae825dee2bf11adf23863282ba2283"
+    },
+    {
+      "id": 867,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/55/",
+      "status": 200,
+      "sha256": "5afcd85c04a47ca20eb8aaa415005075c765d30e4773756c0ba6bfd5a7cd344e"
+    },
+    {
+      "id": 878,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/66/",
+      "status": 200,
+      "sha256": "0761c69f9907c4bccd24068f21e197b44630d11bbe7851b2719ea0de02e1242e"
+    },
+    {
+      "id": 894,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/82/",
+      "status": 200,
+      "sha256": "e66bd76714c74b336c73e09c08e4b3290536d1c230fc8ec27c8c5027c8ecbc73"
+    },
+    {
+      "id": 901,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/89/",
+      "status": 200,
+      "sha256": "81f5aaa39f9351e8cb40d10eca0d7260e33b3bece452d9d418a616ff27a598e8"
+    },
+    {
+      "id": 902,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/90/",
+      "status": 200,
+      "sha256": "8a56d08a79c63336e8de095b1e39230ec02c987115f7bd1e0c9f2c8e02d73a3a"
+    },
+    {
+      "id": 913,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/101/",
+      "status": 200,
+      "sha256": "61191fcfed8d7855c91d0da21db80649a96227eae5d7e0cf03c8917e7fa0c6c2"
+    },
+    {
+      "id": 914,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/102/",
+      "status": 200,
+      "sha256": "ff4238679551dd76d9ae74348a59913f90070b63d25601ef5ad6672a4db5d3e3"
+    },
+    {
+      "id": 920,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/108/",
+      "status": 200,
+      "sha256": "60c628084c4ef45ee7ff43b87f4eb3aaa9c2694ce4d6b9d39f6c34af59afb732"
+    },
+    {
+      "id": 926,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/114/",
+      "status": 200,
+      "sha256": "bfe056e827fb6c2e2fffc8f86d1ca4db4e536aac006a9b569181d8980d1306a1"
+    },
+    {
+      "id": 2557,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1018/",
+      "status": 200,
+      "sha256": "58aedd8f70d2fc43b2d49774be5af7912a8e393d1ae8bde6322400f4d1697a96"
+    },
+    {
+      "id": 2560,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1021/",
+      "status": 200,
+      "sha256": "0feb53785087def8f7d00b197c85843fc17f79005004b8ad3d57ab678bdad149"
+    },
+    {
+      "id": 2561,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1022/",
+      "status": 200,
+      "sha256": "13826e67d491251f374e1f274ba214b76b8f0350e712133f45742eb53ee841c7"
+    },
+    {
+      "id": 2565,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1026/",
+      "status": 200,
+      "sha256": "6e18423ac22530bbe1454699cd9e9e36905bb86c99999a18dea9bcbc238e450d"
+    },
+    {
+      "id": 2568,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1029/",
+      "status": 200,
+      "sha256": "aa5c131d2e11c7d6284ff5eeb8ba4838aee3c88483373cf94bcee3d736838782"
+    },
+    {
+      "id": 2576,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1037/",
+      "status": 200,
+      "sha256": "b38c79dcfc74a1e76f00b6d161754ec5da97421bc73687f86cf9f3f1d8c70a8c"
+    },
+    {
+      "id": 2580,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1041/",
+      "status": 200,
+      "sha256": "b5f95ab2752548f62b22be1670f3ce623011f178b2f159119bbf0c7ca751ad0b"
+    },
+    {
+      "id": 2589,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2004/",
+      "status": 200,
+      "sha256": "0e7bee783ac7904a73f036688c7e4ef47a6ff3884dd82176ab8cd8407461bdce"
+    },
+    {
+      "id": 2592,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2007/",
+      "status": 200,
+      "sha256": "ddadbf05baa8ac9031eb631d97eb423bfcd48348687c838e2f7e006a4fe994e7"
+    },
+    {
+      "id": 2597,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2012/",
+      "status": 200,
+      "sha256": "84c7bee22c8381e64f2a60cbeb62f84c255b01c409f991cd100afe071b60e706"
+    },
+    {
+      "id": 2599,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2014/",
+      "status": 200,
+      "sha256": "6d9e398ee6eea44f09854c319953b9024f3c1724a638432a2b465a33fa46d599"
+    },
+    {
+      "id": 2600,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2015/",
+      "status": 200,
+      "sha256": "59891686579ec165ef31a8f4cf8ca7bd8ab7427f68c87308d1e3d32e958f2409"
+    },
+    {
+      "id": 2617,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2033/",
+      "status": 200,
+      "sha256": "4ca3cc5c3b6cb44c979662f2dc0e61bf13b3f15dcbf24d7a5e853271b76ff54b"
+    },
+    {
+      "id": 2622,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2039/",
+      "status": 200,
+      "sha256": "beade98a63cfa1ddc89aa5c9ca5ec3b96d316db1dd32588745324bf2d14f077c"
+    },
+    {
+      "id": 2627,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/3003/",
+      "status": 200,
+      "sha256": "9d547f0f07ebd5c8cb6d93cb2b553dddc9b623c1369e14c9192d6dbcc0058d52"
+    },
+    {
+      "id": 2644,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/3020/",
+      "status": 200,
+      "sha256": "13c8cbbda07182809aae17dc422cd66d556af7d209e78162890f785b94c4c174"
+    },
+    {
+      "id": 2660,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/3036/",
+      "status": 200,
+      "sha256": "c960e6ff74aafba7deccd23903e859f61fe2b18363df85828864b5c79caf429f"
+    },
+    {
+      "id": 2662,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/3038/",
+      "status": 200,
+      "sha256": "e22c896a00a48cd1539fb1d2d21ceb6afe1966bd6cb78eb0e97f13c20cc1bea5"
+    },
+    {
+      "id": 2688,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4011/",
+      "status": 200,
+      "sha256": "2dee00bae806c10fcf748238d7c3696f7984c0baaacf6486b4848c35ae87cc1c"
+    },
+    {
+      "id": 2689,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4012/",
+      "status": 200,
+      "sha256": "720d43a5182ed6382d4c8f0519173d7846902aa5ff3dcaaa5bbde7b4df8abdab"
+    },
+    {
+      "id": 2690,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4013/",
+      "status": 200,
+      "sha256": "1bc2be8c082f2df40ea634d4674624d814e27d7aff9a3641ff71c22d491af776"
+    },
+    {
+      "id": 2692,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4015/",
+      "status": 200,
+      "sha256": "7536320c14e278258716d247a8c64419ad3a77229d98aa7a2c6b0b1b91eb8cbb"
+    },
+    {
+      "id": 2705,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4028/",
+      "status": 200,
+      "sha256": "cac02d6af1ecd36969645df22e15eb162ea5e94c4ab8db4c00a1ab1287a12bce"
+    }
+  ],
+  "after_live": [
+    {
+      "id": 3,
+      "url": "https://romanletters.org/letters/augustine_hippo/3/",
+      "status": 200,
+      "sha256": "32453d68294dad4948878387a38d099dbe77dedda06d730e890e3f1b7c00890a"
+    },
+    {
+      "id": 7,
+      "url": "https://romanletters.org/letters/augustine_hippo/7/",
+      "status": 200,
+      "sha256": "d7f01abad479874a8db799e5231a05c6744b392f6aeaa6b120bde8c74e1ade3a"
+    },
+    {
+      "id": 9,
+      "url": "https://romanletters.org/letters/augustine_hippo/9/",
+      "status": 200,
+      "sha256": "5918461c1ef62d8e3c8fa54f99957d44dfdd70b298a509b64ac28e9c74161cc0"
+    },
+    {
+      "id": 13,
+      "url": "https://romanletters.org/letters/augustine_hippo/14/",
+      "status": 200,
+      "sha256": "43efe6340fe069ae663e38332e4a319a20c15613398855273c7cc95c225d0357"
+    },
+    {
+      "id": 20,
+      "url": "https://romanletters.org/letters/augustine_hippo/21/",
+      "status": 200,
+      "sha256": "40127f561cbe5876be13bd44881e5cb8d1003709005b3c0205508b6472b07ccd"
+    },
+    {
+      "id": 45,
+      "url": "https://romanletters.org/letters/augustine_hippo/50/",
+      "status": 200,
+      "sha256": "972d8bf3399a036d254995baf2901af0f9c5cd1b852a63691ed34019c725fec8"
+    },
+    {
+      "id": 50,
+      "url": "https://romanletters.org/letters/augustine_hippo/58/",
+      "status": 200,
+      "sha256": "fc8950acbf68e7c6ce56435e0c3c8963d79a2a128931632f1fa6a418d3aff727"
+    },
+    {
+      "id": 53,
+      "url": "https://romanletters.org/letters/augustine_hippo/61/",
+      "status": 200,
+      "sha256": "496f2ff22f1a72ab813687799663131c40cfc015e966ac2c841f50c141d4d242"
+    },
+    {
+      "id": 55,
+      "url": "https://romanletters.org/letters/augustine_hippo/63/",
+      "status": 200,
+      "sha256": "874901e638e915c6081232032e2caba0b86793dec798b6fb4a0f95485fb3eb54"
+    },
+    {
+      "id": 99,
+      "url": "https://romanletters.org/letters/augustine_hippo/122/",
+      "status": 200,
+      "sha256": "0761e37e0cffcc5f8dfaf281c6048eacdbc25e9f7c2bec661385bf6f307675ff"
+    },
+    {
+      "id": 114,
+      "url": "https://romanletters.org/letters/augustine_hippo/144/",
+      "status": 200,
+      "sha256": "717533f1a54c64861341059154bca5070e4f5bc2c5e13dcbd89f0365c64d95b7"
+    },
+    {
+      "id": 117,
+      "url": "https://romanletters.org/letters/augustine_hippo/148/",
+      "status": 200,
+      "sha256": "60547b2da2d58d40048bbd8d78830a8686a028876d5cc677ce0d72465040325d"
+    },
+    {
+      "id": 122,
+      "url": "https://romanletters.org/letters/augustine_hippo/163/",
+      "status": 200,
+      "sha256": "68c3f8fe7df998208ac42053656c26018cf7e6471d5c25c7a0d7dadd2941d6d6"
+    },
+    {
+      "id": 425,
+      "url": "https://romanletters.org/letters/gregory_great/4021/",
+      "status": 200,
+      "sha256": "776562834f3c19945d2653fd221626b8cfa0e96fccf4a22751483859a51ed24c"
+    },
+    {
+      "id": 428,
+      "url": "https://romanletters.org/letters/gregory_great/4025/",
+      "status": 200,
+      "sha256": "a88f13ed43a4036a39430d7e8ca76302736861e9be5ba7580933e9da8ce707f1"
+    },
+    {
+      "id": 583,
+      "url": "https://romanletters.org/letters/gregory_great/8020/",
+      "status": 200,
+      "sha256": "a73dbd2ddc767ca7a9680f05a2d4eb9c301d8de7e43b536a271d6a36c078b221"
+    },
+    {
+      "id": 814,
+      "url": "https://romanletters.org/letters/basil_caesarea/2/",
+      "status": 200,
+      "sha256": "7f933724f2ea0c4fb7afc7148ca0b6f8bd4edc322f3617edba387fa62dd62062"
+    },
+    {
+      "id": 817,
+      "url": "https://romanletters.org/letters/basil_caesarea/5/",
+      "status": 200,
+      "sha256": "ee8fe07baec8aeb6ac3b09feca0a45057c5cf1f221669dc00fa269862854d072"
+    },
+    {
+      "id": 818,
+      "url": "https://romanletters.org/letters/basil_caesarea/6/",
+      "status": 200,
+      "sha256": "79908cc9666c6c7ae3ebac7e4d7770b6fdce32c8f8b1c9543e3f756b632f94fd"
+    },
+    {
+      "id": 821,
+      "url": "https://romanletters.org/letters/basil_caesarea/9/",
+      "status": 200,
+      "sha256": "4384e4064c3a87e12b3d894380590e1809a2f4fca6ec38409b9f572e696f769f"
+    },
+    {
+      "id": 826,
+      "url": "https://romanletters.org/letters/basil_caesarea/14/",
+      "status": 200,
+      "sha256": "bde90f0e2102dd02498cbd387de8d8fce39c97b65c57be45bb75db7f1ad67c08"
+    },
+    {
+      "id": 836,
+      "url": "https://romanletters.org/letters/basil_caesarea/24/",
+      "status": 200,
+      "sha256": "6b7e4e9c388e6497db4c93edae5f29a30248f6621fd292019ac260673914ea04"
+    },
+    {
+      "id": 837,
+      "url": "https://romanletters.org/letters/basil_caesarea/25/",
+      "status": 200,
+      "sha256": "afd52ddf0d11cb296d30facc73a27fb82a523480e9e42b50afd9b7f2d1369928"
+    },
+    {
+      "id": 849,
+      "url": "https://romanletters.org/letters/basil_caesarea/37/",
+      "status": 200,
+      "sha256": "c3a2661e61a5dfa61189751fcbfeba7cacc0ca81915a55b58103b8c84cd47078"
+    },
+    {
+      "id": 867,
+      "url": "https://romanletters.org/letters/basil_caesarea/55/",
+      "status": 200,
+      "sha256": "51126b158204bf6827979dd6ab4b0677f9015761fa62a9c433d528601295a9b8"
+    },
+    {
+      "id": 878,
+      "url": "https://romanletters.org/letters/basil_caesarea/66/",
+      "status": 200,
+      "sha256": "e22e2a11eef7a9ef91c3c1a0310b872eed0535e53ad55a1386326c175d3e289e"
+    },
+    {
+      "id": 894,
+      "url": "https://romanletters.org/letters/basil_caesarea/82/",
+      "status": 200,
+      "sha256": "1e987d1d5a05d1bb875584ae845ed0a476e8f015a1732b6a3d8789eb64159010"
+    },
+    {
+      "id": 901,
+      "url": "https://romanletters.org/letters/basil_caesarea/89/",
+      "status": 200,
+      "sha256": "081e3fdbae5fd78bb4a3dabb7e5804723c39191af15a5f950e529edcf23f0471"
+    },
+    {
+      "id": 902,
+      "url": "https://romanletters.org/letters/basil_caesarea/90/",
+      "status": 200,
+      "sha256": "e680c8d3d5c2c9732a49b3bd8b98a7d06456f5df6df19a19624d5c9f8fb785c3"
+    },
+    {
+      "id": 913,
+      "url": "https://romanletters.org/letters/basil_caesarea/101/",
+      "status": 200,
+      "sha256": "865e240d9879a0b20246728a48db8b82e55560a4c3404c63c849ad9f2fe89b88"
+    },
+    {
+      "id": 914,
+      "url": "https://romanletters.org/letters/basil_caesarea/102/",
+      "status": 200,
+      "sha256": "a401ae37c21605531ed48caeba4ef9dbc720f406a6cb106c24875fe1cc925254"
+    },
+    {
+      "id": 920,
+      "url": "https://romanletters.org/letters/basil_caesarea/108/",
+      "status": 200,
+      "sha256": "fc4a9fdd956f4379fdc6b1eb181e372b38b15c64ca5424166105fe8259c1a1eb"
+    },
+    {
+      "id": 926,
+      "url": "https://romanletters.org/letters/basil_caesarea/114/",
+      "status": 200,
+      "sha256": "28f7793de9643244cd30ce0b6ecba4cc213f10c47281f949b065885ec0f223e4"
+    },
+    {
+      "id": 2557,
+      "url": "https://romanletters.org/letters/cassiodorus/1018/",
+      "status": 200,
+      "sha256": "a388af40b53f95baf2af734c5c05e43dfe60aedb53ce827e0b469a17695404f0"
+    },
+    {
+      "id": 2560,
+      "url": "https://romanletters.org/letters/cassiodorus/1021/",
+      "status": 200,
+      "sha256": "425b7eaf43e65f71830359612be35fbba77e834f305ef46dc94db88acf75e1d5"
+    },
+    {
+      "id": 2561,
+      "url": "https://romanletters.org/letters/cassiodorus/1022/",
+      "status": 200,
+      "sha256": "30be80ea44a6a183dd29fb120dd7a87e323ca1092f9180f7b4402ee61fc9bac4"
+    },
+    {
+      "id": 2565,
+      "url": "https://romanletters.org/letters/cassiodorus/1026/",
+      "status": 200,
+      "sha256": "36c49223ad2b3a0e8ed4f9e545af20dec5742e2ad31a0111cbaffa165fae9dbc"
+    },
+    {
+      "id": 2568,
+      "url": "https://romanletters.org/letters/cassiodorus/1029/",
+      "status": 200,
+      "sha256": "71856b272a7cc709c71fe022455c4b3d179b550d22eb406b4ab599b45cabda8b"
+    },
+    {
+      "id": 2576,
+      "url": "https://romanletters.org/letters/cassiodorus/1037/",
+      "status": 200,
+      "sha256": "6a9642d064d09abc398cf62fc5a287e27f1cc77f51132175cc9a831c9f14403c"
+    },
+    {
+      "id": 2580,
+      "url": "https://romanletters.org/letters/cassiodorus/1041/",
+      "status": 200,
+      "sha256": "03d259ccec97bda4253e624d71215f2e804ffaa13fcdeedc09144139aa5e510c"
+    },
+    {
+      "id": 2589,
+      "url": "https://romanletters.org/letters/cassiodorus/2004/",
+      "status": 200,
+      "sha256": "a6bae5318aac293164c84e2f937a868291cba427542fb83abd89c1c88a1c0135"
+    },
+    {
+      "id": 2592,
+      "url": "https://romanletters.org/letters/cassiodorus/2007/",
+      "status": 200,
+      "sha256": "8546c86a2c2757e347ddd1370f5816fb8a9ccabe794eac5571f2b61b5562b9b5"
+    },
+    {
+      "id": 2597,
+      "url": "https://romanletters.org/letters/cassiodorus/2012/",
+      "status": 200,
+      "sha256": "6c62ab9abec75039d2bc98148eb87fd8c9fcfaafa78f260c9a435817207a546a"
+    },
+    {
+      "id": 2599,
+      "url": "https://romanletters.org/letters/cassiodorus/2014/",
+      "status": 200,
+      "sha256": "2de03bf8cc1288faec3c908bd9f82b345b8e0d44366f789f38b56b52c781491f"
+    },
+    {
+      "id": 2600,
+      "url": "https://romanletters.org/letters/cassiodorus/2015/",
+      "status": 200,
+      "sha256": "fb9cc075f790474ad2e8679ec940bb43f80b84ffe5958235200105e386406d9a"
+    },
+    {
+      "id": 2617,
+      "url": "https://romanletters.org/letters/cassiodorus/2033/",
+      "status": 200,
+      "sha256": "f738300062d2736d71227b75a71cab3443d332813e97c051a604c0c5c6c28efe"
+    },
+    {
+      "id": 2622,
+      "url": "https://romanletters.org/letters/cassiodorus/2039/",
+      "status": 200,
+      "sha256": "34412750c781c8b6b3ed0ed3bedf06e450e632d608039d92fb64d81853458b04"
+    },
+    {
+      "id": 2627,
+      "url": "https://romanletters.org/letters/cassiodorus/3003/",
+      "status": 200,
+      "sha256": "6488c1993149fe83ce5112824ecbbabe0698e8a451ec125bbbd17cee2a858001"
+    },
+    {
+      "id": 2644,
+      "url": "https://romanletters.org/letters/cassiodorus/3020/",
+      "status": 200,
+      "sha256": "328eddbfdb1494086f087a449cb18b25fcb05ce5ae7ad20a20f5f97e46783cfd"
+    },
+    {
+      "id": 2660,
+      "url": "https://romanletters.org/letters/cassiodorus/3036/",
+      "status": 200,
+      "sha256": "75d42153e47322fb319eb5b5cdd096983b033edfc5bdfcd711f0935cc8ded818"
+    },
+    {
+      "id": 2662,
+      "url": "https://romanletters.org/letters/cassiodorus/3038/",
+      "status": 200,
+      "sha256": "0806187507c614b33df851ac13ca74c218bfc33a516dc2fe8c855f3e19cee6d1"
+    },
+    {
+      "id": 2688,
+      "url": "https://romanletters.org/letters/cassiodorus/4011/",
+      "status": 200,
+      "sha256": "d1d30927f56d6c20a17c022bf1a6b06abf034ad9353460d167dc21341910e66b"
+    },
+    {
+      "id": 2689,
+      "url": "https://romanletters.org/letters/cassiodorus/4012/",
+      "status": 200,
+      "sha256": "e82dd7104adf178bc1791229dfb96dbdf84795f0e100080a8dd63923209601ee"
+    },
+    {
+      "id": 2690,
+      "url": "https://romanletters.org/letters/cassiodorus/4013/",
+      "status": 200,
+      "sha256": "b059ecd671c8f9c780801e6cba4265f665e56ec9fa2504ce6d2546f56eabe709"
+    },
+    {
+      "id": 2692,
+      "url": "https://romanletters.org/letters/cassiodorus/4015/",
+      "status": 200,
+      "sha256": "3348cabe27ad5c0a2850cec51fc905dd6503e135e8ae1bf7dc1b92ab28e6b910"
+    },
+    {
+      "id": 2705,
+      "url": "https://romanletters.org/letters/cassiodorus/4028/",
+      "status": 200,
+      "sha256": "f48abf98bb623cb3f7c1db92fc9869cb9451cd7ad6e678bd78c0be568a0b4548"
+    },
+    {
+      "id": 3,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/3/",
+      "status": 200,
+      "sha256": "32453d68294dad4948878387a38d099dbe77dedda06d730e890e3f1b7c00890a"
+    },
+    {
+      "id": 7,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/7/",
+      "status": 200,
+      "sha256": "d7f01abad479874a8db799e5231a05c6744b392f6aeaa6b120bde8c74e1ade3a"
+    },
+    {
+      "id": 9,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/9/",
+      "status": 200,
+      "sha256": "5918461c1ef62d8e3c8fa54f99957d44dfdd70b298a509b64ac28e9c74161cc0"
+    },
+    {
+      "id": 13,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/14/",
+      "status": 200,
+      "sha256": "43efe6340fe069ae663e38332e4a319a20c15613398855273c7cc95c225d0357"
+    },
+    {
+      "id": 20,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/21/",
+      "status": 200,
+      "sha256": "40127f561cbe5876be13bd44881e5cb8d1003709005b3c0205508b6472b07ccd"
+    },
+    {
+      "id": 45,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/50/",
+      "status": 200,
+      "sha256": "972d8bf3399a036d254995baf2901af0f9c5cd1b852a63691ed34019c725fec8"
+    },
+    {
+      "id": 50,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/58/",
+      "status": 200,
+      "sha256": "fc8950acbf68e7c6ce56435e0c3c8963d79a2a128931632f1fa6a418d3aff727"
+    },
+    {
+      "id": 53,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/61/",
+      "status": 200,
+      "sha256": "496f2ff22f1a72ab813687799663131c40cfc015e966ac2c841f50c141d4d242"
+    },
+    {
+      "id": 55,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/63/",
+      "status": 200,
+      "sha256": "874901e638e915c6081232032e2caba0b86793dec798b6fb4a0f95485fb3eb54"
+    },
+    {
+      "id": 99,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/122/",
+      "status": 200,
+      "sha256": "0761e37e0cffcc5f8dfaf281c6048eacdbc25e9f7c2bec661385bf6f307675ff"
+    },
+    {
+      "id": 114,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/144/",
+      "status": 200,
+      "sha256": "717533f1a54c64861341059154bca5070e4f5bc2c5e13dcbd89f0365c64d95b7"
+    },
+    {
+      "id": 117,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/148/",
+      "status": 200,
+      "sha256": "60547b2da2d58d40048bbd8d78830a8686a028876d5cc677ce0d72465040325d"
+    },
+    {
+      "id": 122,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/163/",
+      "status": 200,
+      "sha256": "68c3f8fe7df998208ac42053656c26018cf7e6471d5c25c7a0d7dadd2941d6d6"
+    },
+    {
+      "id": 425,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/4021/",
+      "status": 200,
+      "sha256": "776562834f3c19945d2653fd221626b8cfa0e96fccf4a22751483859a51ed24c"
+    },
+    {
+      "id": 428,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/4025/",
+      "status": 200,
+      "sha256": "a88f13ed43a4036a39430d7e8ca76302736861e9be5ba7580933e9da8ce707f1"
+    },
+    {
+      "id": 583,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/8020/",
+      "status": 200,
+      "sha256": "a73dbd2ddc767ca7a9680f05a2d4eb9c301d8de7e43b536a271d6a36c078b221"
+    },
+    {
+      "id": 814,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/2/",
+      "status": 200,
+      "sha256": "7f933724f2ea0c4fb7afc7148ca0b6f8bd4edc322f3617edba387fa62dd62062"
+    },
+    {
+      "id": 817,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/5/",
+      "status": 200,
+      "sha256": "ee8fe07baec8aeb6ac3b09feca0a45057c5cf1f221669dc00fa269862854d072"
+    },
+    {
+      "id": 818,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/6/",
+      "status": 200,
+      "sha256": "79908cc9666c6c7ae3ebac7e4d7770b6fdce32c8f8b1c9543e3f756b632f94fd"
+    },
+    {
+      "id": 821,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/9/",
+      "status": 200,
+      "sha256": "4384e4064c3a87e12b3d894380590e1809a2f4fca6ec38409b9f572e696f769f"
+    },
+    {
+      "id": 826,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/14/",
+      "status": 200,
+      "sha256": "bde90f0e2102dd02498cbd387de8d8fce39c97b65c57be45bb75db7f1ad67c08"
+    },
+    {
+      "id": 836,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/24/",
+      "status": 200,
+      "sha256": "6b7e4e9c388e6497db4c93edae5f29a30248f6621fd292019ac260673914ea04"
+    },
+    {
+      "id": 837,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/25/",
+      "status": 200,
+      "sha256": "afd52ddf0d11cb296d30facc73a27fb82a523480e9e42b50afd9b7f2d1369928"
+    },
+    {
+      "id": 849,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/37/",
+      "status": 200,
+      "sha256": "c3a2661e61a5dfa61189751fcbfeba7cacc0ca81915a55b58103b8c84cd47078"
+    },
+    {
+      "id": 867,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/55/",
+      "status": 200,
+      "sha256": "51126b158204bf6827979dd6ab4b0677f9015761fa62a9c433d528601295a9b8"
+    },
+    {
+      "id": 878,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/66/",
+      "status": 200,
+      "sha256": "e22e2a11eef7a9ef91c3c1a0310b872eed0535e53ad55a1386326c175d3e289e"
+    },
+    {
+      "id": 894,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/82/",
+      "status": 200,
+      "sha256": "1e987d1d5a05d1bb875584ae845ed0a476e8f015a1732b6a3d8789eb64159010"
+    },
+    {
+      "id": 901,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/89/",
+      "status": 200,
+      "sha256": "081e3fdbae5fd78bb4a3dabb7e5804723c39191af15a5f950e529edcf23f0471"
+    },
+    {
+      "id": 902,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/90/",
+      "status": 200,
+      "sha256": "e680c8d3d5c2c9732a49b3bd8b98a7d06456f5df6df19a19624d5c9f8fb785c3"
+    },
+    {
+      "id": 913,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/101/",
+      "status": 200,
+      "sha256": "865e240d9879a0b20246728a48db8b82e55560a4c3404c63c849ad9f2fe89b88"
+    },
+    {
+      "id": 914,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/102/",
+      "status": 200,
+      "sha256": "a401ae37c21605531ed48caeba4ef9dbc720f406a6cb106c24875fe1cc925254"
+    },
+    {
+      "id": 920,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/108/",
+      "status": 200,
+      "sha256": "fc4a9fdd956f4379fdc6b1eb181e372b38b15c64ca5424166105fe8259c1a1eb"
+    },
+    {
+      "id": 926,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/114/",
+      "status": 200,
+      "sha256": "28f7793de9643244cd30ce0b6ecba4cc213f10c47281f949b065885ec0f223e4"
+    },
+    {
+      "id": 2557,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1018/",
+      "status": 200,
+      "sha256": "a388af40b53f95baf2af734c5c05e43dfe60aedb53ce827e0b469a17695404f0"
+    },
+    {
+      "id": 2560,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1021/",
+      "status": 200,
+      "sha256": "425b7eaf43e65f71830359612be35fbba77e834f305ef46dc94db88acf75e1d5"
+    },
+    {
+      "id": 2561,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1022/",
+      "status": 200,
+      "sha256": "30be80ea44a6a183dd29fb120dd7a87e323ca1092f9180f7b4402ee61fc9bac4"
+    },
+    {
+      "id": 2565,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1026/",
+      "status": 200,
+      "sha256": "36c49223ad2b3a0e8ed4f9e545af20dec5742e2ad31a0111cbaffa165fae9dbc"
+    },
+    {
+      "id": 2568,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1029/",
+      "status": 200,
+      "sha256": "71856b272a7cc709c71fe022455c4b3d179b550d22eb406b4ab599b45cabda8b"
+    },
+    {
+      "id": 2576,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1037/",
+      "status": 200,
+      "sha256": "6a9642d064d09abc398cf62fc5a287e27f1cc77f51132175cc9a831c9f14403c"
+    },
+    {
+      "id": 2580,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1041/",
+      "status": 200,
+      "sha256": "03d259ccec97bda4253e624d71215f2e804ffaa13fcdeedc09144139aa5e510c"
+    },
+    {
+      "id": 2589,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2004/",
+      "status": 200,
+      "sha256": "a6bae5318aac293164c84e2f937a868291cba427542fb83abd89c1c88a1c0135"
+    },
+    {
+      "id": 2592,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2007/",
+      "status": 200,
+      "sha256": "8546c86a2c2757e347ddd1370f5816fb8a9ccabe794eac5571f2b61b5562b9b5"
+    },
+    {
+      "id": 2597,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2012/",
+      "status": 200,
+      "sha256": "6c62ab9abec75039d2bc98148eb87fd8c9fcfaafa78f260c9a435817207a546a"
+    },
+    {
+      "id": 2599,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2014/",
+      "status": 200,
+      "sha256": "2de03bf8cc1288faec3c908bd9f82b345b8e0d44366f789f38b56b52c781491f"
+    },
+    {
+      "id": 2600,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2015/",
+      "status": 200,
+      "sha256": "fb9cc075f790474ad2e8679ec940bb43f80b84ffe5958235200105e386406d9a"
+    },
+    {
+      "id": 2617,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2033/",
+      "status": 200,
+      "sha256": "f738300062d2736d71227b75a71cab3443d332813e97c051a604c0c5c6c28efe"
+    },
+    {
+      "id": 2622,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/2039/",
+      "status": 200,
+      "sha256": "34412750c781c8b6b3ed0ed3bedf06e450e632d608039d92fb64d81853458b04"
+    },
+    {
+      "id": 2627,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/3003/",
+      "status": 200,
+      "sha256": "6488c1993149fe83ce5112824ecbbabe0698e8a451ec125bbbd17cee2a858001"
+    },
+    {
+      "id": 2644,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/3020/",
+      "status": 200,
+      "sha256": "328eddbfdb1494086f087a449cb18b25fcb05ce5ae7ad20a20f5f97e46783cfd"
+    },
+    {
+      "id": 2660,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/3036/",
+      "status": 200,
+      "sha256": "75d42153e47322fb319eb5b5cdd096983b033edfc5bdfcd711f0935cc8ded818"
+    },
+    {
+      "id": 2662,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/3038/",
+      "status": 200,
+      "sha256": "0806187507c614b33df851ac13ca74c218bfc33a516dc2fe8c855f3e19cee6d1"
+    },
+    {
+      "id": 2688,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4011/",
+      "status": 200,
+      "sha256": "d1d30927f56d6c20a17c022bf1a6b06abf034ad9353460d167dc21341910e66b"
+    },
+    {
+      "id": 2689,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4012/",
+      "status": 200,
+      "sha256": "e82dd7104adf178bc1791229dfb96dbdf84795f0e100080a8dd63923209601ee"
+    },
+    {
+      "id": 2690,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4013/",
+      "status": 200,
+      "sha256": "b059ecd671c8f9c780801e6cba4265f665e56ec9fa2504ce6d2546f56eabe709"
+    },
+    {
+      "id": 2692,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4015/",
+      "status": 200,
+      "sha256": "3348cabe27ad5c0a2850cec51fc905dd6503e135e8ae1bf7dc1b92ab28e6b910"
+    },
+    {
+      "id": 2705,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/4028/",
+      "status": 200,
+      "sha256": "f48abf98bb623cb3f7c1db92fc9869cb9451cd7ad6e678bd78c0be568a0b4548"
+    }
+  ]
+}
