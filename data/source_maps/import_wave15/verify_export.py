@@ -52,7 +52,8 @@ def verify(root, before, live, packet=HERE):
             e = changes[i]
             require(route==e['evidence']['route'] and e[side]['modern_english']==row['modern_english'],f'English L{i}')
             for field in ['latin_text','english_text']:
-                require(digest(row[field])==e['old_value_sha256'][field],f'Witness L{i}')
+                expected_hash = digest(e[side][field]) if field in e[side] else e['old_value_sha256'][field]
+                require(digest(row[field])==expected_hash,f'Witness L{i}')
         raw = (out/route.strip('/')/'index.html').read_bytes()
         markup = raw.decode().split('<script>self.__next_f.push',1)[0]
         expected = Counter(row[k] for k in ('latin_text','modern_english','english_text') if row[k])
