@@ -22,3 +22,7 @@ The journal was regenerated twice from `retranslate/wave3` against wave 6 with t
 The scholarly validator reported zero errors and 4,339 warnings (wave 6 had 4,306). Of the 33 new warnings, 32 were sender/recipient name matches and one was a hedging-word flag. Step 5 found 751 documented untranslated originals over 100 characters and zero prohibited headers. The release cleared 62 completed entries from the quarantine queue and one from the Phase 2ABC queue.
 
 After building with Node 22, run `python3 -B data/source_maps/import_wave7/verify_export.py` to check the rendered English and original, indexed texts, edition links, AI attribution and catalogue routes. Pass `--live` to compare the sampled HTTPS responses against the verified export. To roll back production, restore each site's independent wave 6 backup listed in the deployment receipt.
+
+## Production readback
+
+Both sites serve the Node 22 export of `bfefccc516766fdedcdd885e01c190eb57bcfc8c`. Before publication, independent backups matched the wave 6 file manifest, and both document roots matched their backups. After rsync, all 32,331 files in each root matched the wave 7 manifest. All 18,121 previous directory indexes remain present. Eight sampled HTTPS routes per domain returned the exact verified page, including the corrected readings at L17951 and L6558, Synesius L6490, L6544 and L6587, Symmachus L5147 and L5222, and the water reading at L17422. See `deployment.json` for URLs, response digests and backup paths.

@@ -1,0 +1,105 @@
+{
+  "verified_utc": "2026-12-06T05:08:30.384993+00:00",
+  "content_commit": "bfefccc516766fdedcdd885e01c190eb57bcfc8c",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32331,
+    "bytes": 1365156397,
+    "sha256": "0e2f23c70c3d56306a328ce3324f7f543b21625347a1aba7c9dc0bbe7adf640d"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave7-fe4df5e",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave7-fe4df5e"
+  },
+  "validator": {
+    "errors": 0,
+    "warnings": 4339,
+    "baseline_warnings": 4306
+  },
+  "verified": [
+    "Step 5: 751 queued exceptions, zero untracked and zero headers.",
+    "18121 directory indexes. Verified original and modern English in all 63 readers and retained historical English in all 17 Synesius records."
+  ],
+  "live": [
+    {
+      "id": 17951,
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-1386/",
+      "sha256": "4bc9b272cfaab8a1d2636cf22f214d82bb387c72b20461aee2a80106d03ce498"
+    },
+    {
+      "id": 17422,
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-857/",
+      "sha256": "3595fd6218c709615a8e1a8519a1506fc96a0688bf016b61462170f9d5b77c97"
+    },
+    {
+      "id": 6558,
+      "url": "https://romanletters.org/letters/synesius_cyrene/72/",
+      "sha256": "55cf4d5ada9cf005ac4c5212bebda0841b7e16487803c2c823658cad2b6e4ed0"
+    },
+    {
+      "id": 6490,
+      "url": "https://romanletters.org/letters/synesius_cyrene/4/",
+      "sha256": "06a509ba9d87ab2cd7e8937b9671ed262364959c970c083a36ac3b01deaf404b"
+    },
+    {
+      "id": 6544,
+      "url": "https://romanletters.org/letters/synesius_cyrene/58/",
+      "sha256": "94d86ed447a7adcae522a53fce5c5d14fa12a3d352b56c74847292626e2c3ec0"
+    },
+    {
+      "id": 6587,
+      "url": "https://romanletters.org/letters/synesius_cyrene/101/",
+      "sha256": "9d54037082871e750bd34d229b361518747277c4da26de9859d1a58b5f0a31f5"
+    },
+    {
+      "id": 5147,
+      "url": "https://romanletters.org/letters/symmachus/5001/",
+      "sha256": "31e336fd67d8c484ead8d0be7bb2c119f18e3edb8423cfe4eb8a3e0f87630e0a"
+    },
+    {
+      "id": 5222,
+      "url": "https://romanletters.org/letters/symmachus/5076/",
+      "sha256": "dc5f6dcb978c61160f46ba7a234711d85e013698e83e6b86233b2ce015fc731e"
+    },
+    {
+      "id": 17951,
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-1386/",
+      "sha256": "4bc9b272cfaab8a1d2636cf22f214d82bb387c72b20461aee2a80106d03ce498"
+    },
+    {
+      "id": 17422,
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-857/",
+      "sha256": "3595fd6218c709615a8e1a8519a1506fc96a0688bf016b61462170f9d5b77c97"
+    },
+    {
+      "id": 6558,
+      "url": "https://scholarly.romanletters.org/letters/synesius_cyrene/72/",
+      "sha256": "55cf4d5ada9cf005ac4c5212bebda0841b7e16487803c2c823658cad2b6e4ed0"
+    },
+    {
+      "id": 6490,
+      "url": "https://scholarly.romanletters.org/letters/synesius_cyrene/4/",
+      "sha256": "06a509ba9d87ab2cd7e8937b9671ed262364959c970c083a36ac3b01deaf404b"
+    },
+    {
+      "id": 6544,
+      "url": "https://scholarly.romanletters.org/letters/synesius_cyrene/58/",
+      "sha256": "94d86ed447a7adcae522a53fce5c5d14fa12a3d352b56c74847292626e2c3ec0"
+    },
+    {
+      "id": 6587,
+      "url": "https://scholarly.romanletters.org/letters/synesius_cyrene/101/",
+      "sha256": "9d54037082871e750bd34d229b361518747277c4da26de9859d1a58b5f0a31f5"
+    },
+    {
+      "id": 5147,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/5001/",
+      "sha256": "31e336fd67d8c484ead8d0be7bb2c119f18e3edb8423cfe4eb8a3e0f87630e0a"
+    },
+    {
+      "id": 5222,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/5076/",
+      "sha256": "dc5f6dcb978c61160f46ba7a234711d85e013698e83e6b86233b2ce015fc731e"
+    }
+  ]
+}
