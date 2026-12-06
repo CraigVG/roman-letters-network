@@ -22,3 +22,7 @@ python3 -B data/source_maps/import_wave28/apply_wave28.py --packet data/source_m
 The rehearsal changed 217 records forward, zero on repeat, 217 in reverse and zero on repeat rollback. A stale source was rejected, and an injected failure updating the final row reversed all earlier writes. An independent comparison covered all tables and sequences. The scholarly validator reported zero errors and 14 reviewed false positives. Warnings rose from 4,390 to 4,468. All 83 new warnings and five cleared warnings came from checking whether the sender or recipient name appears in the English body. The audited wording was preserved.
 
 The export verifier checks every affected reader's rendered and search-index text, the entire prior route inventory and the tracked translation queues. Publication checks compare the full manifests on both servers and the bytes of seven public readers per domain.
+
+## Publication
+
+Content `0ada73b6696e5dba007eb78d6fcb56b63203cfe4` passed the Node 22.23.5 build. Both backups matched the prior 32,440-file export. All 32,441 files in each deployed root matched the new export. All 14 post-deployment HTTP comparisons matched the expected pages. [Publication receipt](deployment.json)
