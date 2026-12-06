@@ -1,0 +1,205 @@
+{
+  "verified_utc": "2026-12-06T04:49:59.469251+00:00",
+  "content_commit": "4fa95e73fb6d1c6ee1c5882bb9a4731ba1ad0ffd",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32331,
+    "bytes": 1363932647,
+    "sha256": "ce1b6f76932ce5da98bf5aca0acc2c640a99164c35f35c729eecce81a5973b54"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave5-a4394c3",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave5-a4394c3"
+  },
+  "validator": {
+    "errors": 0,
+    "warnings": 4308,
+    "baseline_warnings": 4282
+  },
+  "verified": [
+    "Step 5: 813 queued exceptions, zero untracked and zero headers.",
+    "18121 directory indexes. Verified 156 rendered Latin and modern English pairs, their hashes, credits and the canonical alias."
+  ],
+  "live": [
+    {
+      "id": 92,
+      "url": "https://romanletters.org/letters/augustine_hippo/103/",
+      "sha256": "b7f37353daf5867b9b6c535a7cdf7132e10285a635b740a462215dd236f8f902"
+    },
+    {
+      "id": 44,
+      "url": "https://romanletters.org/letters/augustine_hippo/48/",
+      "sha256": "2f29a1d6fe50cbd3b0402206713d785ae25373c01da7f2891ca78ce45ad4f983"
+    },
+    {
+      "id": 37,
+      "url": "https://romanletters.org/letters/augustine_hippo/40/",
+      "sha256": "52f33c743f9b42d76e6225d1c51446493c0261ebbabb3f27eb5ed6636326f47d"
+    },
+    {
+      "id": 63,
+      "url": "https://romanletters.org/letters/augustine_hippo/72/",
+      "sha256": "c0ff4d9570117eac37097aa82b294cf3306304f1ab83b1faf0802fcac2a10148"
+    },
+    {
+      "id": 66,
+      "url": "https://romanletters.org/letters/augustine_hippo/75/",
+      "sha256": "80592956497418b4ec05aede4817ccabda379c6cbc44c98b7f65619f2180b2b4"
+    },
+    {
+      "id": 77,
+      "url": "https://romanletters.org/letters/augustine_hippo/87/",
+      "sha256": "66be4609fae803570238c488c2919234aa6c8b7f4c04869a03e4e32ca98e5a28"
+    },
+    {
+      "id": 91,
+      "url": "https://romanletters.org/letters/augustine_hippo/102/",
+      "sha256": "9353b050ca82f4763283f163cf2c7fb49535cb9eda768b34baea17122e6cae21"
+    },
+    {
+      "id": 93,
+      "url": "https://romanletters.org/letters/augustine_hippo/104/",
+      "sha256": "77da550ea599a79b054b979dd9c8303a608c7a1d6fbe07266f5c8f00f217983c"
+    },
+    {
+      "id": 120,
+      "url": "https://romanletters.org/letters/augustine_hippo/158/",
+      "sha256": "9b1eaa266c906888f26d229e9b523e7a34b668f0193e7583468434caada4f710"
+    },
+    {
+      "id": 715,
+      "url": "https://romanletters.org/letters/gregory_great/13006/",
+      "sha256": "e936dcacc391eddeb468dfdb6396792aa99ec9e5cee54768896d5848316c3797"
+    },
+    {
+      "id": 9674,
+      "url": "https://romanletters.org/letters/gregory_great/9076/",
+      "sha256": "c68fef2f21cfe3b548d8e79339e9e09c33e5cddd59f1f7b8dcfa4ac0da35d8e5"
+    },
+    {
+      "id": 9753,
+      "url": "https://romanletters.org/letters/gregory_great/2014/",
+      "sha256": "1d3a5717dbbd5a1c85c9d9ba43650ade72a632f8260710998d9d051c08d83408"
+    },
+    {
+      "id": 9784,
+      "url": "https://romanletters.org/letters/gregory_great/3104/",
+      "sha256": "2b4dcd68836d851daa0b84671fb8470fe99d181d8c33b7c05aef00f2f07f65ad"
+    },
+    {
+      "id": 9796,
+      "url": "https://romanletters.org/letters/gregory_great/4084/",
+      "sha256": "a63a20d59e90d64aea8ab3988b23061bbcd025bb600186d33e454e742cd73295"
+    },
+    {
+      "id": 9895,
+      "url": "https://romanletters.org/letters/gregory_great/11075/",
+      "sha256": "76b3d6287236db844984344f62004cff2484b19c5e03e5f3c1cddff1c5b82b9e"
+    },
+    {
+      "id": 10295,
+      "url": "https://romanletters.org/letters/gregory_great/12007/",
+      "sha256": "ff188fb5f3ee76fd8b9e2af89b93297ad2914293f95a253f8637b05d9789229e"
+    },
+    {
+      "id": 9812,
+      "url": "https://romanletters.org/letters/gregory_great/4104/",
+      "sha256": "58fd56471305b1685ac29265ba80a393c46fbec6cae81eabbedec3fb35e619af"
+    },
+    {
+      "id": 10269,
+      "url": "https://romanletters.org/letters/gregory_great/5104/",
+      "sha256": "2e424dabdfd18da8536ba47c3b26a94a5f03e2d7ad9848a6ffb0515b4aa02569"
+    },
+    {
+      "id": 92,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/103/",
+      "sha256": "b7f37353daf5867b9b6c535a7cdf7132e10285a635b740a462215dd236f8f902"
+    },
+    {
+      "id": 44,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/48/",
+      "sha256": "2f29a1d6fe50cbd3b0402206713d785ae25373c01da7f2891ca78ce45ad4f983"
+    },
+    {
+      "id": 37,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/40/",
+      "sha256": "52f33c743f9b42d76e6225d1c51446493c0261ebbabb3f27eb5ed6636326f47d"
+    },
+    {
+      "id": 63,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/72/",
+      "sha256": "c0ff4d9570117eac37097aa82b294cf3306304f1ab83b1faf0802fcac2a10148"
+    },
+    {
+      "id": 66,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/75/",
+      "sha256": "80592956497418b4ec05aede4817ccabda379c6cbc44c98b7f65619f2180b2b4"
+    },
+    {
+      "id": 77,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/87/",
+      "sha256": "66be4609fae803570238c488c2919234aa6c8b7f4c04869a03e4e32ca98e5a28"
+    },
+    {
+      "id": 91,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/102/",
+      "sha256": "9353b050ca82f4763283f163cf2c7fb49535cb9eda768b34baea17122e6cae21"
+    },
+    {
+      "id": 93,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/104/",
+      "sha256": "77da550ea599a79b054b979dd9c8303a608c7a1d6fbe07266f5c8f00f217983c"
+    },
+    {
+      "id": 120,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/158/",
+      "sha256": "9b1eaa266c906888f26d229e9b523e7a34b668f0193e7583468434caada4f710"
+    },
+    {
+      "id": 715,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/13006/",
+      "sha256": "e936dcacc391eddeb468dfdb6396792aa99ec9e5cee54768896d5848316c3797"
+    },
+    {
+      "id": 9674,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/9076/",
+      "sha256": "c68fef2f21cfe3b548d8e79339e9e09c33e5cddd59f1f7b8dcfa4ac0da35d8e5"
+    },
+    {
+      "id": 9753,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/2014/",
+      "sha256": "1d3a5717dbbd5a1c85c9d9ba43650ade72a632f8260710998d9d051c08d83408"
+    },
+    {
+      "id": 9784,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/3104/",
+      "sha256": "2b4dcd68836d851daa0b84671fb8470fe99d181d8c33b7c05aef00f2f07f65ad"
+    },
+    {
+      "id": 9796,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/4084/",
+      "sha256": "a63a20d59e90d64aea8ab3988b23061bbcd025bb600186d33e454e742cd73295"
+    },
+    {
+      "id": 9895,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/11075/",
+      "sha256": "76b3d6287236db844984344f62004cff2484b19c5e03e5f3c1cddff1c5b82b9e"
+    },
+    {
+      "id": 10295,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/12007/",
+      "sha256": "ff188fb5f3ee76fd8b9e2af89b93297ad2914293f95a253f8637b05d9789229e"
+    },
+    {
+      "id": 9812,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/4104/",
+      "sha256": "58fd56471305b1685ac29265ba80a393c46fbec6cae81eabbedec3fb35e619af"
+    },
+    {
+      "id": 10269,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/5104/",
+      "sha256": "2e424dabdfd18da8536ba47c3b26a94a5f03e2d7ad9848a6ffb0515b4aa02569"
+    }
+  ]
+}
