@@ -64,7 +64,6 @@ id,collection,action,modern_present,already_in_quarantine,reason
 510,gregory_great,prepare audited translation from verified witness,False,False,2C#52 L510 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 517,gregory_great,prepare audited translation from verified witness,False,True,2B#43 audited retranslation request
 523,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-562,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 568,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 583,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 585,gregory_great,prepare audited translation from verified witness,False,False,2C#58 L585 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
@@ -303,7 +302,6 @@ id,collection,action,modern_present,already_in_quarantine,reason
 4760,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 4761,sidonius_apollinaris,prepare audited translation from verified witness,False,False,2C#126 L4761 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 4762,sidonius_apollinaris,prepare audited translation from verified witness,False,True,2C#127 L4762 needs retranslation
-4764,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 6010,gelasius_i,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 6127,hormisdas,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 6169,gelasius_i,prepare audited translation from verified witness,False,False,2C#175 L6169 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating

@@ -1,0 +1,38 @@
+{
+  "11942": {
+    "kind": "project",
+    "sha256": "cd8a87971835e29b955e823086e60b241b5ea8db969ae8e940812752fde87e45"
+  },
+  "12094": {
+    "kind": "project",
+    "sha256": "324c5fb884b31c4a009ba8faab396eb5ecbbc7efebe0089eaed29958de4be399"
+  },
+  "6412": {
+    "kind": "project",
+    "sha256": "79a4979f0bc5fcb08810ce1ddc94621c99cabb518d22f23da4617dda6f257bb8"
+  },
+  "6952": {
+    "kind": "project",
+    "sha256": "5123101b1dae63a436d67b44a98f1637e8ac1ee5abd1e1c62b5e5861b9cb8a19"
+  },
+  "6964": {
+    "kind": "project",
+    "sha256": "8874e1daff3d73ffc13a91fbdf9ff31e664b0fe4916a11adef73dd7fb2e5db58"
+  },
+  "7457": {
+    "kind": "project",
+    "sha256": "b2e04839717f1431c48255a956005fd7915f9b65d953ff13163a16c2e3d2f75e"
+  },
+  "7538": {
+    "kind": "project",
+    "sha256": "87719e105152b8d6a9c330fe4499cc11a65093a6986302e7ebab340bb7bf03ea"
+  },
+  "7781": {
+    "kind": "project",
+    "sha256": "6747124bbdc61f352d3a0957f7c768329b26ff90b8d72c80360b8f439981fb67"
+  },
+  "937": {
+    "kind": "project",
+    "sha256": "552a5eec2b46cab10f6d0376170df59935697ce15f1967e066e8cf1e8d62e38f"
+  }
+}

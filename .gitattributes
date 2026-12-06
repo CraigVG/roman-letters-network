@@ -1,0 +1,4 @@
+# Audited passage hashes include the source witnesses' original whitespace.
+site/public/data/pliny-7457-appendices.txt -text -whitespace
+site/public/data/pliny-7538-appendices.txt -text -whitespace
+site/public/data/julian-8-wright-notes.txt -text -whitespace

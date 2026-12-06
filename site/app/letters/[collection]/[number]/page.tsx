@@ -109,6 +109,12 @@ export default async function LetterPage({ params }: Props) {
   const manuscriptSourceUrl =
     manuscriptUrl && manuscriptUrl !== sourceUrl ? manuscriptUrl : null;
   const revisions = getLetterRevisions(letter);
+  const supplements: Record<number, [string, string]> = {
+    6411: ['julian-8-wright-notes.txt', 'W. C. Wright’s notes to Letter 8'],
+    7457: ['pliny-7457-appendices.txt', 'Pliny X.3a and X.3b · earlier and modern English'],
+    7538: ['pliny-7538-appendices.txt', 'Pliny X.86a and X.86b · earlier and modern English'],
+  };
+  const supplement = supplements[letter.id];
   const englishWitness = englishWitnessKind(letter.id, letter.english_text);
 
   return (
@@ -253,6 +259,11 @@ export default async function LetterPage({ params }: Props) {
           translationUrl={letter.translation_url}
           englishWitness={englishWitness}
         />
+        {supplement && (
+          <a className="text-sm text-theme-accent hover:underline" href={`/data/${supplement[0]}`}>
+            {supplement[1]}
+          </a>
+        )}
         {letter.id === 7687 && englishWitness === 'project' && (
           <a className="text-sm text-theme-accent hover:underline" href="/data/alcuin-20-browne.txt">
             G. F. Browne’s abridged English translation (1908)
