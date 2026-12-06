@@ -26,3 +26,7 @@ Use the apply command with `--root PATH --rollback` on a release copy for databa
 ## Validation
 
 A whole-database comparison found exactly 64 changed modern English fields. Both live readers for all 64 letters and excluded XI.5 matched the wave 16 export before import. SQLite integrity and foreign keys passed. The scholarly validator returned zero errors and 14 reviewed false positives on both runs. Warnings rose from 4,390 to 4,391. The sole new warning is L2973 (XI.36): the approved text names Anatolicus, chancellor of Samnium, while the catalogue recipient is “Anatolius, Constantinopolitan”. The recipient identity needs separate review. Step 5 found 673 tracked exceptions, zero untracked, zero headers, zero very short translations and zero duplicate English groups above two copies.
+
+## Publication
+
+Content commit `4b11038993bd730fc5765cbe4365c7606ee77ab0` passed the Node 22.23.5 production build. The export retained all 18,140 directory indexes. Each independent backup matched wave 16’s 32,390-file manifest. After rsync, all 32,392 files in each document root matched the verified export. All 130 HTTPS checks returned the expected reader bytes, including the Papas and Justus passages, the IX.13 ending and the excluded XI.5 reader on each domain. See `deployment.json` for URLs, response digests and backup locations.
