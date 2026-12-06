@@ -1,0 +1,143 @@
+id,collection,ref_id,route,source_sha256,edition,modern_present,action
+179,jerome,jerome.18,/letters/jerome/18/,91c394e8c7a9d39952d109ee9937130b0eb65a27f98624c9ddc2faebac8a2ef9,"Hilberg, CSEL 54, Ep. 18A+18B, pp. 73–103",False,translate
+180,jerome,jerome.19,/letters/jerome/19/,36dec1de3249d7ed8646869070d53bf6e2be5c02d09ae585be6ed3e2198efd82,"Hilberg, CSEL 54, Ep. 19, pp. 103–104",False,translate
+181,jerome,jerome.20,/letters/jerome/20/,355d96112041338e8caaa988f17f3f179fbd0824c5fe5f6d0c78e93cc6a875c7,"Hilberg, CSEL 54, Ep. 20, pp. 104–111",False,translate
+182,jerome,jerome.21,/letters/jerome/21/,694f32d129e6fca63e7f45b10a09721d0e1ec638e4e0437ce2536290108be2ba,"Hilberg, CSEL 54, Ep. 21, pp. 111–143",False,translate
+183,jerome,jerome.22,/letters/jerome/22/,860e119d388d1973b1e7dd1bcac1fb365c76893319ef058ca1508377c0e8f44b,"Hilberg, CSEL 54, Ep. 22, pp. 143–211",False,translate
+186,jerome,jerome.25,/letters/jerome/25/,01433556cf1d4c9441ea5fa051886a4f20f4be23ab1a641a252b513953c34b9f,"Hilberg, CSEL 54, Ep. 25, pp. 218–220",False,translate
+187,jerome,jerome.26,/letters/jerome/26/,9b15cd8b9de508a0291c28e14cd0c2012a7f4675ce219f468e2bb574399d57d7,"Hilberg, CSEL 54, Ep. 26, pp. 220–223",False,translate
+189,jerome,jerome.28,/letters/jerome/28/,4aaf7f1cd53fdeea8820e7f267343bdabd851daa9b1efbbc15a45aaea99f7b8e,"Hilberg, CSEL 54, Ep. 28, pp. 227–232",False,translate
+190,jerome,jerome.29,/letters/jerome/29/,b5bc000325eb991426d1eeff91f6f7e82f7fe0f63c35bc65fb843a1005c388f5,"Hilberg, CSEL 54, Ep. 29, pp. 232–243",False,translate
+191,jerome,jerome.30,/letters/jerome/30/,a99ccc3102be1e514d2cbd01efd34bb6c9729bf9e89b216ba9f283ef56f226d8,"Hilberg, CSEL 54, Ep. 30, pp. 243–249",False,translate
+195,jerome,jerome.34,/letters/jerome/34/,9b4b0ac8ff967d66816dea0bf802c806ac2d08a912dfc5c353c13859fbe6f4ea,"Hilberg, CSEL 54, Ep. 34, pp. 259–265",False,translate
+196,jerome,jerome.35,/letters/jerome/35/,bab16e130a4e66d2dee3c007988c75962c9defbbed533ffbfd095c05ed24d9f1,"Hilberg, CSEL 54, Ep. 35, pp. 265–268",False,translate
+197,jerome,jerome.36,/letters/jerome/36/,b72dd4fcb9aa52a2c87681ce23c0524c5bbad7e67a3ae3cfcd1bdeb4ff53da1a,"Hilberg, CSEL 54, Ep. 36, pp. 268–286",False,translate
+198,jerome,jerome.37,/letters/jerome/37/,7d45fe7ff20f5d9c59c43266b1e332924dfe7145f0d73d0f29d68ba740714eaa,"Hilberg, CSEL 54, Ep. 37, pp. 286–289",False,translate
+199,jerome,jerome.38,/letters/jerome/38/,b7b9aad3512d7703fdccde07b9035bef67288db976a2cf103936b54e51d45696,"Hilberg, CSEL 54, Ep. 38, pp. 289–293",False,translate
+200,jerome,jerome.39,/letters/jerome/39/,fabfdb486c1468b0e5f9085df3ffe0b2fed37318b71843480f62245841e2a55f,"Hilberg, CSEL 54, Ep. 39, pp. 293–309",False,translate
+207,jerome,jerome.46,/letters/jerome/46/,4673d9b87bb85a553bb65514974475e65b11de89c8e9ca6f45626dac45d27d0d,"Hilberg, CSEL 54, Ep. 46, pp. 329–345",False,translate
+208,jerome,jerome.47,/letters/jerome/47/,546922beb617ca79339c5f8ae32e32a28abd3081327a6773b760790bd0aba273,"Hilberg, CSEL 54, Ep. 47, pp. 345–347",False,translate
+209,jerome,jerome.48,/letters/jerome/48/,dc62f317ed65122b81d630f085ad647b643d9745166347b75178cf61280c83ea,"Hilberg, CSEL 54, Ep. 49, pp. 350–388",False,translate
+210,jerome,jerome.49,/letters/jerome/49/,2312c0c1a678aaa2a8eaf9e7460bd57254ffa33bdddf1e37c2ad953f64c26073,"Hilberg, CSEL 54, Ep. 48, pp. 347–350",False,translate
+211,jerome,jerome.50,/letters/jerome/50/,9176c28a965d77f0176b0c1da7767bed0b8b6958d6bf3830f6a11f2a7c373e3f,"Hilberg, CSEL 54, Ep. 50, pp. 388–395",False,translate
+212,jerome,jerome.51,/letters/jerome/51/,9dff2e897343e4cb038d2fc812e087c37ed07f9bbd63ed89005aff4fbf010804,"Hilberg, CSEL 54, Ep. 51, pp. 395–413",False,translate
+213,jerome,jerome.52,/letters/jerome/52/,552923f3fa5422ccc03258284eeb49ee791eaecc45cb23cf6dc7d5a1b99d283e,"Hilberg, CSEL 54, Ep. 52, pp. 413–442",False,translate
+214,jerome,jerome.53,/letters/jerome/53/,5b5cf61ca7bc89344bc68d2e46aeb09e31076795bce2409da36f5021beb536b7,"Hilberg, CSEL 54, Ep. 53, pp. 442–466",False,translate
+215,jerome,jerome.54,/letters/jerome/54/,9836e495d3bf24020901f211dea4504a561e13d5435c4f41b7646228a3edc141,"Hilberg, CSEL 54, Ep. 54, pp. 466–486",False,translate
+216,jerome,jerome.55,/letters/jerome/55/,686a3670408bcba395abf2d4a62457d18dc8f6b7c20d8b3f25196ffb17bec275,"Hilberg, CSEL 54, Ep. 55, pp. 486–496",False,translate
+217,jerome,jerome.57,/letters/jerome/57/,57b6394bcecd14d37d423b5bfc48b2260026e6c6cf122c67f3f84e46379e66c3,"Hilberg, CSEL 54, Ep. 57, pp. 503–527",False,translate
+218,jerome,jerome.58,/letters/jerome/58/,7b9f291c7bbe10a069990d671cacd4983027225759ce111a0da17aecc6d79237,"Hilberg, CSEL 54, Ep. 58, pp. 527–541",False,translate
+219,jerome,jerome.59,/letters/jerome/59/,06ca7196d7e08f43cd1eae8b8ded1bf42739ff38a095e9e60ab9b2bc745138a3,"Hilberg, CSEL 54, Ep. 59, pp. 541–548",False,translate
+220,jerome,jerome.60,/letters/jerome/60/,3353b6a2f6f35f3c4ddebe6cf208d29dece5cf5401325d71fedfb88bb95361d0,"Hilberg, CSEL 54, Ep. 60, pp. 548–575",False,translate
+221,jerome,jerome.61,/letters/jerome/61/,6dc9d4d3a40be463aadacea8a682e69b77f6ced79e249caf0d7794e4e5bd59f7,"Hilberg, CSEL 54, Ep. 61, pp. 575–583",False,translate
+222,jerome,jerome.62,/letters/jerome/62/,90a10abc8a698c06dd7144ddfaca283e729bbab77a9fcbb78d2c9c29369e7cef,"Hilberg, CSEL 54, Ep. 62, pp. 583–585",False,translate
+223,jerome,jerome.63,/letters/jerome/63/,ea693aeea9959e3ad4b5815f42ea29e076298e7d3c7e7f7b9fd83d43d6fdb776,"Hilberg, CSEL 54, Ep. 63, pp. 585–586",False,translate
+224,jerome,jerome.64,/letters/jerome/64/,fdfa26048ad06f4bd04d0ce1c9c476269415a76dfa280d1684ad55f01beb4f46,"Hilberg, CSEL 54, Ep. 64, pp. 586–616",False,translate
+225,jerome,jerome.65,/letters/jerome/65/,293032ef6e6ae1d5d41ac4bbed6220358b9e44a600048326735fd32a413138db,"Hilberg, CSEL 54, Ep. 65, pp. 616–647",False,translate
+226,jerome,jerome.66,/letters/jerome/66/,3edbab30480d64713b6fce2bf415a39dba86617bd3b538ae5ba5486709650a7d,"Hilberg, CSEL 54, Ep. 66, pp. 647–666",False,translate
+228,jerome,jerome.69,/letters/jerome/69/,42b13377c8648b822673ae3627f63658aabb8ce710dd9a71adc7dab5d26f05fd,"Hilberg, CSEL 54, Ep. 69, pp. 678–700",False,translate
+229,jerome,jerome.70,/letters/jerome/70/,d5a0e154a8e48658f1f9ef474267fdb2c7dde90e213fa3e1ffb56e8fcfef32f3,"Hilberg, CSEL 54, Ep. 70, pp. 700–708",False,translate
+230,jerome,jerome.71,/letters/jerome/71/,433209a508f18fbfee40256c04f18c81a6705619f307c56028c2cd22981c486a,"Hilberg, CSEL 55, Ep. 71, pp. 1–8",False,translate
+231,jerome,jerome.72,/letters/jerome/72/,57732cb49d621c7fd6f9453c018188b0e40ab194849c80e942b50fb964fad0c4,"Hilberg, CSEL 55, Ep. 72, pp. 8–13",False,translate
+232,jerome,jerome.73,/letters/jerome/73/,fff3932644465faefef63937df1e2271fde8714fc16dd85d32eac76d1f92ff93,"Hilberg, CSEL 55, Ep. 73, pp. 13–23",False,translate
+233,jerome,jerome.74,/letters/jerome/74/,3ad4ee3d6ffb9b4bfb8f8a0514bbbbcd0d7ecac689be34ea4023f364eb049580,"Hilberg, CSEL 55, Ep. 74, pp. 23–29",False,translate
+235,jerome,jerome.76,/letters/jerome/76/,c668cbb04b0d6e714a57ca36502619a2cbb309275f0581e8302ff462d822fc04,"Hilberg, CSEL 55, Ep. 76, pp. 34–37",False,translate
+237,jerome,jerome.78,/letters/jerome/78/,1cbe53def3b1902c830beee173db63e9905df55bafdae3a259938eb95366bdba,"Hilberg, CSEL 55, Ep. 78, pp. 49–87",False,translate
+238,jerome,jerome.79,/letters/jerome/79/,91fbfa8de3e3602da02f2c29c00679eebd83a202ec3347a708e8a47e94a3b270,"Hilberg, CSEL 55, Ep. 79, pp. 87–101",False,translate
+239,jerome,jerome.80,/letters/jerome/80/,1c8ad8c6f79858f31d73e5c693923103225cb34b5e04a28e9ea26197c00dca53,"Hilberg, CSEL 55, Ep. 80, pp. 102–106",False,translate
+240,jerome,jerome.81,/letters/jerome/81/,e3b443b27b152cd8bfb7f4b42eda551edc72855f86c67d153007741abfffdf5a,"Hilberg, CSEL 55, Ep. 81, pp. 106–107",False,translate
+241,jerome,jerome.82,/letters/jerome/82/,c954a9b3f01f5a8b548f8e10d49f1f7af1944fc9b631b01ac19da4da69197e61,"Hilberg, CSEL 55, Ep. 82, pp. 107–119",False,translate
+243,jerome,jerome.84,/letters/jerome/84/,a8847462097471961196e925705ba86b87ef70768c62c006b7793de6b13b1527,"Hilberg, CSEL 55, Ep. 84, pp. 121–135",False,translate
+244,jerome,jerome.85,/letters/jerome/85/,c742cca92b88aa5de5d96edac5f45108f9c9d900d85781f001f5f59f13e31bf6,"Hilberg, CSEL 55, Ep. 85, pp. 135–138",False,translate
+247,jerome,jerome.88,/letters/jerome/88/,c0f31b9189efc826b49aeeb0a29555b0b77c4eeda3ae9b03389427cb83151bc4,"Hilberg, CSEL 55, Ep. 88, pp. 141–142",False,translate
+252,jerome,jerome.93,/letters/jerome/93/,9d7a4d34e90b3a89cd671e90b2a4b14dd4239468dce4525dfe5b176f62bb5e7c,"Hilberg, CSEL 55, Ep. 93, pp. 155–156",False,translate
+253,jerome,jerome.94,/letters/jerome/94/,f026d42c4f17b19f1191e5370bcaaec727948b75d6052158e73e013d5c989805,"Hilberg, CSEL 55, Ep. 94, pp. 156–157",False,translate
+255,jerome,jerome.96,/letters/jerome/96/,1a64cd8b35cb948c1c987a9faedb5f087e5b82cffb11b6007512308f2f73ac14,"Hilberg, CSEL 55, Ep. 96, pp. 159–182",False,translate
+256,jerome,jerome.97,/letters/jerome/97/,4b533d79a48f9ed127c5b1a0a1cad2abba2853d329bfb1d96f70b4f5b6060e5a,"Hilberg, CSEL 55, Ep. 97, pp. 182–185",False,translate
+257,jerome,jerome.98,/letters/jerome/98/,b2348a43da4ec25cd215b6f8b5976c13e8481d889090cc620e8c3da929294153,"Hilberg, CSEL 55, Ep. 98, pp. 185–211",False,translate
+259,jerome,jerome.100,/letters/jerome/100/,f6b120e8f006235a7a89d4cfc175cca3b5b022e788deb831ad938ff208704242,"Hilberg, CSEL 55, Ep. 100, pp. 213–232",False,translate
+260,jerome,jerome.106,/letters/jerome/106/,08ef605e0f59a4b5c21676535de7715b062efad8a674902f667ab676f727eb49,"Hilberg, CSEL 55, Ep. 106, pp. 247–290",False,translate
+261,jerome,jerome.107,/letters/jerome/107/,6fd954ca5328454b7ec440bfba0d6bf6ee9f1c07be379c4e710ee62d0526cbdd,"Hilberg, CSEL 55, Ep. 107, pp. 290–306",False,translate
+262,jerome,jerome.108,/letters/jerome/108/,90c3ddf2e862ab1f811caf4463a112679b24ca77a558bd8dfc6ac13c2ed4748a,"Hilberg, CSEL 55, Ep. 108, pp. 306–351",False,translate
+263,jerome,jerome.109,/letters/jerome/109/,80d69d384b2c756b877a1b542ff1d1965b8cb65d955f1b2fe25c634f469f89af,"Hilberg, CSEL 55, Ep. 109, pp. 351–356",False,translate
+266,jerome,jerome.117,/letters/jerome/117/,c02efe28282b3d61d1d6824919e1c762fac30bb7615ecff1b23fc7a17f763af1,"Hilberg, CSEL 55, Ep. 117, pp. 422–434",False,translate
+267,jerome,jerome.118,/letters/jerome/118/,c1da2bdeee22084271e9ad3af43e6e40a694a56df25ed030873d15e62ca22b9d,"Hilberg, CSEL 55, Ep. 118, pp. 434–446",False,translate
+268,jerome,jerome.119,/letters/jerome/119/,904f4592bf951791015316667bfc41967dbfaad748db0b971d2279ef0537f25b,"Hilberg, CSEL 55, Ep. 119, pp. 446–470",False,translate
+269,jerome,jerome.120,/letters/jerome/120/,99b42fcdc5b47c2ca4769fb9090426b7edde93b90a0e9a5ee47ed30b7aa089aa,"Hilberg, CSEL 55, Ep. 120, pp. 470–515",False,translate
+270,jerome,jerome.121,/letters/jerome/121/,5f04016bc2e393edda01652936466bdcd92b4a07aae35e0340034547f90eb0a5,"Hilberg, CSEL 56, Ep. 121, pp. 1–56",False,translate
+271,jerome,jerome.122,/letters/jerome/122/,1016c5c2cf6dc4a795d138f30f45bef98d328c156ddfaa2aeba334df99479a9b,"Hilberg, CSEL 56, Ep. 122, pp. 56–72",False,translate
+272,jerome,jerome.123,/letters/jerome/123/,13f1640199483cd133d235bb3b74ee6d21a9475d0938255b2c37072cde38d01f,"Hilberg, CSEL 56, Ep. 123, pp. 72–96",False,translate
+273,jerome,jerome.124,/letters/jerome/124/,ce996d963418134d5464622eac78cfd5ed27588f096ea1651959d31f50532afb,"Hilberg, CSEL 56, Ep. 124, pp. 96–118",False,translate
+274,jerome,jerome.125,/letters/jerome/125/,d02ec7f96a135398c212e329cddce82c3874ad97bac867bc1337eb9ff89537c5,"Hilberg, CSEL 56, Ep. 125, pp. 118–142",False,translate
+275,jerome,jerome.127,/letters/jerome/127/,1de45e2899e660c0b008b67221847651eef74b4662a719e372d4717b25f3b468,"Hilberg, CSEL 56, Ep. 127, pp. 145–156",False,translate
+276,jerome,jerome.128,/letters/jerome/128/,a9d97433e96e021065e45cbacc88e9743e7c2df57b8787711b48beaca3f723dd,"Hilberg, CSEL 56, Ep. 128, pp. 156–162",False,translate
+277,jerome,jerome.129,/letters/jerome/129/,62643311c030f0c55204d0533dd2b34edbecf0041c1fb9fccddccab2b22a5c7f,"Hilberg, CSEL 56, Ep. 129, pp. 162–175",False,translate
+279,jerome,jerome.133,/letters/jerome/133/,93cbc2fca9af298ee86ec41f6f7d5ef5aa8446c2ef1a497fd84c4202569b7efc,"Hilberg, CSEL 56, Ep. 133, pp. 241–260",False,translate
+285,jerome,jerome.140,/letters/jerome/140/,2247fb6913846a2395dbdbbc7455fc7d88862d063a8ed04b9e861fdf841cbe14,"Hilberg, CSEL 56, Ep. 140, pp. 269–290",False,translate
+286,jerome,jerome.144,/letters/jerome/144/,28b1a56848a1e2cfaf345e6650af47f87e8ab5ea5b80d2be88647c0a17df6a02,"Hilberg, CSEL 56, Ep. 144, pp. 294–306",False,translate
+289,jerome,jerome.147,/letters/jerome/147/,21bdd0c0137271567b7d1ccd792dda3a64c1dbfce3989c619788fb7aaded6ed5,"Hilberg, CSEL 56, Ep. 147, pp. 312–329",False,translate
+290,jerome,jerome.148,/letters/jerome/148/,b837ed907755270fed57cd1e8b384e389e58cdbc744d0e4fc18b4b36bfc802c2,"Hilberg, CSEL 56, Ep. 148, pp. 329–357",False,translate
+291,jerome,jerome.149,/letters/jerome/149/,e8ece8218c404eec3652a4ba985a09b25eb99557a66dbaa64f8991138cad5bf7,"Hilberg, CSEL 56, Ep. 149, pp. 357–363",False,translate
+4868,symmachus,symmachus.ep.1.24,/letters/symmachus/1024/,49f76cafb740f71cb7dcef54b545545bd9e7bdaaaf6c550cf6f229ae7a8194d2,"Seeck, MGH AA VI.1 (1883), Ep. 1.24, p. 14",False,translate
+4880,symmachus,symmachus.ep.1.36,/letters/symmachus/1036/,71fcb95bfe73ef15d301d62c1686a142b9746305c8ef4941d764c09971497f82,"Seeck, MGH AA VI.1 (1883), Ep. 1.36, p. 19",False,translate
+4890,symmachus,symmachus.ep.1.46,/letters/symmachus/1046/,2c50c87ccfbf2d1af22010e0556099e0784ff1978381288b104879004ed06b77,"Seeck, MGH AA VI.1 (1883), Ep. 1.46, p. 23",False,translate
+4892,symmachus,symmachus.ep.1.48,/letters/symmachus/1048/,212187c6292f0eb475187abbdb187b2a5211bf88bc21adcf567cc5fef7842c81,"Seeck, MGH AA VI.1 (1883), Ep. 1.48, p. 24",False,translate
+4936,symmachus,symmachus.ep.1.92,/letters/symmachus/1092/,cca199dafa7324e3cf11d6bded07b50e3dad03bae1bd4ddf812796e84d5ed43d,"Seeck, MGH AA VI.1 (1883), Ep. 1.92, p. 37",False,translate
+4942,symmachus,symmachus.ep.1.98,/letters/symmachus/1098/,75b5b23c26efef2a71f7714c631a548286c18e8215669c0225192f8cfb920310,"Seeck, MGH AA VI.1 (1883), Ep. 1.98, p. 39",False,translate
+5097,symmachus,symmachus.ep.3.49,/letters/symmachus/3049/,06d79ba5fd1f00b1c1e216a8aec098224612485b1eb91de994275160c53a7cb5,"Seeck, MGH AA VI.1 (1883), Ep. 3.49, p. 86",False,translate
+5101,symmachus,symmachus.ep.3.53,/letters/symmachus/3053/,47cfaf7087964e2b3eb5dd4cbae1898b94da9f9950ed362896464800e7318548,"Seeck, MGH AA VI.1 (1883), Ep. 3.53, p. 87",False,translate
+5113,symmachus,symmachus.ep.3.65,/letters/symmachus/3065/,3176c00e314fce1afb51a53ad485a370a87a429873de50923e5d8af6978e15c1,"Seeck, MGH AA VI.1 (1883), Ep. 3.65, p. 90",False,translate
+5119,symmachus,symmachus.ep.4.6,/letters/symmachus/4006/,2db5f34660539b5fc086327040d788d5a20f9a16aabcd72df4b0c731a2df498a,"Seeck, MGH AA VI.1 (1883), Ep. 4.6, p. 100",False,translate
+5127,symmachus,symmachus.ep.4.14,/letters/symmachus/4014/,feb3cb9010feac20d4d4d677e10c0adebf9f4a1e3ec7fe566daef8c99f4c0127,"Seeck, MGH AA VI.1 (1883), Ep. 4.14, p. 102",False,translate
+5131,symmachus,symmachus.ep.4.18,/letters/symmachus/4018/,014617adab19e842e2747f6bd9597ac7a3cd2842e151b22d95021dee1edfe3af,"Seeck, MGH AA VI.1 (1883), Ep. 4.18, p. 103",False,translate
+5135,symmachus,symmachus.ep.4.22,/letters/symmachus/4022/,66eeedaab1dcb20ff995008b8ab0abfba64e13211befccf1f4878e61eeec86a6,"Seeck, MGH AA VI.1 (1883), Ep. 4.22, p. 105",False,translate
+5147,symmachus,symmachus.ep.5.1,/letters/symmachus/5001/,de8726a5504ceee559ce62a38f07547e9566ffbdfb26f9df23a12a1a8b1eb12f,"Seeck, MGH AA VI.1 (1883), Ep. 5.1, p. 124",False,translate
+5152,symmachus,symmachus.ep.5.6,/letters/symmachus/5006/,d5f90e8080bebed5b81246658bb50fc02e5d317f438a67d47ff6f672215ae3d8,"Seeck, MGH AA VI.1 (1883), Ep. 5.6, p. 125",False,translate
+5196,symmachus,symmachus.ep.5.50,/letters/symmachus/5050/,ce87a66b626eb66b1a066907114e4553a9bcd4fc7ff895b15ed133c50b3853cb,"Seeck, MGH AA VI.1 (1883), Ep. 5.50, p. 137",False,translate
+5222,symmachus,symmachus.ep.5.76,/letters/symmachus/5076/,f8f68ea907e7b0f249a7370578057e7d50e7c20e1d106b7a0f57ab0e0b296ce0,"Seeck, MGH AA VI.1 (1883), Ep. 5.76, p. 146",False,translate
+5279,symmachus,symmachus.ep.6.56,/letters/symmachus/6056/,635a0a896efd7d5c0f211ff772a66ca210018ffae2080aae9e6c650b1bf653a2,"Seeck, MGH AA VI.1 (1883), Ep. 6.56, p. 169",False,translate
+5362,symmachus,symmachus.ep.7.54,/letters/symmachus/7054/,d13efe668816ea9a1f2b24e6837d92ff0ad54a3928e7223466444d5a50711337,"Seeck, MGH AA VI.1 (1883), Ep. 7.54, p. 192",False,translate
+5371,symmachus,symmachus.ep.7.63,/letters/symmachus/7063/,74e5fba936382fafb760d70d57e0d87eadf7f3677d14fed086728e6fcdedbcaf,"Seeck, MGH AA VI.1 (1883), Ep. 7.63, p. 194",False,translate
+5372,symmachus,symmachus.ep.7.64,/letters/symmachus/7064/,496966a456cd416d6faf4c9e09c3eb02bd65bec28263648cdb3383b1985cbd00,"Seeck, MGH AA VI.1 (1883), Ep. 7.64, p. 195",False,translate
+5379,symmachus,symmachus.ep.7.71,/letters/symmachus/7071/,30b5ddd284fba29c99b4bd05f671eb7fa22969371efaece5397377e13337aa7a,"Seeck, MGH AA VI.1 (1883), Ep. 7.71, p. 197",False,translate
+5381,symmachus,symmachus.ep.7.73,/letters/symmachus/7073/,7d221d4c6065087404a5dcb62e6b97d3686590749107139d61e9f07a98b359da,"Seeck, MGH AA VI.1 (1883), Ep. 7.73, p. 197",False,translate
+5395,symmachus,symmachus.ep.8.10,/letters/symmachus/8010/,1b0e0ae04d9fc76286b37cf4e8d828265a89405e65773a153bf634521d0d0b1f,"Seeck, MGH AA VI.1 (1883), Ep. 8.10, p. 217",False,translate
+5404,symmachus,symmachus.ep.8.19,/letters/symmachus/8019/,65a1ffc30b858e6f84f70165a6cc860847055106211d3d80627fd4777b47a5b0,"Seeck, MGH AA VI.1 (1883), Ep. 8.19, p. 219",False,translate
+5405,symmachus,symmachus.ep.8.20,/letters/symmachus/8020/,c8c77537bf3e6191ce3446d25dec65fda72bab8cb183b54fdf6b94b706de0ddc,"Seeck, MGH AA VI.1 (1883), Ep. 8.20, p. 220",False,translate
+5406,symmachus,symmachus.ep.8.21,/letters/symmachus/8021/,7dad8bb3c0f4a3b3ddcb459b457af50069c3e32a012b394120369400ebb2753a,"Seeck, MGH AA VI.1 (1883), Ep. 8.21, p. 220",False,translate
+5427,symmachus,symmachus.ep.9.16,/letters/symmachus/9016/,0461ddf7f2bc6c0399f964950ef940b18471c4e6c9f56c0760546001fa40feb6,"Seeck, MGH AA VI.1 (1883), Ep. 9.16, p. 239",False,translate
+5431,symmachus,symmachus.ep.9.20,/letters/symmachus/9020/,e643d5c0bd278a2e9147616624e852253487aea1fb37c8aa2c8e7086a2ab0ff5,"Seeck, MGH AA VI.1 (1883), Ep. 9.20, p. 241",False,translate
+5434,symmachus,symmachus.ep.9.23,/letters/symmachus/9023/,d6e9f49684d046bcf50af3a7d692e43e0a6512c509da690b01105ca60c771fc5,"Seeck, MGH AA VI.1 (1883), Ep. 9.23, p. 242",False,translate
+6490,synesius_cyrene,synesius.ep.4,/letters/synesius_cyrene/4/,e33b195ea158cc0303b6273bb1f27f529900c81aaf6dab25156f3d5428a26653,"Hercher, Epistolographi Graeci (1873), pp. 639-645",False,translate
+6504,synesius_cyrene,synesius.ep.18,/letters/synesius_cyrene/18/,a88377fc7461fc310ccced43701d7af073d101e26ce2c19b7428b68af55f301e,"Hercher, Epistolographi Graeci (1873), Synesius 18, pp. 650",False,translate
+6505,synesius_cyrene,synesius.ep.19,/letters/synesius_cyrene/19/,52dec728f124094bb98de5fbb10291c3b6335e865844c0147f45369cf735bd7c,"Hercher, Epistolographi Graeci (1873), Synesius 19, pp. 650",False,translate
+6515,synesius_cyrene,synesius.ep.29,/letters/synesius_cyrene/29/,12f9766389ffaaa9a461a1c27163ec43b750f4a189cbe9e8123edbcf86b88317,"Hercher, Epistolographi Graeci (1873), Synesius 29, pp. 652–653",False,translate
+6530,synesius_cyrene,synesius.ep.44,/letters/synesius_cyrene/44/,c6cbdbf656c2e048ed0719bdf472772384b18a5c363542dc7a43a35fb857b168,"Hercher, Epistolographi Graeci (1873), pp. 656-659",False,translate
+6533,synesius_cyrene,synesius.ep.47,/letters/synesius_cyrene/47/,a4e390cab4f082b1cf8203312979f2aa8a18c6f32ab22e939e56843a9ab3cb6d,"Hercher, Epistolographi Graeci (1873), Synesius 47, pp. 660",False,translate
+6536,synesius_cyrene,synesius.ep.50,/letters/synesius_cyrene/50/,50aaf444b1e6372e43eec05f4c6a4aaa89fa3477f890f628d3dda64654da390c,"Hercher, Epistolographi Graeci (1873), Synesius 50, pp. 661",False,translate
+6543,synesius_cyrene,synesius.ep.57,/letters/synesius_cyrene/57/,cc523966fcc8d0bf87f993cf4fc41916bbe0824ef2979ca495b8bcbbc6597bff,"Hercher, Epistolographi Graeci (1873), pp. 663-670",False,translate
+6544,synesius_cyrene,synesius.ep.58,/letters/synesius_cyrene/58/,52ab5cc03e018a3e1faae0722436bee1b14e82166274ce540ceef51c8ea2f9f8,"Hercher, Epistolographi Graeci (1873), Synesius 58, pp. 670–671",False,translate
+6553,synesius_cyrene,synesius.ep.67,/letters/synesius_cyrene/67/,8c182a65c8f6c9b7b214d1da7d477faf8d759992dc93252ca680f14b8965b343,"Hercher, Epistolographi Graeci (1873), pp. 675-682",False,translate
+6558,synesius_cyrene,synesius.ep.72,/letters/synesius_cyrene/72/,163e56aae6d5803e284cbf856e409c13a036ce708e70c63438a80dce726c5515,"Hercher, Epistolographi Graeci (1873), Synesius 72, pp. 683–684",False,translate
+6559,synesius_cyrene,synesius.ep.73,/letters/synesius_cyrene/73/,2bdf9c1ddc7a956523d701b0e44772dcae4447cb3384c1d78e7f3fe1e9a21d1d,"Hercher, Epistolographi Graeci (1873), Synesius 73, pp. 684–685",False,translate
+6564,synesius_cyrene,synesius.ep.78,/letters/synesius_cyrene/78/,807b2bb7c1bd7e44b94c9454123e614c80ae0dd2c5161274c0d79cd519ce5723,"Hercher, Epistolographi Graeci (1873), Synesius 78, pp. 686–687",False,translate
+6565,synesius_cyrene,synesius.ep.79,/letters/synesius_cyrene/79/,802ecd5baf7460756eb4b90f3df1a598e93c8073223650673b25d38bf7add3ed,"Hercher, Epistolographi Graeci (1873), pp. 687-690",False,translate
+6566,synesius_cyrene,synesius.ep.80,/letters/synesius_cyrene/80/,bd7ccbcbbe3fc713a2af4b16c17a601211cc85c67bd3614a4f11d76b2fc16ed6,"Hercher, Epistolographi Graeci (1873), Synesius 80, pp. 690",False,translate
+6581,synesius_cyrene,synesius.ep.95,/letters/synesius_cyrene/95/,9fe8d1dd961b9eacba57af92b992ff7f9fef15c192a6e9db00afcce16428ac94,"Hercher, Epistolographi Graeci (1873), Synesius 95, pp. 694–696",False,translate
+6587,synesius_cyrene,synesius.ep.101,/letters/synesius_cyrene/101/,971dcc6bf800b07b710a633d3dbce1adbddfa2a1444ce33dd7c316471ef5edf7,"Hercher, Epistolographi Graeci (1873), Synesius 101, pp. 698–699",False,translate
+8835,isidore_pelusium,isidore_pelusium.ep.478,/letters/isidore_pelusium/478/,d46e71457ef6844a9830632d64a8f0ad11b12a0be0cee7a3e5dd4e32ff5e17a3,"Migne, PG 78, II.131, col. 573C–D",False,translate
+17422,isidore_pelusium,isidore_pelusium.pg78.seq.0857,/letters/isidore_pelusium/new-857/,1f73c957e1d7b75c43837c0d60824a580fb72cd7a1d27e37f51901e36fc89afd,"Migne, PG 78 IV.118, col. 1193A",True,retranslate
+17926,isidore_pelusium,isidore_pelusium.pg78.seq.1361,/letters/isidore_pelusium/new-1361/,ebbac023ee6ad55dbde6d2ad0fe2bc4b367497a3b02dd6fe4708ca5a8863842f,"Migne, PG 78, Ep. 3.95",False,translate
+17940,isidore_pelusium,isidore_pelusium.pg78.seq.1375,/letters/isidore_pelusium/new-1375/,5fb3d0379a21707ede878a4eee365cf04efcf1749491baf6376b856514438603,"Migne, PG 78, Ep. 3.109",False,translate
+17941,isidore_pelusium,isidore_pelusium.pg78.seq.1376,/letters/isidore_pelusium/new-1376/,3bf1effd5f40f08688256cd2a5fff65e44b812b36cadbe9e0229a77ce71c889c,"Migne, PG 78, Ep. 3.294",False,translate
+17942,isidore_pelusium,isidore_pelusium.pg78.seq.1377,/letters/isidore_pelusium/new-1377/,dbc1bcb2a3b41202ab71af623ade72327049a001d661fd2927c94981dbb57941,"Migne, PG 78, Ep. 2.215",False,translate
+17944,isidore_pelusium,isidore_pelusium.pg78.seq.1379,/letters/isidore_pelusium/new-1379/,a40f10cddeb52332d3eff19cd3d6001ffc337b8142e46a0c36846b593e47ccaf,"Migne, PG 78, Ep. 2.48",False,translate
+17946,isidore_pelusium,isidore_pelusium.pg78.seq.1381,/letters/isidore_pelusium/new-1381/,2bb30ad150e68e5867fe321d4b8fd6b58923eac8f6375563f180f320fbe3f9a8,"Migne, PG 78, Ep. 5.290, cols. 1504D–1505D",False,translate
+17951,isidore_pelusium,isidore_pelusium.pg78.seq.1386,/letters/isidore_pelusium/new-1386/,33536c9db5c267d78142d1c079d20b6655c848c3b033ac77fd4b4f7b7d2e05d9,"Migne, PG 78, Ep. 2.179",False,translate
+17953,isidore_pelusium,isidore_pelusium.pg78.seq.1388,/letters/isidore_pelusium/new-1388/,99867b0cc114bd75ac7d8b658ea46e3561c0f01ac24bb0279c8f563115234949,"Migne, PG 78, Ep. 3.219",False,translate
+17956,isidore_pelusium,isidore_pelusium.pg78.seq.1391,/letters/isidore_pelusium/new-1391/,53ab72936d7309802ea96bcd71c3c9457e1d1ea28ed825a70eadfe91db4aa272,"Migne, PG 78, Ep. 2.37",False,translate
+17957,isidore_pelusium,isidore_pelusium.pg78.seq.1392,/letters/isidore_pelusium/new-1392/,d74038cb1f2b2d8a0934c6176a1cb0d44b0e4d4a491c4fd4085fa57438a7d9f2,"Migne, PG 78, Ep. 1.16",False,translate
+17961,isidore_pelusium,isidore_pelusium.pg78.seq.1396,/letters/isidore_pelusium/new-1396/,567997e8da79658cbc67c65dcf465cfb1d55d36a1bd95634dbaa73939d03efa2,"Migne, PG 78, Ep. 3.12",False,translate
+17972,isidore_pelusium,isidore_pelusium.pg78.seq.1407,/letters/isidore_pelusium/new-1407/,2ba5bcdbf0b001e731939f3c4597979e852605f430b4263834420f65226c1649,"Migne, PG 78, Ep. 2.270",False,translate
+17979,isidore_pelusium,isidore_pelusium.pg78.seq.1414,/letters/isidore_pelusium/new-1414/,a2396f3f28a82f411f5c9863f7e37385fb535f594570735fb55a125814f7ec14,"Migne, PG 78, Ep. 4.96, cols. 1157B–1161B",False,translate
+17988,isidore_pelusium,isidore_pelusium.pg78.seq.1423,/letters/isidore_pelusium/new-1423/,26081616256c41cb01a1fcacfea9fd3f9a98ff7ce08f1531461fcaa7c11fad55,"Migne, PG 78, Ep. 3.76",False,translate
