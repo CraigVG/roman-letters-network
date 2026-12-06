@@ -15,3 +15,7 @@ python3 -B data/source_maps/import_wave28/apply_wave28.py --root /path/to/checko
 Add `--rollback` to reverse the journal. The scratch replay changed 13 rows, a repeat changed zero, rollback restored the original catalogue fingerprint and ID sequences, and repeating rollback changed zero. The independent scratch rehearsal rejected a stale recipient and rolled back all preceding writes. Full-table comparisons found nine changed letter records, three new authors and one updated collection. SQLite integrity and foreign keys passed.
 
 The scholarly validator examined 10,965 translations before and 10,967 after. Errors remained at zero, warnings fell from 4,393 to 4,392 and reviewed false positives remained at 14.
+
+## Publication
+
+Content commit `e8bb659b24dcd20aa2ff2325e5926b51bed52c5e` passed the Node 22.23.5 production build. All 18,143 prior routes remain. The two new readers and three new author profiles bring the total to 18,148. All 673 untranslated exceptions were tracked. Both backups matched wave 27’s 32,398 files. Both published roots matched all 32,403 files in the new export. All 22 baseline and 32 post-deployment HTTPS checks matched their exports byte for byte. [Deployment evidence](deployment.json)

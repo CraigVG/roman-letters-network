@@ -1,0 +1,350 @@
+{
+  "content_commit": "e8bb659b24dcd20aa2ff2325e5926b51bed52c5e",
+  "previous_receipt": "f2b6fdb3665b1484b575ec9d95c71039e11cf423",
+  "verified_utc": "2026-12-06T14:37:34.887152+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32403,
+    "bytes": 1377284764,
+    "sha256": "f5e724fb88a7b45818cdba95458f1307d43b8b42f4c51fddcdb26e0c6d3c36d1"
+  },
+  "prior_manifest": {
+    "files": 32398,
+    "bytes": 1377303369,
+    "sha256": "246393f45897543d473a954d87a611b3eaed4af946682a2dff7783f1da39dc29"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave28-f2b6fdb",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave28-f2b6fdb"
+  },
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4393,
+      "REVIEWED FALSE POSITIVES": 14,
+      "translations": 10965
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4392,
+      "REVIEWED FALSE POSITIVES": 14,
+      "translations": 10967
+    }
+  },
+  "payload_sha256": "3c64d46ba26cf0c84847ea38b63927314d6e0cc9fd128e7aa0a6a0c6a7d4f3c3",
+  "journal_sha256": "7b8649a43c485fb212c72639c156afaeb7a79b3554dd2710cb0ee37780f4c233",
+  "changed_rows": {
+    "letters": 9,
+    "authors": 3,
+    "collections": 1,
+    "people_mentioned": 0,
+    "places_mentioned": 0
+  },
+  "holds": {},
+  "navigation": {
+    "/letters/theodore_studite/495/": [
+      "494",
+      "496"
+    ],
+    "/letters/theodore_studite/496/": [
+      "495",
+      "497"
+    ],
+    "/letters/theodore_studite/497/": [
+      "496",
+      "498"
+    ],
+    "/letters/theodore_studite/520/": [
+      "519",
+      "521"
+    ],
+    "/letters/theodore_studite/521/": [
+      "520",
+      "522"
+    ],
+    "/letters/theodore_studite/522/": [
+      "521",
+      "523"
+    ]
+  },
+  "integrity": "ok",
+  "foreign_key_violations": 0,
+  "routes_before": 18143,
+  "routes_after": 18148,
+  "queued_exceptions": 673,
+  "untracked": 0,
+  "before_live": [
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/",
+      "status": 200,
+      "sha256": "aac5bc577ef1dcfb7911d8aa7217a7e2081e4238a6faaf1c31760bd4e36c4d3e"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/41/",
+      "status": 200,
+      "sha256": "815761e2d4ee7d3ca290dc154ec1e456866250aaf7c6746399b8940ab5720317"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/495/",
+      "status": 200,
+      "sha256": "8cd06278e467ebc7d38a42b069957e93ec2ca0092f79f5520a88edc3264ee986"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/497/",
+      "status": 200,
+      "sha256": "23eb091072630a82fa0643b45aeca7a4e5523ce69fb084f2a03b26ed04138ea3"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/520/",
+      "status": 200,
+      "sha256": "8bdbcaa8eff5d16771bd52d3497a9cd5b9b9c9b4ff7295a37f967a418d1f238f"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/522/",
+      "status": 200,
+      "sha256": "e1854f12789478958b493e053051a20944bf07c0f326e4be3f2e7f8158bcd12d"
+    },
+    {
+      "url": "https://romanletters.org/letters/jerome/4/",
+      "status": 200,
+      "sha256": "19cd0b4ae0d8e2640880051f75c1c582ba24fb20429670525618c242692a8986"
+    },
+    {
+      "url": "https://romanletters.org/letters/jerome/5/",
+      "status": 200,
+      "sha256": "0a4079bea5e83b434b6604b3d02de5a7e58990d3f061258529a60a07836f1b52"
+    },
+    {
+      "url": "https://romanletters.org/letters/jerome/9/",
+      "status": 200,
+      "sha256": "9edccc3ab9c6b9d4818ec075fd9bd0dec926a609c124f280cb93ce143e8d8f9e"
+    },
+    {
+      "url": "https://romanletters.org/letters/jerome/17/",
+      "status": 200,
+      "sha256": "fd668bf5714f2cb20865947792ff5270ddd1f6955ee6fe88d63a7b2ab64785e2"
+    },
+    {
+      "url": "https://romanletters.org/letters/jerome/68/",
+      "status": 200,
+      "sha256": "bae4ab24e8e636fe992df71fcdf45f4a49a215ab2b04537af828fb2f8af10481"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/",
+      "status": 200,
+      "sha256": "aac5bc577ef1dcfb7911d8aa7217a7e2081e4238a6faaf1c31760bd4e36c4d3e"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/41/",
+      "status": 200,
+      "sha256": "815761e2d4ee7d3ca290dc154ec1e456866250aaf7c6746399b8940ab5720317"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/495/",
+      "status": 200,
+      "sha256": "8cd06278e467ebc7d38a42b069957e93ec2ca0092f79f5520a88edc3264ee986"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/497/",
+      "status": 200,
+      "sha256": "23eb091072630a82fa0643b45aeca7a4e5523ce69fb084f2a03b26ed04138ea3"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/520/",
+      "status": 200,
+      "sha256": "8bdbcaa8eff5d16771bd52d3497a9cd5b9b9c9b4ff7295a37f967a418d1f238f"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/522/",
+      "status": 200,
+      "sha256": "e1854f12789478958b493e053051a20944bf07c0f326e4be3f2e7f8158bcd12d"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/jerome/4/",
+      "status": 200,
+      "sha256": "19cd0b4ae0d8e2640880051f75c1c582ba24fb20429670525618c242692a8986"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/jerome/5/",
+      "status": 200,
+      "sha256": "0a4079bea5e83b434b6604b3d02de5a7e58990d3f061258529a60a07836f1b52"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/jerome/9/",
+      "status": 200,
+      "sha256": "9edccc3ab9c6b9d4818ec075fd9bd0dec926a609c124f280cb93ce143e8d8f9e"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/jerome/17/",
+      "status": 200,
+      "sha256": "fd668bf5714f2cb20865947792ff5270ddd1f6955ee6fe88d63a7b2ab64785e2"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/jerome/68/",
+      "status": 200,
+      "sha256": "bae4ab24e8e636fe992df71fcdf45f4a49a215ab2b04537af828fb2f8af10481"
+    }
+  ],
+  "after_live": [
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/",
+      "status": 200,
+      "sha256": "325c4072697c1feb4fbae84f6d3191f02f5061fcb7d08e66a7b187ed2470ff24"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/41/",
+      "status": 200,
+      "sha256": "ee49ec4c6fe3b3f24d69fc927fa8112aa9f2cc25434f869e6a560607307804d5"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/495/",
+      "status": 200,
+      "sha256": "e14fbb732140ccec49c90e0d021c699fbc784a41cbc959142134282de37d4080"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/496/",
+      "status": 200,
+      "sha256": "4465cf506c6b71f7d98202bd090e5c28fd0bb5d1da80a9cb416d4bda80ad29c2"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/497/",
+      "status": 200,
+      "sha256": "789dc6f5b3ea8e4f858ce86719b19c17eaadeac0fdd130396a51f7f8978cdcb5"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/520/",
+      "status": 200,
+      "sha256": "7213a544cd36854441fe5b5c352c53dae974e8a02ab3b034e0f518e58d728a93"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/521/",
+      "status": 200,
+      "sha256": "ac691e9156558198f3d0466a5f4a069f965cb91791aa9022364e6720a498de57"
+    },
+    {
+      "url": "https://romanletters.org/letters/theodore_studite/522/",
+      "status": 200,
+      "sha256": "71bed0696cd6a9d880310f886823148992b3f7cd55b74a7641ac48cf65d40c1b"
+    },
+    {
+      "url": "https://romanletters.org/letters/jerome/4/",
+      "status": 200,
+      "sha256": "a04684d575f1894f6a0fec73cf2f808c8e4d5ecb0263ee1cc483e736b05ba150"
+    },
+    {
+      "url": "https://romanletters.org/letters/jerome/5/",
+      "status": 200,
+      "sha256": "d2e74947b8150131ca64869af9d09cef6f0e5bd66aabff545ab763f99c5f4326"
+    },
+    {
+      "url": "https://romanletters.org/letters/jerome/9/",
+      "status": 200,
+      "sha256": "8ed1b73fb69e32c03259cf52d9fb778159e16afbb1c8c43eb8a14e77f97899d7"
+    },
+    {
+      "url": "https://romanletters.org/letters/jerome/17/",
+      "status": 200,
+      "sha256": "0e554c5800ed7e148fca9c5325d212ef4e35c6d12f2a3b1850115ca9f3f675ff"
+    },
+    {
+      "url": "https://romanletters.org/letters/jerome/68/",
+      "status": 200,
+      "sha256": "09e7e74aaf9269158e31b7c942a3e55854efe2c67f82a530abc6f78977ad9b77"
+    },
+    {
+      "url": "https://romanletters.org/authors/florentinus-of-jerusalem/",
+      "status": 200,
+      "sha256": "a1f2c0cf02d1c4220e84a93843af02c312646a4f198e73e8e8ff50692865bc38"
+    },
+    {
+      "url": "https://romanletters.org/authors/chrysocomas-of-aquileia/",
+      "status": 200,
+      "sha256": "ef2a3ca20111a3294c915ceb00c03cec4cd10319968e06b7efe21579584edb53"
+    },
+    {
+      "url": "https://romanletters.org/authors/mark-of-chalcis/",
+      "status": 200,
+      "sha256": "cd239699b43190ef563d8be908a2466aea2687b6ce665c4ec5065f81eeeed56d"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/",
+      "status": 200,
+      "sha256": "325c4072697c1feb4fbae84f6d3191f02f5061fcb7d08e66a7b187ed2470ff24"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/41/",
+      "status": 200,
+      "sha256": "ee49ec4c6fe3b3f24d69fc927fa8112aa9f2cc25434f869e6a560607307804d5"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/495/",
+      "status": 200,
+      "sha256": "e14fbb732140ccec49c90e0d021c699fbc784a41cbc959142134282de37d4080"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/496/",
+      "status": 200,
+      "sha256": "4465cf506c6b71f7d98202bd090e5c28fd0bb5d1da80a9cb416d4bda80ad29c2"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/497/",
+      "status": 200,
+      "sha256": "789dc6f5b3ea8e4f858ce86719b19c17eaadeac0fdd130396a51f7f8978cdcb5"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/520/",
+      "status": 200,
+      "sha256": "7213a544cd36854441fe5b5c352c53dae974e8a02ab3b034e0f518e58d728a93"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/521/",
+      "status": 200,
+      "sha256": "ac691e9156558198f3d0466a5f4a069f965cb91791aa9022364e6720a498de57"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/522/",
+      "status": 200,
+      "sha256": "71bed0696cd6a9d880310f886823148992b3f7cd55b74a7641ac48cf65d40c1b"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/jerome/4/",
+      "status": 200,
+      "sha256": "a04684d575f1894f6a0fec73cf2f808c8e4d5ecb0263ee1cc483e736b05ba150"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/jerome/5/",
+      "status": 200,
+      "sha256": "d2e74947b8150131ca64869af9d09cef6f0e5bd66aabff545ab763f99c5f4326"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/jerome/9/",
+      "status": 200,
+      "sha256": "8ed1b73fb69e32c03259cf52d9fb778159e16afbb1c8c43eb8a14e77f97899d7"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/jerome/17/",
+      "status": 200,
+      "sha256": "0e554c5800ed7e148fca9c5325d212ef4e35c6d12f2a3b1850115ca9f3f675ff"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/letters/jerome/68/",
+      "status": 200,
+      "sha256": "09e7e74aaf9269158e31b7c942a3e55854efe2c67f82a530abc6f78977ad9b77"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/authors/florentinus-of-jerusalem/",
+      "status": 200,
+      "sha256": "a1f2c0cf02d1c4220e84a93843af02c312646a4f198e73e8e8ff50692865bc38"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/authors/chrysocomas-of-aquileia/",
+      "status": 200,
+      "sha256": "ef2a3ca20111a3294c915ceb00c03cec4cd10319968e06b7efe21579584edb53"
+    },
+    {
+      "url": "https://scholarly.romanletters.org/authors/mark-of-chalcis/",
+      "status": 200,
+      "sha256": "cd239699b43190ef563d8be908a2466aea2687b6ce665c4ec5065f81eeeed56d"
+    }
+  ]
+}
