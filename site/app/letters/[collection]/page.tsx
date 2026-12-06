@@ -118,7 +118,7 @@ export default async function CollectionPage({ params }: Props) {
               className="group block py-3 hover:bg-theme-surface transition-colors -mx-3 px-3 rounded"
             >
               <div className="flex items-start gap-3 overflow-hidden">
-                <span className="text-xs text-theme-muted tabular-nums shrink-0 mt-0.5 w-12 text-right">
+                <span className={`text-xs text-theme-muted tabular-nums shrink-0 mt-0.5 text-right ${slug === 'hormisdas' ? 'w-20' : 'w-12'}`}>
                   #{getLetterDisplayNumber(letter)}
                 </span>
                 <div className="min-w-0 flex-1">

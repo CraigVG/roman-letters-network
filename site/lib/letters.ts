@@ -7,6 +7,7 @@ import { getDb } from './db';
 export interface LetterParam {
   collection: string;
   number: string;
+  label?: string;
 }
 
 export interface LetterRouteFields {
@@ -82,6 +83,10 @@ export function getLetterHref(letter: LetterRouteFields): string {
 
 export function getLetterDisplayNumber(letter: LetterRouteFields): string {
   const routeSegment = getLetterRouteSegment(letter);
+  if (letter.collection === 'hormisdas') {
+    const ref = letter.ref_id?.match(/^hormisdas\.ep\.(avellana|thiel)\.(\d+)$/);
+    if (ref) return (ref[1] === 'avellana' ? 'Günther ' : 'Thiel ') + ref[2];
+  }
   if (letter.collection === 'symmachus' && letter.book === 9 && letter.letter_number >= 9068 && letter.letter_number <= 9086) {
     return `IX.${letter.letter_number - 9000}`;
   }
@@ -219,12 +224,13 @@ export function getLettersByCollection(collection: string): LetterSummary[] {
        LEFT JOIN authors s ON s.id = l.sender_id
        LEFT JOIN authors r ON r.id = l.recipient_id
        WHERE l.collection = ?
-       -- Innocent's PL 20 references give the edition order. Keep its earlier
-       -- Avellana block first and its permanent numeric routes independent.
+       -- Retain the Avellana block first in both collections, independently of URL numbers.
        ORDER BY l.book,
-         CASE WHEN l.ref_id GLOB 'innocent_i.ep.pl20.[0-9]*' THEN 1 ELSE 0 END,
+         CASE WHEN l.ref_id GLOB 'innocent_i.ep.pl20.[0-9]*' OR l.ref_id GLOB 'hormisdas.ep.thiel.[0-9]*' THEN 1 ELSE 0 END,
          CASE WHEN l.ref_id GLOB 'innocent_i.ep.pl20.[0-9]*'
            THEN CAST(substr(l.ref_id, length('innocent_i.ep.pl20.') + 1) AS INTEGER)
+           WHEN l.ref_id GLOB 'hormisdas.ep.avellana.[0-9]*' THEN CAST(substr(l.ref_id, length('hormisdas.ep.avellana.') + 1) AS INTEGER)
+           WHEN l.ref_id GLOB 'hormisdas.ep.thiel.[0-9]*' THEN CAST(substr(l.ref_id, length('hormisdas.ep.thiel.') + 1) AS INTEGER)
            ELSE l.letter_number END, l.letter_number`,
     )
     .all(collection) as LetterSummary[];
@@ -301,10 +307,10 @@ export function getAdjacentLetters(
 
   return {
     prev: prev
-      ? { collection: prev.collection, number: getLetterRouteSegment(prev) }
+      ? { collection: prev.collection, number: getLetterRouteSegment(prev), label: collection === 'hormisdas' ? getLetterDisplayNumber(prev) : undefined }
       : null,
     next: next
-      ? { collection: next.collection, number: getLetterRouteSegment(next) }
+      ? { collection: next.collection, number: getLetterRouteSegment(next), label: collection === 'hormisdas' ? getLetterDisplayNumber(next) : undefined }
       : null,
   };
 }

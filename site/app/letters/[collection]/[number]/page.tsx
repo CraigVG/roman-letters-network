@@ -390,7 +390,7 @@ export default async function LetterPage({ params }: Props) {
             >
               <span className="text-xs text-theme-muted group-hover:text-theme-accent transition-colors">&larr; Previous</span>
               <span className="text-sm font-medium text-theme-text group-hover:text-theme-accent transition-colors">
-                Letter {adjacent.prev.number}
+                Letter {adjacent.prev.label ?? adjacent.prev.number}
               </span>
             </Link>
           ) : (
@@ -412,7 +412,7 @@ export default async function LetterPage({ params }: Props) {
             >
               <span className="text-xs text-theme-muted group-hover:text-theme-accent transition-colors">Next &rarr;</span>
               <span className="text-sm font-medium text-theme-text group-hover:text-theme-accent transition-colors">
-                Letter {adjacent.next.number}
+                Letter {adjacent.next.label ?? adjacent.next.number}
               </span>
             </Link>
           ) : (
