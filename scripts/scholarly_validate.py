@@ -7,6 +7,9 @@ Designed to catch obvious issues before the LLM reviewer sees them.
 Run: python scripts/scholarly_validate.py [--collection NAME] [--fix]
 """
 
+import hashlib
+import json
+from pathlib import Path
 import re
 import sqlite3
 import sys
@@ -124,12 +127,22 @@ def main():
     rows = cur.fetchall()
     print(f"Validating {len(rows)} translations...")
 
+    reviews_path = Path(__file__).resolve().parents[1] / "data/source_maps/import_wave9/reviewed_validator_findings.json"
+    reviews = json.loads(reviews_path.read_text())
+    reviewed = []
     errors = []
     warnings = []
 
     for row_id, coll, lnum, modern, latin, english, sender, recipient in rows:
         issues = validate_translation(modern, latin, english, sender, recipient)
+        review = reviews.get(str(row_id))
+        if review and (hashlib.sha256(modern.encode()).hexdigest() != review["english_sha256"]
+                       or hashlib.sha256((latin or "").encode()).hexdigest() != review["source_sha256"]):
+            review = None
         for severity, issue in issues:
+            if review and severity == 'ERROR' and issue in review["findings"]:
+                reviewed.append((row_id, issue, review["reason"]))
+                continue
             entry = (row_id, coll, lnum, severity, issue)
             if severity == 'ERROR':
                 errors.append(entry)
@@ -148,6 +161,11 @@ def main():
         print(f"  [{coll}/{lnum}] (id={row_id}): {issue}")
     if len(warnings) > 30:
         print(f"  ... and {len(warnings) - 30} more")
+
+    if reviewed:
+        print(f"\nREVIEWED FALSE POSITIVES: {len(reviewed)}")
+        for row_id, issue, reason in reviewed:
+            print(f"  [id={row_id}] {issue}: {reason}")
 
     if args.fix and errors:
         print(f"\nRemoving {len(errors)} ERROR translations...")

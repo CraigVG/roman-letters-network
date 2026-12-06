@@ -1,0 +1,107 @@
+{
+  "181": {
+    "english_sha256": "a065ea802c370ae5577407d5bcbc97c9d5ff8565774d8988855e14110830f0ce",
+    "source_sha256": "e7e427dbab0d663b4c9c41bdd6d5b38120cdd565c708e05ce23233068bbdd7d4",
+    "findings": [
+      "Contains untranslated Greek (9 passages)"
+    ],
+    "reason": "Jerome compares the Greek petitions and particles with English renderings of the psalm."
+  },
+  "182": {
+    "english_sha256": "66e10eb76b5ed07509ab64a247f576a79ab5bf7f549eea86b94deee61ce48c24",
+    "source_sha256": "b287acd01ce9d5cd541e795e443d2d1ff56bedd7d28151fd44996917a8655e19",
+    "findings": [
+      "Contains untranslated Greek (4 passages)"
+    ],
+    "reason": "The Greek clause quotes the wording of the division of the father's property."
+  },
+  "190": {
+    "english_sha256": "5992f89b1c49d4391611f88ab336f9978d3c485b7687551fb9f3068200962f14",
+    "source_sha256": "d7ff1e8f67eefe09f0b97c402a121616a8d76bd2ac4ded0560f2d786ac57df2d",
+    "findings": [
+      "Contains untranslated Greek (11 passages)"
+    ],
+    "reason": "The Greek terms are alternative names for items of priestly clothing."
+  },
+  "195": {
+    "english_sha256": "18b37ef46ad65d6926656c82dce7b0961a29576c2becbd6ba130d3cdeca3b4c4",
+    "source_sha256": "9b4b0ac8ff967d66816dea0bf802c806ac2d08a912dfc5c353c13859fbe6f4ea",
+    "findings": [
+      "Contains untranslated Greek (10 passages)"
+    ],
+    "reason": "The letter compares Aquila, Symmachus and other Greek renderings of the psalm."
+  },
+  "197": {
+    "english_sha256": "e0c85eef086bce4a725520f67d1274e2aa0cc317fa4062c175a754cd133424b2",
+    "source_sha256": "0716c6acd810f4ed3ec95b66a850ffc9e21719eee6b5ba05f503c96d8972e02b",
+    "findings": [
+      "Contains untranslated Greek (8 passages)"
+    ],
+    "reason": "Aquila's Greek sentence about the Israelites leaving Egypt is followed by its English translation."
+  },
+  "216": {
+    "english_sha256": "efebaba5b101ec23495875e6b53606500f3ab2e4ed2d4e23e79bd3095cf4bc9a",
+    "source_sha256": "3a2e35a9081fed94c381b99703c205571a1d3fb1f036446c828d21e4892c1ead",
+    "findings": [
+      "Contains untranslated Greek (4 passages)"
+    ],
+    "reason": "The Greek words distinguish meanings of evil, affliction and human kindness."
+  },
+  "217": {
+    "english_sha256": "8eaf159208acfa88e30c6ac75c0699f139e0717e3ad65dd9ac93e565067b4bd1",
+    "source_sha256": "a200c64824b017d4d2d9fdb90f72b60739edfa8a09b131f0922a2433d72e8a54",
+    "findings": [
+      "Contains untranslated Greek (14 passages)"
+    ],
+    "reason": "Jerome quotes Greek words, constructions and inflections as examples of translation practice."
+  },
+  "225": {
+    "english_sha256": "e50d52e0ada5242a8bc3ef68db4ffa959b015f4f11689ea133dff534774bd405",
+    "source_sha256": "2de59acbd1c890115f13d076ead96f5e34ec5041c50644c6a9372db295fa0ad0",
+    "findings": [
+      "Contains untranslated Greek (7 passages)"
+    ],
+    "reason": "The Greek lemmata identify variant readings in the exposition of the psalm."
+  },
+  "229": {
+    "english_sha256": "3da5ddee76101b5668e8af6ec89a1d83c23eae8c93d5c29277a6a78455d06db7",
+    "source_sha256": "6a98259c297f6a4bb78c732c10640fe2e94992c9c7d14c103e04b6d177edbee3",
+    "findings": [
+      "Contains untranslated Greek (5 passages)"
+    ],
+    "reason": "The line of Greek hexameter follows its English rendering."
+  },
+  "237": {
+    "english_sha256": "4089d486cf5a73fc1cc64f247cd778b46585f9fc797cfd269f7035a45e6f9ee5",
+    "source_sha256": "09608720d705f77a8194cc02968b3e3b894fc2a14f0069f29c230860cbcb5d29",
+    "findings": [
+      "Contains untranslated Greek (5 passages)"
+    ],
+    "reason": "Jerome explains the meanings of the stations' names using Greek equivalents."
+  },
+  "260": {
+    "english_sha256": "d4408acf9327b6ffbd0147c3c32238dc58372c5d5fa863a2c66a4308a3b4c4d8",
+    "source_sha256": "151d488eaddf2381c65014d5e656e5ed32ecc26ee723a464139d163e869aca3b",
+    "findings": [
+      "Contains placeholder: \"to be translated\"",
+      "Contains untranslated Greek (304 passages)"
+    ],
+    "reason": "Jerome answers questions about readings in the Psalms. Greek words and short clauses are cited throughout the English exposition. The phrase 'to be translated' introduces the proposed rendering 'and they embittered him'."
+  },
+  "270": {
+    "english_sha256": "2dc8293851669990d14694a7d9e9c7e5dd772caa454dd86d62968aa09908068a",
+    "source_sha256": "12ebf4c0b2c109ab38b75bb10aa38a613a20dd6247e95684b6427e7745f3548d",
+    "findings": [
+      "Contains untranslated Greek (17 passages)"
+    ],
+    "reason": "The letter discusses Greek vocabulary and quotes scriptural expressions with their English meanings."
+  },
+  "285": {
+    "english_sha256": "4c2e45dea2a35fac99436f5a83bb43d7132deb32d2a1db8297fa3201e0fbf1ea",
+    "source_sha256": "975fe72b1404c352c5d091826374413d8da6f148cfc038fcf747bbf478aed992",
+    "findings": [
+      "Contains untranslated Greek (3 passages)"
+    ],
+    "reason": "Three Greek terms illustrate lexical choices and are explained in the surrounding English."
+  }
+}
