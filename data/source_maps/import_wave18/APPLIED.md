@@ -25,3 +25,7 @@ For database rollback pass `--root PATH --rollback` to the apply command on a re
 ## Validation
 
 A complete database comparison found exactly 80 changed modern English fields. All 160 pre-import HTTPS checks matched wave 17. SQLite integrity and foreign keys passed. The scholarly validator returned zero errors and 14 previously reviewed false positives. Warnings declined from 4,391 to 4,390; the restored heading of Cassiodorus V.43 names Thrasamund and resolves its missing-name warning. Step 5 recorded 673 queued exceptions, zero untracked, zero headers, zero very short translations and zero duplicate groups above two copies.
+
+## Publication
+
+Content commit `d9ffe6a1eb30e04bcf8f8bb464f50ba64e0c99fa` passed the Node 22.23.5 production build. The export retained all 18,140 directory indexes. Each independent backup matched wave 17’s 32,392-file manifest. After rsync, all 32,391 files in each document root matched the verified export. All 160 HTTPS checks returned the expected reader bytes, including the Marcellus letter, the estate condition and all 15 dateline restorations on each domain. See `deployment.json` for URLs, response digests and backup locations.
