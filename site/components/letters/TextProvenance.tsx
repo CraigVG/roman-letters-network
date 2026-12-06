@@ -1,3 +1,4 @@
+import type { EnglishWitnessKind } from '@/lib/englishWitness';
 import type { LetterFull, CollectionInfo } from '@/lib/letters';
 import { getLetterHref } from '@/lib/letters';
 import { getTextProvenance } from '@/lib/provenance';
@@ -5,14 +6,18 @@ import { getTextProvenance } from '@/lib/provenance';
 interface TextProvenanceProps {
   letter: LetterFull;
   collection?: CollectionInfo;
+  englishWitness?: EnglishWitnessKind;
 }
 
-export function TextProvenance({ letter, collection }: TextProvenanceProps) {
+export function TextProvenance({ letter, collection, englishWitness }: TextProvenanceProps) {
   const provenance = getTextProvenance(letter, collection);
   const letterPath = getLetterHref(letter);
 
   const rows = [
-    ['Translation', provenance.translationLabel],
+    [englishWitness && letter.modern_english ? 'Modern English' : 'Translation',
+     englishWitness === 'project' && !letter.modern_english ? 'Roman Letters project, AI-assisted translation' : provenance.translationLabel],
+    ...(englishWitness && letter.modern_english ? [['Additional English', englishWitness === 'project'
+      ? 'Roman Letters project, AI-assisted translation' : 'E. S. Shuckburgh, published translation']] : []),
     ['Source type', provenance.sourceType],
     ['Original text', provenance.originalStatus],
     ['Review status', provenance.reviewStatus],

@@ -20,6 +20,7 @@ import { getLetterRevisions } from '@/lib/letter-revisions';
 import { formatApproxYear } from '@/lib/date-format';
 import { TextProvenance } from '@/components/letters/TextProvenance';
 import { RevisionHistory } from '@/components/letters/RevisionHistory';
+import { englishWitnessKind } from '@/lib/englishWitness';
 import { VersionTabs } from './VersionTabs';
 
 interface Props {
@@ -108,6 +109,7 @@ export default async function LetterPage({ params }: Props) {
   const manuscriptSourceUrl =
     manuscriptUrl && manuscriptUrl !== sourceUrl ? manuscriptUrl : null;
   const revisions = getLetterRevisions(letter);
+  const englishWitness = englishWitnessKind(letter.id, letter.english_text);
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8" data-pagefind-body>
@@ -241,7 +243,7 @@ export default async function LetterPage({ params }: Props) {
 
       {/* Version tabs + letter content */}
       <section>
-        <TextProvenance letter={letter} collection={collection} />
+        <TextProvenance letter={letter} collection={collection} englishWitness={englishWitness} />
         <VersionTabs
           modernEnglish={letter.modern_english}
           english={letter.english_text}
@@ -249,7 +251,13 @@ export default async function LetterPage({ params }: Props) {
           sourceUrl={sourceUrl}
           translationSource={letter.translation_source}
           translationUrl={letter.translation_url}
+          englishWitness={englishWitness}
         />
+        {letter.id === 7687 && englishWitness === 'project' && (
+          <a className="text-sm text-theme-accent hover:underline" href="/data/alcuin-20-browne.txt">
+            G. F. Browne’s abridged English translation (1908)
+          </a>
+        )}
       </section>
 
       {/* Source links */}
