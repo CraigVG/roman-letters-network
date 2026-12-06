@@ -1,29 +1,16 @@
 id,collection,action,modern_present,already_in_quarantine,reason
 28,augustine_hippo,prepare audited translation from verified witness,False,False,2C#1 L28 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-34,augustine_hippo,prepare audited translation from verified witness,False,True,2B#1 audited retranslation request
-35,augustine_hippo,prepare audited translation from verified witness,False,True,2B#2 audited retranslation request
-38,augustine_hippo,prepare audited translation from verified witness,False,True,2B#3 audited retranslation request
-68,augustine_hippo,prepare audited translation from verified witness,False,True,2B#4 audited retranslation request
-74,augustine_hippo,prepare audited translation from verified witness,False,True,2B#5 audited retranslation request
-76,augustine_hippo,prepare audited translation from verified witness,False,True,2B#6 audited retranslation request
-80,augustine_hippo,prepare audited translation from verified witness,False,True,2B#7 audited retranslation request
 82,augustine_hippo,prepare audited translation from verified witness,False,True,2B#9 audited retranslation request
-85,augustine_hippo,prepare audited translation from verified witness,False,True,2B#10 audited retranslation request
 88,augustine_hippo,prepare audited translation from verified witness,False,True,2B#11 audited retranslation request
 90,augustine_hippo,prepare audited translation from verified witness,False,True,2B#12 audited retranslation request
-92,augustine_hippo,prepare audited translation from verified witness,False,True,2B#13 audited retranslation request
 95,augustine_hippo,prepare audited translation from verified witness,False,True,2B#14 audited retranslation request
 101,augustine_hippo,prepare audited translation from verified witness,False,True,2B#15 audited retranslation request
-128,augustine_hippo,prepare audited translation from verified witness,False,True,2B#16 audited retranslation request
 129,augustine_hippo,prepare audited translation from verified witness,False,True,2B#18 audited retranslation request
 131,augustine_hippo,prepare audited translation from verified witness,False,True,2B#20 audited retranslation request
 134,augustine_hippo,prepare audited translation from verified witness,False,True,2C#2 L134 needs retranslation
-135,augustine_hippo,prepare audited translation from verified witness,False,True,2B#21 audited retranslation request
 138,augustine_hippo,prepare audited translation from verified witness,False,True,2B#23 audited retranslation request
 144,augustine_hippo,prepare audited translation from verified witness,False,True,2B#25 audited retranslation request
 147,augustine_hippo,prepare audited translation from verified witness,False,True,2B#27 audited retranslation request
-151,augustine_hippo,prepare audited translation from verified witness,False,True,2B#28 audited retranslation request
-156,augustine_hippo,prepare audited translation from verified witness,False,True,2B#29 audited retranslation request
 158,augustine_hippo,prepare audited translation from verified witness,False,True,2B#31 audited retranslation request
 296,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 299,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
@@ -45,7 +32,6 @@ id,collection,action,modern_present,already_in_quarantine,reason
 425,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 431,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 438,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-440,gregory_great,prepare audited translation from verified witness,False,True,2C#22 L440 needs retranslation
 444,gregory_great,prepare audited translation from verified witness,False,False,2C#23 L444 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 445,sidonius_apollinaris,review canonical L4749 before translating alias,True,False,Source changed; review surviving English against the canonical witness
 446,sidonius_apollinaris,review canonical L4750 before translating alias,True,False,Source changed; review surviving English against the canonical witness
@@ -86,10 +72,8 @@ id,collection,action,modern_present,already_in_quarantine,reason
 598,gregory_great,prepare audited translation from verified witness,False,False,2C#60 L598 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 609,gregory_great,prepare audited translation from verified witness,False,False,2C#62 L609 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 613,gregory_great,prepare audited translation from verified witness,False,False,2C#63 L613 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-669,gregory_great,prepare audited translation from verified witness,False,True,2C#65 L669 needs retranslation
 714,gregory_great,prepare audited translation from verified witness,False,False,2C#68 L714 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 725,gregory_great,prepare audited translation from verified witness,False,False,2C#71 L725 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-728,gregory_great,prepare audited translation from verified witness,False,True,2C#72 L728 needs retranslation
 738,gregory_great,prepare audited translation from verified witness,False,True,2C#73 L738 needs retranslation
 739,gregory_great,prepare audited translation from verified witness,False,True,2C#74 L739 needs retranslation
 851,basil_caesarea,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
@@ -468,15 +452,11 @@ id,collection,action,modern_present,already_in_quarantine,reason
 9728,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 9731,gregory_great,prepare audited translation from verified witness,False,True,2C#252 L9731 needs retranslation
 9738,gregory_great,prepare audited translation from verified witness,False,True,2C#254 L9738 needs retranslation
-9753,gregory_great,prepare audited translation from verified witness,False,True,2C#255 L9753 needs retranslation
 9758,gregory_great,prepare audited translation from verified witness,False,False,2C#256 L9758 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-9760,gregory_great,prepare audited translation from verified witness,False,True,2C#257 L9760 needs retranslation
 9772,gregory_great,prepare audited translation from verified witness,False,False,2C#258 L9772 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 9776,gregory_great,prepare audited translation from verified witness,False,False,2C#259 L9776 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 9783,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-9784,gregory_great,prepare audited translation from verified witness,False,True,2C#262 L9784 needs retranslation
 9795,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-9796,gregory_great,prepare audited translation from verified witness,False,True,Repaired original; prepare an audited modern translation
 9798,gregory_great,prepare audited translation from verified witness,False,True,2C#269 L9798 needs retranslation
 9806,gregory_great,prepare audited translation from verified witness,False,False,2C#270 L9806 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 9811,gregory_great,prepare audited translation from verified witness,False,False,2C#271 L9811 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
@@ -488,7 +468,6 @@ id,collection,action,modern_present,already_in_quarantine,reason
 9845,gregory_great,prepare audited translation from verified witness,False,False,2C#280 L9845 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 9864,gregory_great,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 9873,gregory_great,prepare audited translation from verified witness,False,False,2C#283 L9873 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-9886,gregory_great,prepare audited translation from verified witness,False,True,2C#285 L9886 needs retranslation
 9893,gregory_great,prepare audited translation from verified witness,False,False,2C#287 L9893 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 9897,gregory_great,prepare audited translation from verified witness,False,False,2C#288 L9897 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 9905,gregory_great,prepare audited translation from verified witness,False,False,2C#290 L9905 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
@@ -499,7 +478,6 @@ id,collection,action,modern_present,already_in_quarantine,reason
 10315,gregory_great,prepare audited translation from verified witness,False,False,2C#302 L10315 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 10316,gregory_great,prepare audited translation from verified witness,False,True,2C#303 L10316 needs retranslation
 10318,gregory_great,prepare audited translation from verified witness,False,False,2C#304 L10318 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-10328,gregory_great,prepare audited translation from verified witness,False,True,2C#305 L10328 needs retranslation
 10333,gregory_great,prepare audited translation from verified witness,False,False,2C#306 L10333 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 10656,gregory_great,prepare audited translation from verified witness,False,False,2C#308 L10656 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 10659,gregory_great,prepare audited translation from verified witness,False,False,2C#309 L10659 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
