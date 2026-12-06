@@ -19,3 +19,7 @@ python3 -B data/source_maps/import_wave15/apply_wave15.py --packet "$packet"
 Pass `--root PATH --rollback` to the apply command to restore a catalogue copy. Two preparations reproduced the journal SHA. Rehearsal apply and rollback each changed 69 rows, with zero on each repeat. An altered L14192 blocked replay. SQLite integrity and foreign keys passed. A comparison of all tables with wave 22 found differences only in the 69 approved English fields.
 
 The scholarly validator reported zero errors. Warnings rose from 4,392 to 4,393. On L14164 the old gloss contained the literal word “recipient”, which matched the first word of the catalogue’s generic recipient label. The approved reading identifies delta as Athanasios and lambda as the steward. Step 5 found 673 queued exceptions, zero untracked, zero translation headers, zero very short translations and zero duplicate groups above two.
+
+## Publication
+
+Content commit `dc3b48e592175b763008f2b5e8fd89f1fcab8b8f` passed the Node 22.23.5 production build. The export retained all 18,141 directory indexes. Each independent backup matched wave 22’s 32,394-file manifest. After rsync, all 32,395 files in each document root matched the verified export. All 140 HTTPS checks returned the expected reader bytes, including L14192, the retained L14451, and the original Greek on L14101 on each domain. See `deployment.json` for URLs, response digests and backup locations.

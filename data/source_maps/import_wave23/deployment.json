@@ -1,0 +1,1751 @@
+{
+  "content_commit": "dc3b48e592175b763008f2b5e8fd89f1fcab8b8f",
+  "previous_receipt": "254a4083ad93b317a9bc684d1d8d6429602de24e",
+  "verified_utc": "2026-12-06T10:59:12.991232+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32395,
+    "bytes": 1377226560,
+    "sha256": "d64ab1698302aa6c06f19a19baf1f833e4dce46a56bf8d4699d6e76f12043f9c"
+  },
+  "prior_manifest": {
+    "files": 32394,
+    "bytes": 1377351678,
+    "sha256": "5e482e57566798cc83ccb97caf3b7581e60a6f86d1481fd2026ba5a4f053f604"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave23-254a408",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave23-254a408"
+  },
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4392,
+      "REVIEWED FALSE POSITIVES": 14
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4393,
+      "REVIEWED FALSE POSITIVES": 14
+    }
+  },
+  "warning_changes": {
+    "14164": {
+      "before": [],
+      "after": [
+        [
+          "WARNING",
+          "No sender/recipient names found in translation"
+        ]
+      ]
+    }
+  },
+  "audit_verdicts": {
+    "pass": 73,
+    "fix": 12,
+    "reject": 19
+  },
+  "drift_holds": {
+    "14451": {
+      "current": {
+        "latin_text": "4e0761d4d72d4e9682e7d3a78b0414576dacb8cdb4129a1e8db3f4d3f1f4ecac",
+        "english_text": null,
+        "modern_english": "da365af0d928e7643251451d1ff46fa0ec84853abe07687da746971db117c55e"
+      },
+      "expected": {
+        "latin_text": "4e0761d4d72d4e9682e7d3a78b0414576dacb8cdb4129a1e8db3f4d3f1f4ecac",
+        "english_text": null,
+        "modern_english": "10e26744f93a864beb71c71127413e38d356ce1bb581326f8189bf153f36b4d1"
+      }
+    }
+  },
+  "excluded_source": "L14101/latin_text",
+  "modern_english_fields": 69,
+  "edits": 84,
+  "before_summary": "before: 69 imported readers and 1 exclusions verified; 18141 routes; 673 queued exceptions, zero untracked.",
+  "after_summary": "after: 69 imported readers and 1 exclusions verified; 18141 routes; 673 queued exceptions, zero untracked.",
+  "before_live": [
+    {
+      "id": 14061,
+      "url": "https://romanletters.org/letters/theodore_studite/1/",
+      "status": 200,
+      "sha256": "db345e856eccf1baed52419bfa86db39e6e1d6a1b9ce6acf960883e0b65ffea9"
+    },
+    {
+      "id": 14070,
+      "url": "https://romanletters.org/letters/theodore_studite/10/",
+      "status": 200,
+      "sha256": "18c162cf490fca0495f3639c8b076e78fd13f91b504794fd12bdbd3a5821f9ed"
+    },
+    {
+      "id": 14073,
+      "url": "https://romanletters.org/letters/theodore_studite/13/",
+      "status": 200,
+      "sha256": "752f16f6aeecaeb4a4f12045dbbb251e82c645b5720f3b0968e82b232a8e0cbb"
+    },
+    {
+      "id": 14074,
+      "url": "https://romanletters.org/letters/theodore_studite/14/",
+      "status": 200,
+      "sha256": "dd0a0d0992ea40c9058bc3752972122c46e1fadc9a4cbdca393b7a45c036810b"
+    },
+    {
+      "id": 14077,
+      "url": "https://romanletters.org/letters/theodore_studite/17/",
+      "status": 200,
+      "sha256": "46be545d009e6457643059a8f4ac753898ae955d4d02faad3bf712111111ba0c"
+    },
+    {
+      "id": 14081,
+      "url": "https://romanletters.org/letters/theodore_studite/21/",
+      "status": 200,
+      "sha256": "61fb5aab9d014b106975e02e2a915c9f8a2d8e3c348eb434788dbb0c4d7f5cd2"
+    },
+    {
+      "id": 14082,
+      "url": "https://romanletters.org/letters/theodore_studite/22/",
+      "status": 200,
+      "sha256": "653b3e10c82f39996557faa348ceacfb74d67cc56a742c4b5cefbe0e63ce1a92"
+    },
+    {
+      "id": 14083,
+      "url": "https://romanletters.org/letters/theodore_studite/23/",
+      "status": 200,
+      "sha256": "0576cc4af5f731a2c14602ec28ab2aed9d4a92246471b8b41bed5b775146b8f7"
+    },
+    {
+      "id": 14084,
+      "url": "https://romanletters.org/letters/theodore_studite/24/",
+      "status": 200,
+      "sha256": "c55161079e6ccbcf16db0f749b6c9c6d02877077104c2de245ec4e8157852264"
+    },
+    {
+      "id": 14085,
+      "url": "https://romanletters.org/letters/theodore_studite/25/",
+      "status": 200,
+      "sha256": "08439eaf5b0773f1e798eb52a26f0d1c6de45dcc1e46194c0259e9dc50f3b500"
+    },
+    {
+      "id": 14090,
+      "url": "https://romanletters.org/letters/theodore_studite/30/",
+      "status": 200,
+      "sha256": "d3c3929132f28a4f3abd445b974efb5d09ef3c2560820d2d1f0dc33520144e3e"
+    },
+    {
+      "id": 14095,
+      "url": "https://romanletters.org/letters/theodore_studite/35/",
+      "status": 200,
+      "sha256": "4de6ef78c516aad416c6af27b810991763df204749b78b18ac9f5353e26a44e7"
+    },
+    {
+      "id": 14096,
+      "url": "https://romanletters.org/letters/theodore_studite/36/",
+      "status": 200,
+      "sha256": "3aeb4b278c4749ff331c4f9e214990073f4d8e42c751b9ffcd8ae9d83668c93a"
+    },
+    {
+      "id": 14097,
+      "url": "https://romanletters.org/letters/theodore_studite/37/",
+      "status": 200,
+      "sha256": "3131c1eb6dc2dc9bb1875d67777e61e2b69d9b19d5ba96d9df18c9da3077741c"
+    },
+    {
+      "id": 14099,
+      "url": "https://romanletters.org/letters/theodore_studite/39/",
+      "status": 200,
+      "sha256": "262b7d4716893920a3f07f938093674dd3cfcd5cfe0deaab3600f45e4044c568"
+    },
+    {
+      "id": 14100,
+      "url": "https://romanletters.org/letters/theodore_studite/40/",
+      "status": 200,
+      "sha256": "ce1b43ff0c62b4318f21f6d6cbb931dce4c1790f16b370a1253e654123ace17b"
+    },
+    {
+      "id": 14101,
+      "url": "https://romanletters.org/letters/theodore_studite/41/",
+      "status": 200,
+      "sha256": "1e155b2b2bdf54a5370d354cf60e6b4492931196dca90a038f8a888956e49ede"
+    },
+    {
+      "id": 14103,
+      "url": "https://romanletters.org/letters/theodore_studite/43/",
+      "status": 200,
+      "sha256": "4604384d758b2300f3664f96c575468013132792b97bdfc163aaf19e2c377d0e"
+    },
+    {
+      "id": 14105,
+      "url": "https://romanletters.org/letters/theodore_studite/48/",
+      "status": 200,
+      "sha256": "ef8d8740b0b2e0c2ac2da502cdebbe1a3559962da638c9e4b21e46699a3868bb"
+    },
+    {
+      "id": 14108,
+      "url": "https://romanletters.org/letters/theodore_studite/51/",
+      "status": 200,
+      "sha256": "8c40a0bca8baea849bbe8e627551513c5ed3dcb374c2cef36417e8dcd17bf980"
+    },
+    {
+      "id": 14109,
+      "url": "https://romanletters.org/letters/theodore_studite/52/",
+      "status": 200,
+      "sha256": "8e0e988ac10f70e41a483b0bbe2a4d6b92ec60181d1a76a985bf6032e841684f"
+    },
+    {
+      "id": 14110,
+      "url": "https://romanletters.org/letters/theodore_studite/53/",
+      "status": 200,
+      "sha256": "bc77741b053c2d8b7eaaf87f231a5a347057866e1476e26261c2cd74aef01f91"
+    },
+    {
+      "id": 14118,
+      "url": "https://romanletters.org/letters/theodore_studite/61/",
+      "status": 200,
+      "sha256": "568529449dc5b4768d264bae329c3de713f83ed659435fbd2dbd7141e26e64c3"
+    },
+    {
+      "id": 14126,
+      "url": "https://romanletters.org/letters/theodore_studite/69/",
+      "status": 200,
+      "sha256": "90df95d45b960cf78b6d0a1c77c01d63f836db0ef8d44ecd141e93afb6b18fd6"
+    },
+    {
+      "id": 14136,
+      "url": "https://romanletters.org/letters/theodore_studite/79/",
+      "status": 200,
+      "sha256": "28bce2ac7677232c406a5026564e86311d66298c86a77f3c176a74c5e912fa32"
+    },
+    {
+      "id": 14149,
+      "url": "https://romanletters.org/letters/theodore_studite/92/",
+      "status": 200,
+      "sha256": "7931b8906fafd1a8550f09883d7183e558e2669e8c5f80e2f5284d2eeef51806"
+    },
+    {
+      "id": 14156,
+      "url": "https://romanletters.org/letters/theodore_studite/99/",
+      "status": 200,
+      "sha256": "60eefe7106307764ae0dc270d4a9f1d49a05750d3cf00b4407cddf8322f2ed0b"
+    },
+    {
+      "id": 14159,
+      "url": "https://romanletters.org/letters/theodore_studite/102/",
+      "status": 200,
+      "sha256": "d14056978bed80f871cca5f511c6124e89ffca9713f60161637dc2bf9c18cdfa"
+    },
+    {
+      "id": 14164,
+      "url": "https://romanletters.org/letters/theodore_studite/107/",
+      "status": 200,
+      "sha256": "95ef925b6b2e4731906f38f95f4355289bce7f20ab452ff798d348cd03cea6ad"
+    },
+    {
+      "id": 14175,
+      "url": "https://romanletters.org/letters/theodore_studite/118/",
+      "status": 200,
+      "sha256": "697e365d38e6cb88edbbe0403428d6552266c001cfa6bedeca3d24c2809a5e49"
+    },
+    {
+      "id": 14176,
+      "url": "https://romanletters.org/letters/theodore_studite/119/",
+      "status": 200,
+      "sha256": "82a08ad82df8b229be0dca840e4db20212561e6b676e74c9e91677fd6b744d22"
+    },
+    {
+      "id": 14177,
+      "url": "https://romanletters.org/letters/theodore_studite/120/",
+      "status": 200,
+      "sha256": "061b8629dbb884cb90beffb3569a14c2f40e5d7ebe293ecfe843c11e989e25ee"
+    },
+    {
+      "id": 14178,
+      "url": "https://romanletters.org/letters/theodore_studite/121/",
+      "status": 200,
+      "sha256": "f1f9086cbc26f20468731a15ba949bc83780cbbfd71d68c1c04946ff36f83825"
+    },
+    {
+      "id": 14191,
+      "url": "https://romanletters.org/letters/theodore_studite/134/",
+      "status": 200,
+      "sha256": "ca4ded3e82914a41e5b491fec4d214c2ce5e35dbe7f90ac89a48cc0b3f429ac3"
+    },
+    {
+      "id": 14192,
+      "url": "https://romanletters.org/letters/theodore_studite/135/",
+      "status": 200,
+      "sha256": "8ea512390e489dc690f929eb85ab3b3bc159b39fbb6c93cc4065ef1f661250f2"
+    },
+    {
+      "id": 14203,
+      "url": "https://romanletters.org/letters/theodore_studite/146/",
+      "status": 200,
+      "sha256": "679b314c7225ee4cb8fe2382598f61411d1be915769dcefa2a7d47bd6af37ccc"
+    },
+    {
+      "id": 14204,
+      "url": "https://romanletters.org/letters/theodore_studite/147/",
+      "status": 200,
+      "sha256": "03d1dac9cc13ac5b07199325b014a305316a883c627bcf2c50a55b8b590d9ba4"
+    },
+    {
+      "id": 14208,
+      "url": "https://romanletters.org/letters/theodore_studite/151/",
+      "status": 200,
+      "sha256": "36bb2e6c464a3f24c71e805d9421e10455112665537f15b11655379ecc051d7a"
+    },
+    {
+      "id": 14209,
+      "url": "https://romanletters.org/letters/theodore_studite/152/",
+      "status": 200,
+      "sha256": "411bdf8b2025e47146f61516ecbc6a730f6d6873a8aacca73d38b67cd4d172f4"
+    },
+    {
+      "id": 14218,
+      "url": "https://romanletters.org/letters/theodore_studite/161/",
+      "status": 200,
+      "sha256": "1607a6d3e228d968597cdaf92923fd53b5da92aaff331984ce6918bf7fc7762f"
+    },
+    {
+      "id": 14223,
+      "url": "https://romanletters.org/letters/theodore_studite/166/",
+      "status": 200,
+      "sha256": "24bf343deb41ee6c4adf5cf09b2e15237133b6709eb60d49f63a4b6d3891ad3b"
+    },
+    {
+      "id": 14227,
+      "url": "https://romanletters.org/letters/theodore_studite/170/",
+      "status": 200,
+      "sha256": "4fab9f788a574bea66c69f70460d2bd3bbfe8caea81922990d25e5c34cccf24e"
+    },
+    {
+      "id": 14228,
+      "url": "https://romanletters.org/letters/theodore_studite/171/",
+      "status": 200,
+      "sha256": "d3c91f2c9ea1427cd3244bcd01fd81e45216568b16d2d7eb8b9b4712ee63603e"
+    },
+    {
+      "id": 14233,
+      "url": "https://romanletters.org/letters/theodore_studite/176/",
+      "status": 200,
+      "sha256": "ff46018df214e5bbe61efb2a3eb56f6be7f9f05921b8d3285aa7a04e028a6dd8"
+    },
+    {
+      "id": 14234,
+      "url": "https://romanletters.org/letters/theodore_studite/177/",
+      "status": 200,
+      "sha256": "fdef62153352823303643a75ad3936541a10d9e8d1f02d1c32d1cc47d6ca2402"
+    },
+    {
+      "id": 14235,
+      "url": "https://romanletters.org/letters/theodore_studite/178/",
+      "status": 200,
+      "sha256": "f50486348514f4958ba7ed88459a89c2297bd487b300a871e2434defe307a6a8"
+    },
+    {
+      "id": 14244,
+      "url": "https://romanletters.org/letters/theodore_studite/187/",
+      "status": 200,
+      "sha256": "e10dc5e8430dfed97e7812b9d4cafeecbcf321b5a5173e8a9671d5af87aad9f7"
+    },
+    {
+      "id": 14245,
+      "url": "https://romanletters.org/letters/theodore_studite/188/",
+      "status": 200,
+      "sha256": "53340c770cf158d216cae43de7f7574b6ad62c5811ed2436a4ce1c36c4e058dc"
+    },
+    {
+      "id": 14262,
+      "url": "https://romanletters.org/letters/theodore_studite/205/",
+      "status": 200,
+      "sha256": "8b40d5247f4f7b0fdbdc310da52aa4a5cffb67d33e90b5a0b1402e9e5df68d41"
+    },
+    {
+      "id": 14263,
+      "url": "https://romanletters.org/letters/theodore_studite/206/",
+      "status": 200,
+      "sha256": "814895800357b1f9f4545dc5a8fa94bb540eb45f84952669c3b074c003d0a576"
+    },
+    {
+      "id": 14266,
+      "url": "https://romanletters.org/letters/theodore_studite/209/",
+      "status": 200,
+      "sha256": "b12eb776dcb8f8287f19cad30fedb7d250281385d0846bf7f6b9f304e796b464"
+    },
+    {
+      "id": 14267,
+      "url": "https://romanletters.org/letters/theodore_studite/210/",
+      "status": 200,
+      "sha256": "a3ad2b4bb0df9a9b1676b5d25b97bd17e7ae3198e8e1814c2b8b1484e119244c"
+    },
+    {
+      "id": 14268,
+      "url": "https://romanletters.org/letters/theodore_studite/211/",
+      "status": 200,
+      "sha256": "f21e6709e9d041d4c667aebadee1bc8ea0d2bfbf05654083454689fe2d3c8f88"
+    },
+    {
+      "id": 14269,
+      "url": "https://romanletters.org/letters/theodore_studite/212/",
+      "status": 200,
+      "sha256": "16be2a3bbbe35ee71d831ee4fcc2fcbf767e080037b97f9ce7aa46e834f125ce"
+    },
+    {
+      "id": 14272,
+      "url": "https://romanletters.org/letters/theodore_studite/215/",
+      "status": 200,
+      "sha256": "bf9525c44449d2bb494370e33b8b17ed3a00a0a8ae7b51648b2f916b2f8f3153"
+    },
+    {
+      "id": 14278,
+      "url": "https://romanletters.org/letters/theodore_studite/221/",
+      "status": 200,
+      "sha256": "a5f199fc4a1736bec1d05ffcdf7a614d8f5fe4fef74294bf1c3f656060473f9a"
+    },
+    {
+      "id": 14280,
+      "url": "https://romanletters.org/letters/theodore_studite/223/",
+      "status": 200,
+      "sha256": "985025bcbeb6759ad35578f355d392507099fd823f5b291f39c4161b269f86fd"
+    },
+    {
+      "id": 14282,
+      "url": "https://romanletters.org/letters/theodore_studite/225/",
+      "status": 200,
+      "sha256": "9c70d8498fde4f681aa9e893bf65ad86ce7e7004f2baa535307e6cc3cb9d183e"
+    },
+    {
+      "id": 14287,
+      "url": "https://romanletters.org/letters/theodore_studite/230/",
+      "status": 200,
+      "sha256": "905416c56c3662797c70c82f8d490594d95ecd99aa954028c378883c67743032"
+    },
+    {
+      "id": 14296,
+      "url": "https://romanletters.org/letters/theodore_studite/239/",
+      "status": 200,
+      "sha256": "bb0be612d8f47eb530c8c16965bb01fd578367606a2fda2430ef873289eb3dec"
+    },
+    {
+      "id": 14301,
+      "url": "https://romanletters.org/letters/theodore_studite/244/",
+      "status": 200,
+      "sha256": "388b0ef6051328fdae60b0f38a848273c2a0615cd09c32c290f8f825135f25f4"
+    },
+    {
+      "id": 14313,
+      "url": "https://romanletters.org/letters/theodore_studite/256/",
+      "status": 200,
+      "sha256": "05fd754926465ff4760e3c74941b762b959d2104ab762af192703af9229b7515"
+    },
+    {
+      "id": 14314,
+      "url": "https://romanletters.org/letters/theodore_studite/257/",
+      "status": 200,
+      "sha256": "32a1269b647d68ca1d179724f21be2082fe3c15c09391c42bd5585e57b7b028f"
+    },
+    {
+      "id": 14321,
+      "url": "https://romanletters.org/letters/theodore_studite/264/",
+      "status": 200,
+      "sha256": "4e692b79ccb87d44d525a74909e85228abdeab3784f9217ff99d788cf6f60e09"
+    },
+    {
+      "id": 14322,
+      "url": "https://romanletters.org/letters/theodore_studite/265/",
+      "status": 200,
+      "sha256": "431d317ce135f6675045aff9ba28a258fd5ebaab5571d55b95a09d5b17abf4f2"
+    },
+    {
+      "id": 14326,
+      "url": "https://romanletters.org/letters/theodore_studite/269/",
+      "status": 200,
+      "sha256": "49c74d11b53f257644607ec6671ca8a9bc1fffb8405ab6be7ce773d7b475ee01"
+    },
+    {
+      "id": 14329,
+      "url": "https://romanletters.org/letters/theodore_studite/272/",
+      "status": 200,
+      "sha256": "46d99a3588bfc5911f15082db326d5dcba3764cf8b3939cea79b289e66c3381d"
+    },
+    {
+      "id": 14335,
+      "url": "https://romanletters.org/letters/theodore_studite/278/",
+      "status": 200,
+      "sha256": "ef2682f49c7148afa9fa5180c254fd39a6a3f8808c7237eff9e640f488c93611"
+    },
+    {
+      "id": 14337,
+      "url": "https://romanletters.org/letters/theodore_studite/280/",
+      "status": 200,
+      "sha256": "2d80fcc9bbd14b77ee167974f866e8f852fb8a9269c72eb0b9859bd8b1221d72"
+    },
+    {
+      "id": 14451,
+      "url": "https://romanletters.org/letters/theodore_studite/394/",
+      "status": 200,
+      "sha256": "bb766d88be22effbe6c60b37fe1773ab1e15baf4327d6f3911788675714c2c3c"
+    },
+    {
+      "id": 14061,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/1/",
+      "status": 200,
+      "sha256": "db345e856eccf1baed52419bfa86db39e6e1d6a1b9ce6acf960883e0b65ffea9"
+    },
+    {
+      "id": 14070,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/10/",
+      "status": 200,
+      "sha256": "18c162cf490fca0495f3639c8b076e78fd13f91b504794fd12bdbd3a5821f9ed"
+    },
+    {
+      "id": 14073,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/13/",
+      "status": 200,
+      "sha256": "752f16f6aeecaeb4a4f12045dbbb251e82c645b5720f3b0968e82b232a8e0cbb"
+    },
+    {
+      "id": 14074,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/14/",
+      "status": 200,
+      "sha256": "dd0a0d0992ea40c9058bc3752972122c46e1fadc9a4cbdca393b7a45c036810b"
+    },
+    {
+      "id": 14077,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/17/",
+      "status": 200,
+      "sha256": "46be545d009e6457643059a8f4ac753898ae955d4d02faad3bf712111111ba0c"
+    },
+    {
+      "id": 14081,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/21/",
+      "status": 200,
+      "sha256": "61fb5aab9d014b106975e02e2a915c9f8a2d8e3c348eb434788dbb0c4d7f5cd2"
+    },
+    {
+      "id": 14082,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/22/",
+      "status": 200,
+      "sha256": "653b3e10c82f39996557faa348ceacfb74d67cc56a742c4b5cefbe0e63ce1a92"
+    },
+    {
+      "id": 14083,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/23/",
+      "status": 200,
+      "sha256": "0576cc4af5f731a2c14602ec28ab2aed9d4a92246471b8b41bed5b775146b8f7"
+    },
+    {
+      "id": 14084,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/24/",
+      "status": 200,
+      "sha256": "c55161079e6ccbcf16db0f749b6c9c6d02877077104c2de245ec4e8157852264"
+    },
+    {
+      "id": 14085,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/25/",
+      "status": 200,
+      "sha256": "08439eaf5b0773f1e798eb52a26f0d1c6de45dcc1e46194c0259e9dc50f3b500"
+    },
+    {
+      "id": 14090,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/30/",
+      "status": 200,
+      "sha256": "d3c3929132f28a4f3abd445b974efb5d09ef3c2560820d2d1f0dc33520144e3e"
+    },
+    {
+      "id": 14095,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/35/",
+      "status": 200,
+      "sha256": "4de6ef78c516aad416c6af27b810991763df204749b78b18ac9f5353e26a44e7"
+    },
+    {
+      "id": 14096,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/36/",
+      "status": 200,
+      "sha256": "3aeb4b278c4749ff331c4f9e214990073f4d8e42c751b9ffcd8ae9d83668c93a"
+    },
+    {
+      "id": 14097,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/37/",
+      "status": 200,
+      "sha256": "3131c1eb6dc2dc9bb1875d67777e61e2b69d9b19d5ba96d9df18c9da3077741c"
+    },
+    {
+      "id": 14099,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/39/",
+      "status": 200,
+      "sha256": "262b7d4716893920a3f07f938093674dd3cfcd5cfe0deaab3600f45e4044c568"
+    },
+    {
+      "id": 14100,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/40/",
+      "status": 200,
+      "sha256": "ce1b43ff0c62b4318f21f6d6cbb931dce4c1790f16b370a1253e654123ace17b"
+    },
+    {
+      "id": 14101,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/41/",
+      "status": 200,
+      "sha256": "1e155b2b2bdf54a5370d354cf60e6b4492931196dca90a038f8a888956e49ede"
+    },
+    {
+      "id": 14103,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/43/",
+      "status": 200,
+      "sha256": "4604384d758b2300f3664f96c575468013132792b97bdfc163aaf19e2c377d0e"
+    },
+    {
+      "id": 14105,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/48/",
+      "status": 200,
+      "sha256": "ef8d8740b0b2e0c2ac2da502cdebbe1a3559962da638c9e4b21e46699a3868bb"
+    },
+    {
+      "id": 14108,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/51/",
+      "status": 200,
+      "sha256": "8c40a0bca8baea849bbe8e627551513c5ed3dcb374c2cef36417e8dcd17bf980"
+    },
+    {
+      "id": 14109,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/52/",
+      "status": 200,
+      "sha256": "8e0e988ac10f70e41a483b0bbe2a4d6b92ec60181d1a76a985bf6032e841684f"
+    },
+    {
+      "id": 14110,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/53/",
+      "status": 200,
+      "sha256": "bc77741b053c2d8b7eaaf87f231a5a347057866e1476e26261c2cd74aef01f91"
+    },
+    {
+      "id": 14118,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/61/",
+      "status": 200,
+      "sha256": "568529449dc5b4768d264bae329c3de713f83ed659435fbd2dbd7141e26e64c3"
+    },
+    {
+      "id": 14126,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/69/",
+      "status": 200,
+      "sha256": "90df95d45b960cf78b6d0a1c77c01d63f836db0ef8d44ecd141e93afb6b18fd6"
+    },
+    {
+      "id": 14136,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/79/",
+      "status": 200,
+      "sha256": "28bce2ac7677232c406a5026564e86311d66298c86a77f3c176a74c5e912fa32"
+    },
+    {
+      "id": 14149,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/92/",
+      "status": 200,
+      "sha256": "7931b8906fafd1a8550f09883d7183e558e2669e8c5f80e2f5284d2eeef51806"
+    },
+    {
+      "id": 14156,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/99/",
+      "status": 200,
+      "sha256": "60eefe7106307764ae0dc270d4a9f1d49a05750d3cf00b4407cddf8322f2ed0b"
+    },
+    {
+      "id": 14159,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/102/",
+      "status": 200,
+      "sha256": "d14056978bed80f871cca5f511c6124e89ffca9713f60161637dc2bf9c18cdfa"
+    },
+    {
+      "id": 14164,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/107/",
+      "status": 200,
+      "sha256": "95ef925b6b2e4731906f38f95f4355289bce7f20ab452ff798d348cd03cea6ad"
+    },
+    {
+      "id": 14175,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/118/",
+      "status": 200,
+      "sha256": "697e365d38e6cb88edbbe0403428d6552266c001cfa6bedeca3d24c2809a5e49"
+    },
+    {
+      "id": 14176,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/119/",
+      "status": 200,
+      "sha256": "82a08ad82df8b229be0dca840e4db20212561e6b676e74c9e91677fd6b744d22"
+    },
+    {
+      "id": 14177,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/120/",
+      "status": 200,
+      "sha256": "061b8629dbb884cb90beffb3569a14c2f40e5d7ebe293ecfe843c11e989e25ee"
+    },
+    {
+      "id": 14178,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/121/",
+      "status": 200,
+      "sha256": "f1f9086cbc26f20468731a15ba949bc83780cbbfd71d68c1c04946ff36f83825"
+    },
+    {
+      "id": 14191,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/134/",
+      "status": 200,
+      "sha256": "ca4ded3e82914a41e5b491fec4d214c2ce5e35dbe7f90ac89a48cc0b3f429ac3"
+    },
+    {
+      "id": 14192,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/135/",
+      "status": 200,
+      "sha256": "8ea512390e489dc690f929eb85ab3b3bc159b39fbb6c93cc4065ef1f661250f2"
+    },
+    {
+      "id": 14203,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/146/",
+      "status": 200,
+      "sha256": "679b314c7225ee4cb8fe2382598f61411d1be915769dcefa2a7d47bd6af37ccc"
+    },
+    {
+      "id": 14204,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/147/",
+      "status": 200,
+      "sha256": "03d1dac9cc13ac5b07199325b014a305316a883c627bcf2c50a55b8b590d9ba4"
+    },
+    {
+      "id": 14208,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/151/",
+      "status": 200,
+      "sha256": "36bb2e6c464a3f24c71e805d9421e10455112665537f15b11655379ecc051d7a"
+    },
+    {
+      "id": 14209,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/152/",
+      "status": 200,
+      "sha256": "411bdf8b2025e47146f61516ecbc6a730f6d6873a8aacca73d38b67cd4d172f4"
+    },
+    {
+      "id": 14218,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/161/",
+      "status": 200,
+      "sha256": "1607a6d3e228d968597cdaf92923fd53b5da92aaff331984ce6918bf7fc7762f"
+    },
+    {
+      "id": 14223,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/166/",
+      "status": 200,
+      "sha256": "24bf343deb41ee6c4adf5cf09b2e15237133b6709eb60d49f63a4b6d3891ad3b"
+    },
+    {
+      "id": 14227,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/170/",
+      "status": 200,
+      "sha256": "4fab9f788a574bea66c69f70460d2bd3bbfe8caea81922990d25e5c34cccf24e"
+    },
+    {
+      "id": 14228,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/171/",
+      "status": 200,
+      "sha256": "d3c91f2c9ea1427cd3244bcd01fd81e45216568b16d2d7eb8b9b4712ee63603e"
+    },
+    {
+      "id": 14233,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/176/",
+      "status": 200,
+      "sha256": "ff46018df214e5bbe61efb2a3eb56f6be7f9f05921b8d3285aa7a04e028a6dd8"
+    },
+    {
+      "id": 14234,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/177/",
+      "status": 200,
+      "sha256": "fdef62153352823303643a75ad3936541a10d9e8d1f02d1c32d1cc47d6ca2402"
+    },
+    {
+      "id": 14235,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/178/",
+      "status": 200,
+      "sha256": "f50486348514f4958ba7ed88459a89c2297bd487b300a871e2434defe307a6a8"
+    },
+    {
+      "id": 14244,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/187/",
+      "status": 200,
+      "sha256": "e10dc5e8430dfed97e7812b9d4cafeecbcf321b5a5173e8a9671d5af87aad9f7"
+    },
+    {
+      "id": 14245,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/188/",
+      "status": 200,
+      "sha256": "53340c770cf158d216cae43de7f7574b6ad62c5811ed2436a4ce1c36c4e058dc"
+    },
+    {
+      "id": 14262,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/205/",
+      "status": 200,
+      "sha256": "8b40d5247f4f7b0fdbdc310da52aa4a5cffb67d33e90b5a0b1402e9e5df68d41"
+    },
+    {
+      "id": 14263,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/206/",
+      "status": 200,
+      "sha256": "814895800357b1f9f4545dc5a8fa94bb540eb45f84952669c3b074c003d0a576"
+    },
+    {
+      "id": 14266,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/209/",
+      "status": 200,
+      "sha256": "b12eb776dcb8f8287f19cad30fedb7d250281385d0846bf7f6b9f304e796b464"
+    },
+    {
+      "id": 14267,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/210/",
+      "status": 200,
+      "sha256": "a3ad2b4bb0df9a9b1676b5d25b97bd17e7ae3198e8e1814c2b8b1484e119244c"
+    },
+    {
+      "id": 14268,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/211/",
+      "status": 200,
+      "sha256": "f21e6709e9d041d4c667aebadee1bc8ea0d2bfbf05654083454689fe2d3c8f88"
+    },
+    {
+      "id": 14269,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/212/",
+      "status": 200,
+      "sha256": "16be2a3bbbe35ee71d831ee4fcc2fcbf767e080037b97f9ce7aa46e834f125ce"
+    },
+    {
+      "id": 14272,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/215/",
+      "status": 200,
+      "sha256": "bf9525c44449d2bb494370e33b8b17ed3a00a0a8ae7b51648b2f916b2f8f3153"
+    },
+    {
+      "id": 14278,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/221/",
+      "status": 200,
+      "sha256": "a5f199fc4a1736bec1d05ffcdf7a614d8f5fe4fef74294bf1c3f656060473f9a"
+    },
+    {
+      "id": 14280,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/223/",
+      "status": 200,
+      "sha256": "985025bcbeb6759ad35578f355d392507099fd823f5b291f39c4161b269f86fd"
+    },
+    {
+      "id": 14282,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/225/",
+      "status": 200,
+      "sha256": "9c70d8498fde4f681aa9e893bf65ad86ce7e7004f2baa535307e6cc3cb9d183e"
+    },
+    {
+      "id": 14287,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/230/",
+      "status": 200,
+      "sha256": "905416c56c3662797c70c82f8d490594d95ecd99aa954028c378883c67743032"
+    },
+    {
+      "id": 14296,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/239/",
+      "status": 200,
+      "sha256": "bb0be612d8f47eb530c8c16965bb01fd578367606a2fda2430ef873289eb3dec"
+    },
+    {
+      "id": 14301,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/244/",
+      "status": 200,
+      "sha256": "388b0ef6051328fdae60b0f38a848273c2a0615cd09c32c290f8f825135f25f4"
+    },
+    {
+      "id": 14313,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/256/",
+      "status": 200,
+      "sha256": "05fd754926465ff4760e3c74941b762b959d2104ab762af192703af9229b7515"
+    },
+    {
+      "id": 14314,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/257/",
+      "status": 200,
+      "sha256": "32a1269b647d68ca1d179724f21be2082fe3c15c09391c42bd5585e57b7b028f"
+    },
+    {
+      "id": 14321,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/264/",
+      "status": 200,
+      "sha256": "4e692b79ccb87d44d525a74909e85228abdeab3784f9217ff99d788cf6f60e09"
+    },
+    {
+      "id": 14322,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/265/",
+      "status": 200,
+      "sha256": "431d317ce135f6675045aff9ba28a258fd5ebaab5571d55b95a09d5b17abf4f2"
+    },
+    {
+      "id": 14326,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/269/",
+      "status": 200,
+      "sha256": "49c74d11b53f257644607ec6671ca8a9bc1fffb8405ab6be7ce773d7b475ee01"
+    },
+    {
+      "id": 14329,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/272/",
+      "status": 200,
+      "sha256": "46d99a3588bfc5911f15082db326d5dcba3764cf8b3939cea79b289e66c3381d"
+    },
+    {
+      "id": 14335,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/278/",
+      "status": 200,
+      "sha256": "ef2682f49c7148afa9fa5180c254fd39a6a3f8808c7237eff9e640f488c93611"
+    },
+    {
+      "id": 14337,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/280/",
+      "status": 200,
+      "sha256": "2d80fcc9bbd14b77ee167974f866e8f852fb8a9269c72eb0b9859bd8b1221d72"
+    },
+    {
+      "id": 14451,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/394/",
+      "status": 200,
+      "sha256": "bb766d88be22effbe6c60b37fe1773ab1e15baf4327d6f3911788675714c2c3c"
+    }
+  ],
+  "after_live": [
+    {
+      "id": 14061,
+      "url": "https://romanletters.org/letters/theodore_studite/1/",
+      "status": 200,
+      "sha256": "a772f9b486a216093ec58ebc0b1ab7e90c33facfb177c618cb97660cff200e59"
+    },
+    {
+      "id": 14070,
+      "url": "https://romanletters.org/letters/theodore_studite/10/",
+      "status": 200,
+      "sha256": "f09ec54431568a001327a3db6fce99c8f0643ad90e17a75349fae636bf598652"
+    },
+    {
+      "id": 14073,
+      "url": "https://romanletters.org/letters/theodore_studite/13/",
+      "status": 200,
+      "sha256": "c0de836cb8e327c299ed2f05bae880aa6299c2c45855fb50aea3a9b3424de2ac"
+    },
+    {
+      "id": 14074,
+      "url": "https://romanletters.org/letters/theodore_studite/14/",
+      "status": 200,
+      "sha256": "e9bd486da0a2e727767a730bd83eff1977b1bfdcdff5f70b06419995df641c01"
+    },
+    {
+      "id": 14077,
+      "url": "https://romanletters.org/letters/theodore_studite/17/",
+      "status": 200,
+      "sha256": "b74ad5cc4e908c6394f5d9c86b2b7964add41a32b0ffc23d500151a293ac897f"
+    },
+    {
+      "id": 14081,
+      "url": "https://romanletters.org/letters/theodore_studite/21/",
+      "status": 200,
+      "sha256": "8ae1b6089b4de2978fd0e34c0e63255ffb9c65c43b3adb9410b5bd9a2dc942d5"
+    },
+    {
+      "id": 14082,
+      "url": "https://romanletters.org/letters/theodore_studite/22/",
+      "status": 200,
+      "sha256": "a4bd3a9e229dcd9379a3babd7184d0d08af439037de935d36416e184fca0c47f"
+    },
+    {
+      "id": 14083,
+      "url": "https://romanletters.org/letters/theodore_studite/23/",
+      "status": 200,
+      "sha256": "dc146773b12538c2f300376dc2271654d858a6ed6c3d5a31b4bbde101468b480"
+    },
+    {
+      "id": 14084,
+      "url": "https://romanletters.org/letters/theodore_studite/24/",
+      "status": 200,
+      "sha256": "cabd12fbe68eea62b32f8bd53e7fa94d6f35275a7b2551a676f819a052fddff8"
+    },
+    {
+      "id": 14085,
+      "url": "https://romanletters.org/letters/theodore_studite/25/",
+      "status": 200,
+      "sha256": "61be00f0a60684ed7511ae1d6c1f97a82c5fe505b0c85c69d1aeecf0c06f62c3"
+    },
+    {
+      "id": 14090,
+      "url": "https://romanletters.org/letters/theodore_studite/30/",
+      "status": 200,
+      "sha256": "4a047339f6e72530ea770819d9a4c3a379ec92cd2f73190150f26c2a28328aee"
+    },
+    {
+      "id": 14095,
+      "url": "https://romanletters.org/letters/theodore_studite/35/",
+      "status": 200,
+      "sha256": "422fc3faf254ab9e0da242f042c3434cceca6b270e58f2879289db81429b772f"
+    },
+    {
+      "id": 14096,
+      "url": "https://romanletters.org/letters/theodore_studite/36/",
+      "status": 200,
+      "sha256": "01094c2e0de0259db0f738e6adc8678d5b7c5db02a691ecaa53084ab2cc8fdf2"
+    },
+    {
+      "id": 14097,
+      "url": "https://romanletters.org/letters/theodore_studite/37/",
+      "status": 200,
+      "sha256": "d6c5a6e251f71e431d04c8ab7c90fcb8e4ce23752e82579670cb0ef7586f34a4"
+    },
+    {
+      "id": 14099,
+      "url": "https://romanletters.org/letters/theodore_studite/39/",
+      "status": 200,
+      "sha256": "a8daae8085d6e2f36bd5600f8fad8c5e9391f6aa9a86698d41e95a3ee376d6dc"
+    },
+    {
+      "id": 14100,
+      "url": "https://romanletters.org/letters/theodore_studite/40/",
+      "status": 200,
+      "sha256": "52004a037b4c4ba392e755e042d94ba1465df6f81b046a63ac1681051df865a3"
+    },
+    {
+      "id": 14101,
+      "url": "https://romanletters.org/letters/theodore_studite/41/",
+      "status": 200,
+      "sha256": "b4dd31d25b5d2ffeb0cf335702b4d39dc93a937d40c51e43e11069f3b5a10e86"
+    },
+    {
+      "id": 14103,
+      "url": "https://romanletters.org/letters/theodore_studite/43/",
+      "status": 200,
+      "sha256": "91e44193123b916f76d37a15085b365f30d721ade8fe761ffc4ed8d4f4b7e583"
+    },
+    {
+      "id": 14105,
+      "url": "https://romanletters.org/letters/theodore_studite/48/",
+      "status": 200,
+      "sha256": "b08ca8b801182e356fb79db8f945bd3c539595735406a1488e4371f9c1761ce1"
+    },
+    {
+      "id": 14108,
+      "url": "https://romanletters.org/letters/theodore_studite/51/",
+      "status": 200,
+      "sha256": "7dd12f6ea4ae6f8a3826b8f680160aa74278567c80e61d664d96f29e01d9e1df"
+    },
+    {
+      "id": 14109,
+      "url": "https://romanletters.org/letters/theodore_studite/52/",
+      "status": 200,
+      "sha256": "84c389e683137c6b1594c458263c330ffe52dd4dcefc55afdd362e3256b43f44"
+    },
+    {
+      "id": 14110,
+      "url": "https://romanletters.org/letters/theodore_studite/53/",
+      "status": 200,
+      "sha256": "53a3dde3773665500731beab6582840314b521776fc9a33b4b755a890f278181"
+    },
+    {
+      "id": 14118,
+      "url": "https://romanletters.org/letters/theodore_studite/61/",
+      "status": 200,
+      "sha256": "a89be581d0e9a7a8346db6665443c3916d44cab635bd753973abe09dde586952"
+    },
+    {
+      "id": 14126,
+      "url": "https://romanletters.org/letters/theodore_studite/69/",
+      "status": 200,
+      "sha256": "eae984f8c3fdb53ab1bb80421ae4c769b43ebaf48b24fcc8b2e820bdfcfbc416"
+    },
+    {
+      "id": 14136,
+      "url": "https://romanletters.org/letters/theodore_studite/79/",
+      "status": 200,
+      "sha256": "0782c2f365b60a1869e18835d2a4cc5a4813ba191da0092cd78cdb6518c6ebb0"
+    },
+    {
+      "id": 14149,
+      "url": "https://romanletters.org/letters/theodore_studite/92/",
+      "status": 200,
+      "sha256": "afa4c57f1f53022c578fbeb75c6dcbee9f4ab1604e8dafcb022d2807107db4bc"
+    },
+    {
+      "id": 14156,
+      "url": "https://romanletters.org/letters/theodore_studite/99/",
+      "status": 200,
+      "sha256": "9d13b2e1cd15fb998a129b565be79e4ed0fb53d22f9e59f86dfa5946bf10787a"
+    },
+    {
+      "id": 14159,
+      "url": "https://romanletters.org/letters/theodore_studite/102/",
+      "status": 200,
+      "sha256": "f11ce18268e4186856a256ea843b1c55adb0ae03d217e73e84111cd62bde5f48"
+    },
+    {
+      "id": 14164,
+      "url": "https://romanletters.org/letters/theodore_studite/107/",
+      "status": 200,
+      "sha256": "8f0e66ff8e0a272e2f1a88a08a7c5bef5fde04f257c671748c8df50cb6db31c5"
+    },
+    {
+      "id": 14175,
+      "url": "https://romanletters.org/letters/theodore_studite/118/",
+      "status": 200,
+      "sha256": "3411529c1c5cc03578f106ae848c87b68c28de16da22dcc31411da55a2b4aa9f"
+    },
+    {
+      "id": 14176,
+      "url": "https://romanletters.org/letters/theodore_studite/119/",
+      "status": 200,
+      "sha256": "b0c42491810f8e8f28926c1e68872ccbe2fcb1c14311868eab27c3a1da217ce0"
+    },
+    {
+      "id": 14177,
+      "url": "https://romanletters.org/letters/theodore_studite/120/",
+      "status": 200,
+      "sha256": "83ee7bde7b9ba5cf6c56b7e8071496eabe66898037439280c8d5586b3cd6bdb2"
+    },
+    {
+      "id": 14178,
+      "url": "https://romanletters.org/letters/theodore_studite/121/",
+      "status": 200,
+      "sha256": "b2f79fa6acdf17076a15fb0b74d55bd6da3f9f96d91e6f69abe8ee98a4895437"
+    },
+    {
+      "id": 14191,
+      "url": "https://romanletters.org/letters/theodore_studite/134/",
+      "status": 200,
+      "sha256": "42ff9b87f3114bc41aa8d77a624784329785552318a73f64cce47353edef7ed5"
+    },
+    {
+      "id": 14192,
+      "url": "https://romanletters.org/letters/theodore_studite/135/",
+      "status": 200,
+      "sha256": "ea01968dea136e06b7f3efab6320ee886eeaec0e2c54cbb9f933ab8b9f850526"
+    },
+    {
+      "id": 14203,
+      "url": "https://romanletters.org/letters/theodore_studite/146/",
+      "status": 200,
+      "sha256": "53fbf6807c90774aa90f49cf479d7cec7e6db9574a9a07cc834e1252b6dd0f8a"
+    },
+    {
+      "id": 14204,
+      "url": "https://romanletters.org/letters/theodore_studite/147/",
+      "status": 200,
+      "sha256": "83f0dd466282aac9aa727016e7daf6be389f7c80dae34f6e93b2b7775af69a49"
+    },
+    {
+      "id": 14208,
+      "url": "https://romanletters.org/letters/theodore_studite/151/",
+      "status": 200,
+      "sha256": "ec8e857b3bd60f216feba81ed774878cd4befbd68f8a36f4131b044728661cd8"
+    },
+    {
+      "id": 14209,
+      "url": "https://romanletters.org/letters/theodore_studite/152/",
+      "status": 200,
+      "sha256": "b6792a55de893d94dca7f44aba7a945dc24e1940a6d667cb4c9c3fecda412b72"
+    },
+    {
+      "id": 14218,
+      "url": "https://romanletters.org/letters/theodore_studite/161/",
+      "status": 200,
+      "sha256": "8a57ebae75f6adcace73bec62f3ddf8ba787779cf2d2852cb39ba9ced337fd9f"
+    },
+    {
+      "id": 14223,
+      "url": "https://romanletters.org/letters/theodore_studite/166/",
+      "status": 200,
+      "sha256": "1e11c2e09b43f885dd8594767ea4eb857e9c704330b1139a5d6528ca31f875de"
+    },
+    {
+      "id": 14227,
+      "url": "https://romanletters.org/letters/theodore_studite/170/",
+      "status": 200,
+      "sha256": "628b5869cfcd5b75f01ac34dbcb7351f647b0347afc9723065567e4d3cbcbe6b"
+    },
+    {
+      "id": 14228,
+      "url": "https://romanletters.org/letters/theodore_studite/171/",
+      "status": 200,
+      "sha256": "2e8f5fa92da903b5be7601e2a9ad2a7fc977ce25a938cc98bde9ad747952a007"
+    },
+    {
+      "id": 14233,
+      "url": "https://romanletters.org/letters/theodore_studite/176/",
+      "status": 200,
+      "sha256": "e661e65c569244a1d5526139f44bb929879465c69a81e61443b42b8ab0e46ebc"
+    },
+    {
+      "id": 14234,
+      "url": "https://romanletters.org/letters/theodore_studite/177/",
+      "status": 200,
+      "sha256": "21d6e939fe8afb4965cff4975330326a3af204d8f53a117aacfbcf7b5ba9c2b8"
+    },
+    {
+      "id": 14235,
+      "url": "https://romanletters.org/letters/theodore_studite/178/",
+      "status": 200,
+      "sha256": "9eb81f69e22f104e77631658dfc8e0685c19b6de9ce5dd6ee662f845a606e1e8"
+    },
+    {
+      "id": 14244,
+      "url": "https://romanletters.org/letters/theodore_studite/187/",
+      "status": 200,
+      "sha256": "e5cb2717c32a48dd8187bc11af723dde6bf5e4de1c55ec4883be94d289c43b74"
+    },
+    {
+      "id": 14245,
+      "url": "https://romanletters.org/letters/theodore_studite/188/",
+      "status": 200,
+      "sha256": "a96b8eefee48a95e1c4e978e46bb45696311a7676c22a7915363605b9d64590b"
+    },
+    {
+      "id": 14262,
+      "url": "https://romanletters.org/letters/theodore_studite/205/",
+      "status": 200,
+      "sha256": "42bcadbd7ebe2a9eff9b25922a48dd74ab9edba84289853f37caf38e6edbdc15"
+    },
+    {
+      "id": 14263,
+      "url": "https://romanletters.org/letters/theodore_studite/206/",
+      "status": 200,
+      "sha256": "392e9244c527d4e0ddf2bdfb3c1cee0fdd8846da5d5704c7ebf989e668362bfc"
+    },
+    {
+      "id": 14266,
+      "url": "https://romanletters.org/letters/theodore_studite/209/",
+      "status": 200,
+      "sha256": "2e86e64da397bb53377f0f5538b7559406d03e5f5bc3c35f123312ba753e7b5a"
+    },
+    {
+      "id": 14267,
+      "url": "https://romanletters.org/letters/theodore_studite/210/",
+      "status": 200,
+      "sha256": "49628388841eb241ccf64627debac1acf6f36deb87535b5c57b542e3b27de70d"
+    },
+    {
+      "id": 14268,
+      "url": "https://romanletters.org/letters/theodore_studite/211/",
+      "status": 200,
+      "sha256": "fb494bd69ba2e7c3d3b55dc750aabd23c3931d28981477001be17c26e3bafba7"
+    },
+    {
+      "id": 14269,
+      "url": "https://romanletters.org/letters/theodore_studite/212/",
+      "status": 200,
+      "sha256": "26ffdd8e92dd7366ce12cfbbe4cc7700bbfcb1b2d85bbc09b728ea36a175e8d7"
+    },
+    {
+      "id": 14272,
+      "url": "https://romanletters.org/letters/theodore_studite/215/",
+      "status": 200,
+      "sha256": "cca37cec59ee7f0b8fd8bdc9602e89a93655747438fa7c00e64fbb191589dee9"
+    },
+    {
+      "id": 14278,
+      "url": "https://romanletters.org/letters/theodore_studite/221/",
+      "status": 200,
+      "sha256": "8cdbd3bec409d1d699dbab0835e210f411b636d8eb81ee650fbf431aaeab0010"
+    },
+    {
+      "id": 14280,
+      "url": "https://romanletters.org/letters/theodore_studite/223/",
+      "status": 200,
+      "sha256": "2c363307bcc0ea7701850f4c96fdf4bb632f691aa9701139acc1b48115cd3583"
+    },
+    {
+      "id": 14282,
+      "url": "https://romanletters.org/letters/theodore_studite/225/",
+      "status": 200,
+      "sha256": "b11979ec4d2629d47457416e921eb3513e272231f819af2da0aee009828177b6"
+    },
+    {
+      "id": 14287,
+      "url": "https://romanletters.org/letters/theodore_studite/230/",
+      "status": 200,
+      "sha256": "f3bd9443889e56d0f9d121641827346489aea57dfbd8d8d36cc7c6271f68d0c8"
+    },
+    {
+      "id": 14296,
+      "url": "https://romanletters.org/letters/theodore_studite/239/",
+      "status": 200,
+      "sha256": "6dd731036382ecd8081da619b91a3e10e97b667d44259a2e20a6e38284f468cf"
+    },
+    {
+      "id": 14301,
+      "url": "https://romanletters.org/letters/theodore_studite/244/",
+      "status": 200,
+      "sha256": "aa3749b913aea4a024185d440f52f169e71c0b162ac49748dd2505e1acf2c714"
+    },
+    {
+      "id": 14313,
+      "url": "https://romanletters.org/letters/theodore_studite/256/",
+      "status": 200,
+      "sha256": "8a98c3c1e5541562b25f1ff7f5bf4ec50e3d71392015b6e48b51ca76e94997dc"
+    },
+    {
+      "id": 14314,
+      "url": "https://romanletters.org/letters/theodore_studite/257/",
+      "status": 200,
+      "sha256": "6bf3faaa83162c7bd9573fc601a92fc36e8a7b9f8be41de834051fe8bbea696a"
+    },
+    {
+      "id": 14321,
+      "url": "https://romanletters.org/letters/theodore_studite/264/",
+      "status": 200,
+      "sha256": "90e2d5203d5c0856113fb78be5d4725e86a4cc7e2d35615a2207598c88a5c607"
+    },
+    {
+      "id": 14322,
+      "url": "https://romanletters.org/letters/theodore_studite/265/",
+      "status": 200,
+      "sha256": "d133d09f8c94d2a495d3020e57fe9bd1bc1239f56085c4b3e39678a27bfbdb96"
+    },
+    {
+      "id": 14326,
+      "url": "https://romanletters.org/letters/theodore_studite/269/",
+      "status": 200,
+      "sha256": "e763ac27a80fc712fae28e9ad10c4f7d716bf9ef2793a316ec0909a6981e349f"
+    },
+    {
+      "id": 14329,
+      "url": "https://romanletters.org/letters/theodore_studite/272/",
+      "status": 200,
+      "sha256": "63eeae8129c1e6416029a8050891d10879e37642673bce27df338159bc1d4aa4"
+    },
+    {
+      "id": 14335,
+      "url": "https://romanletters.org/letters/theodore_studite/278/",
+      "status": 200,
+      "sha256": "5cddad113a47194c5eec516f51f2a2cb22b4ae5bd72b74f7e2789e35cc7e7f8a"
+    },
+    {
+      "id": 14337,
+      "url": "https://romanletters.org/letters/theodore_studite/280/",
+      "status": 200,
+      "sha256": "aea11d0608e95398cb4cf81b7695a066e7ceb44796f611864521f007e5ee2a57"
+    },
+    {
+      "id": 14451,
+      "url": "https://romanletters.org/letters/theodore_studite/394/",
+      "status": 200,
+      "sha256": "c0cb8b05d108fc14b8f9f761b40e16dddee14970d12bcd511e981ae2bf745148"
+    },
+    {
+      "id": 14061,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/1/",
+      "status": 200,
+      "sha256": "a772f9b486a216093ec58ebc0b1ab7e90c33facfb177c618cb97660cff200e59"
+    },
+    {
+      "id": 14070,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/10/",
+      "status": 200,
+      "sha256": "f09ec54431568a001327a3db6fce99c8f0643ad90e17a75349fae636bf598652"
+    },
+    {
+      "id": 14073,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/13/",
+      "status": 200,
+      "sha256": "c0de836cb8e327c299ed2f05bae880aa6299c2c45855fb50aea3a9b3424de2ac"
+    },
+    {
+      "id": 14074,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/14/",
+      "status": 200,
+      "sha256": "e9bd486da0a2e727767a730bd83eff1977b1bfdcdff5f70b06419995df641c01"
+    },
+    {
+      "id": 14077,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/17/",
+      "status": 200,
+      "sha256": "b74ad5cc4e908c6394f5d9c86b2b7964add41a32b0ffc23d500151a293ac897f"
+    },
+    {
+      "id": 14081,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/21/",
+      "status": 200,
+      "sha256": "8ae1b6089b4de2978fd0e34c0e63255ffb9c65c43b3adb9410b5bd9a2dc942d5"
+    },
+    {
+      "id": 14082,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/22/",
+      "status": 200,
+      "sha256": "a4bd3a9e229dcd9379a3babd7184d0d08af439037de935d36416e184fca0c47f"
+    },
+    {
+      "id": 14083,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/23/",
+      "status": 200,
+      "sha256": "dc146773b12538c2f300376dc2271654d858a6ed6c3d5a31b4bbde101468b480"
+    },
+    {
+      "id": 14084,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/24/",
+      "status": 200,
+      "sha256": "cabd12fbe68eea62b32f8bd53e7fa94d6f35275a7b2551a676f819a052fddff8"
+    },
+    {
+      "id": 14085,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/25/",
+      "status": 200,
+      "sha256": "61be00f0a60684ed7511ae1d6c1f97a82c5fe505b0c85c69d1aeecf0c06f62c3"
+    },
+    {
+      "id": 14090,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/30/",
+      "status": 200,
+      "sha256": "4a047339f6e72530ea770819d9a4c3a379ec92cd2f73190150f26c2a28328aee"
+    },
+    {
+      "id": 14095,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/35/",
+      "status": 200,
+      "sha256": "422fc3faf254ab9e0da242f042c3434cceca6b270e58f2879289db81429b772f"
+    },
+    {
+      "id": 14096,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/36/",
+      "status": 200,
+      "sha256": "01094c2e0de0259db0f738e6adc8678d5b7c5db02a691ecaa53084ab2cc8fdf2"
+    },
+    {
+      "id": 14097,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/37/",
+      "status": 200,
+      "sha256": "d6c5a6e251f71e431d04c8ab7c90fcb8e4ce23752e82579670cb0ef7586f34a4"
+    },
+    {
+      "id": 14099,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/39/",
+      "status": 200,
+      "sha256": "a8daae8085d6e2f36bd5600f8fad8c5e9391f6aa9a86698d41e95a3ee376d6dc"
+    },
+    {
+      "id": 14100,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/40/",
+      "status": 200,
+      "sha256": "52004a037b4c4ba392e755e042d94ba1465df6f81b046a63ac1681051df865a3"
+    },
+    {
+      "id": 14101,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/41/",
+      "status": 200,
+      "sha256": "b4dd31d25b5d2ffeb0cf335702b4d39dc93a937d40c51e43e11069f3b5a10e86"
+    },
+    {
+      "id": 14103,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/43/",
+      "status": 200,
+      "sha256": "91e44193123b916f76d37a15085b365f30d721ade8fe761ffc4ed8d4f4b7e583"
+    },
+    {
+      "id": 14105,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/48/",
+      "status": 200,
+      "sha256": "b08ca8b801182e356fb79db8f945bd3c539595735406a1488e4371f9c1761ce1"
+    },
+    {
+      "id": 14108,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/51/",
+      "status": 200,
+      "sha256": "7dd12f6ea4ae6f8a3826b8f680160aa74278567c80e61d664d96f29e01d9e1df"
+    },
+    {
+      "id": 14109,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/52/",
+      "status": 200,
+      "sha256": "84c389e683137c6b1594c458263c330ffe52dd4dcefc55afdd362e3256b43f44"
+    },
+    {
+      "id": 14110,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/53/",
+      "status": 200,
+      "sha256": "53a3dde3773665500731beab6582840314b521776fc9a33b4b755a890f278181"
+    },
+    {
+      "id": 14118,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/61/",
+      "status": 200,
+      "sha256": "a89be581d0e9a7a8346db6665443c3916d44cab635bd753973abe09dde586952"
+    },
+    {
+      "id": 14126,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/69/",
+      "status": 200,
+      "sha256": "eae984f8c3fdb53ab1bb80421ae4c769b43ebaf48b24fcc8b2e820bdfcfbc416"
+    },
+    {
+      "id": 14136,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/79/",
+      "status": 200,
+      "sha256": "0782c2f365b60a1869e18835d2a4cc5a4813ba191da0092cd78cdb6518c6ebb0"
+    },
+    {
+      "id": 14149,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/92/",
+      "status": 200,
+      "sha256": "afa4c57f1f53022c578fbeb75c6dcbee9f4ab1604e8dafcb022d2807107db4bc"
+    },
+    {
+      "id": 14156,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/99/",
+      "status": 200,
+      "sha256": "9d13b2e1cd15fb998a129b565be79e4ed0fb53d22f9e59f86dfa5946bf10787a"
+    },
+    {
+      "id": 14159,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/102/",
+      "status": 200,
+      "sha256": "f11ce18268e4186856a256ea843b1c55adb0ae03d217e73e84111cd62bde5f48"
+    },
+    {
+      "id": 14164,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/107/",
+      "status": 200,
+      "sha256": "8f0e66ff8e0a272e2f1a88a08a7c5bef5fde04f257c671748c8df50cb6db31c5"
+    },
+    {
+      "id": 14175,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/118/",
+      "status": 200,
+      "sha256": "3411529c1c5cc03578f106ae848c87b68c28de16da22dcc31411da55a2b4aa9f"
+    },
+    {
+      "id": 14176,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/119/",
+      "status": 200,
+      "sha256": "b0c42491810f8e8f28926c1e68872ccbe2fcb1c14311868eab27c3a1da217ce0"
+    },
+    {
+      "id": 14177,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/120/",
+      "status": 200,
+      "sha256": "83ee7bde7b9ba5cf6c56b7e8071496eabe66898037439280c8d5586b3cd6bdb2"
+    },
+    {
+      "id": 14178,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/121/",
+      "status": 200,
+      "sha256": "b2f79fa6acdf17076a15fb0b74d55bd6da3f9f96d91e6f69abe8ee98a4895437"
+    },
+    {
+      "id": 14191,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/134/",
+      "status": 200,
+      "sha256": "42ff9b87f3114bc41aa8d77a624784329785552318a73f64cce47353edef7ed5"
+    },
+    {
+      "id": 14192,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/135/",
+      "status": 200,
+      "sha256": "ea01968dea136e06b7f3efab6320ee886eeaec0e2c54cbb9f933ab8b9f850526"
+    },
+    {
+      "id": 14203,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/146/",
+      "status": 200,
+      "sha256": "53fbf6807c90774aa90f49cf479d7cec7e6db9574a9a07cc834e1252b6dd0f8a"
+    },
+    {
+      "id": 14204,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/147/",
+      "status": 200,
+      "sha256": "83f0dd466282aac9aa727016e7daf6be389f7c80dae34f6e93b2b7775af69a49"
+    },
+    {
+      "id": 14208,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/151/",
+      "status": 200,
+      "sha256": "ec8e857b3bd60f216feba81ed774878cd4befbd68f8a36f4131b044728661cd8"
+    },
+    {
+      "id": 14209,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/152/",
+      "status": 200,
+      "sha256": "b6792a55de893d94dca7f44aba7a945dc24e1940a6d667cb4c9c3fecda412b72"
+    },
+    {
+      "id": 14218,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/161/",
+      "status": 200,
+      "sha256": "8a57ebae75f6adcace73bec62f3ddf8ba787779cf2d2852cb39ba9ced337fd9f"
+    },
+    {
+      "id": 14223,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/166/",
+      "status": 200,
+      "sha256": "1e11c2e09b43f885dd8594767ea4eb857e9c704330b1139a5d6528ca31f875de"
+    },
+    {
+      "id": 14227,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/170/",
+      "status": 200,
+      "sha256": "628b5869cfcd5b75f01ac34dbcb7351f647b0347afc9723065567e4d3cbcbe6b"
+    },
+    {
+      "id": 14228,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/171/",
+      "status": 200,
+      "sha256": "2e8f5fa92da903b5be7601e2a9ad2a7fc977ce25a938cc98bde9ad747952a007"
+    },
+    {
+      "id": 14233,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/176/",
+      "status": 200,
+      "sha256": "e661e65c569244a1d5526139f44bb929879465c69a81e61443b42b8ab0e46ebc"
+    },
+    {
+      "id": 14234,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/177/",
+      "status": 200,
+      "sha256": "21d6e939fe8afb4965cff4975330326a3af204d8f53a117aacfbcf7b5ba9c2b8"
+    },
+    {
+      "id": 14235,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/178/",
+      "status": 200,
+      "sha256": "9eb81f69e22f104e77631658dfc8e0685c19b6de9ce5dd6ee662f845a606e1e8"
+    },
+    {
+      "id": 14244,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/187/",
+      "status": 200,
+      "sha256": "e5cb2717c32a48dd8187bc11af723dde6bf5e4de1c55ec4883be94d289c43b74"
+    },
+    {
+      "id": 14245,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/188/",
+      "status": 200,
+      "sha256": "a96b8eefee48a95e1c4e978e46bb45696311a7676c22a7915363605b9d64590b"
+    },
+    {
+      "id": 14262,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/205/",
+      "status": 200,
+      "sha256": "42bcadbd7ebe2a9eff9b25922a48dd74ab9edba84289853f37caf38e6edbdc15"
+    },
+    {
+      "id": 14263,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/206/",
+      "status": 200,
+      "sha256": "392e9244c527d4e0ddf2bdfb3c1cee0fdd8846da5d5704c7ebf989e668362bfc"
+    },
+    {
+      "id": 14266,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/209/",
+      "status": 200,
+      "sha256": "2e86e64da397bb53377f0f5538b7559406d03e5f5bc3c35f123312ba753e7b5a"
+    },
+    {
+      "id": 14267,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/210/",
+      "status": 200,
+      "sha256": "49628388841eb241ccf64627debac1acf6f36deb87535b5c57b542e3b27de70d"
+    },
+    {
+      "id": 14268,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/211/",
+      "status": 200,
+      "sha256": "fb494bd69ba2e7c3d3b55dc750aabd23c3931d28981477001be17c26e3bafba7"
+    },
+    {
+      "id": 14269,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/212/",
+      "status": 200,
+      "sha256": "26ffdd8e92dd7366ce12cfbbe4cc7700bbfcb1b2d85bbc09b728ea36a175e8d7"
+    },
+    {
+      "id": 14272,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/215/",
+      "status": 200,
+      "sha256": "cca37cec59ee7f0b8fd8bdc9602e89a93655747438fa7c00e64fbb191589dee9"
+    },
+    {
+      "id": 14278,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/221/",
+      "status": 200,
+      "sha256": "8cdbd3bec409d1d699dbab0835e210f411b636d8eb81ee650fbf431aaeab0010"
+    },
+    {
+      "id": 14280,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/223/",
+      "status": 200,
+      "sha256": "2c363307bcc0ea7701850f4c96fdf4bb632f691aa9701139acc1b48115cd3583"
+    },
+    {
+      "id": 14282,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/225/",
+      "status": 200,
+      "sha256": "b11979ec4d2629d47457416e921eb3513e272231f819af2da0aee009828177b6"
+    },
+    {
+      "id": 14287,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/230/",
+      "status": 200,
+      "sha256": "f3bd9443889e56d0f9d121641827346489aea57dfbd8d8d36cc7c6271f68d0c8"
+    },
+    {
+      "id": 14296,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/239/",
+      "status": 200,
+      "sha256": "6dd731036382ecd8081da619b91a3e10e97b667d44259a2e20a6e38284f468cf"
+    },
+    {
+      "id": 14301,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/244/",
+      "status": 200,
+      "sha256": "aa3749b913aea4a024185d440f52f169e71c0b162ac49748dd2505e1acf2c714"
+    },
+    {
+      "id": 14313,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/256/",
+      "status": 200,
+      "sha256": "8a98c3c1e5541562b25f1ff7f5bf4ec50e3d71392015b6e48b51ca76e94997dc"
+    },
+    {
+      "id": 14314,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/257/",
+      "status": 200,
+      "sha256": "6bf3faaa83162c7bd9573fc601a92fc36e8a7b9f8be41de834051fe8bbea696a"
+    },
+    {
+      "id": 14321,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/264/",
+      "status": 200,
+      "sha256": "90e2d5203d5c0856113fb78be5d4725e86a4cc7e2d35615a2207598c88a5c607"
+    },
+    {
+      "id": 14322,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/265/",
+      "status": 200,
+      "sha256": "d133d09f8c94d2a495d3020e57fe9bd1bc1239f56085c4b3e39678a27bfbdb96"
+    },
+    {
+      "id": 14326,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/269/",
+      "status": 200,
+      "sha256": "e763ac27a80fc712fae28e9ad10c4f7d716bf9ef2793a316ec0909a6981e349f"
+    },
+    {
+      "id": 14329,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/272/",
+      "status": 200,
+      "sha256": "63eeae8129c1e6416029a8050891d10879e37642673bce27df338159bc1d4aa4"
+    },
+    {
+      "id": 14335,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/278/",
+      "status": 200,
+      "sha256": "5cddad113a47194c5eec516f51f2a2cb22b4ae5bd72b74f7e2789e35cc7e7f8a"
+    },
+    {
+      "id": 14337,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/280/",
+      "status": 200,
+      "sha256": "aea11d0608e95398cb4cf81b7695a066e7ceb44796f611864521f007e5ee2a57"
+    },
+    {
+      "id": 14451,
+      "url": "https://scholarly.romanletters.org/letters/theodore_studite/394/",
+      "status": 200,
+      "sha256": "c0cb8b05d108fc14b8f9f761b40e16dddee14970d12bcd511e981ae2bf745148"
+    }
+  ]
+}
