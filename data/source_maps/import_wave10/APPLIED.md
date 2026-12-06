@@ -24,3 +24,7 @@ The eight retain decisions and the nine identification-only records concern the 
 From the repository root run `python3 -B data/source_maps/import_wave10/apply_wave10.py` for guarded transactional replay. Repeating the application changed zero rows. An isolated `--root PATH --rollback` rehearsal restored the previous catalogue fingerprint and both queue files. A deliberate change to Julian L6412's historical English prevented replay. The journal regenerated with the same digest.
 
 The scholarly validator reported zero errors and 4,397 warnings (wave 9 had 4,402), with its 14 previously reviewed findings reported separately. After the Node 22 build, run `python3 -B data/source_maps/import_wave10/verify_export.py` to verify the changed readers, Pagefind texts, archive hashes and route coverage. Add `--live` to check 15 reader pages and the three supplementary files on each domain. The receipt records the independent wave 9 backups for immediate production rollback.
+
+## Production readback
+
+The verified content commit is `7d5810e7012e91ff2c45015f8c2ba9ffb9a5e869`. All 32,352 files in each deployed root matched the export manifest. All 36 sampled HTTPS responses, including the three supplementary texts per domain, matched the verified export. The deployment receipt records the individual URLs, SHA-256 digests and backup locations.
