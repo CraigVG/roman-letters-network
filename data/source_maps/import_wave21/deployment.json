@@ -1,0 +1,223 @@
+{
+  "content_commit": "0058c457b7b7c45f996c5e8e44fdab160cb6c3ce",
+  "previous_receipt": "64ec89e8ac20149e50e600c68d9d8a4ef252d8a2",
+  "verified_utc": "2026-12-06T09:58:54.903577+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32393,
+    "bytes": 1377479375,
+    "sha256": "13becd308a2d7afc654d8e25a2e8e21934d5fa9e59c1de277266540ffbc8293f"
+  },
+  "prior_manifest": {
+    "files": 32392,
+    "bytes": 1377139953,
+    "sha256": "53823768ac8d781f29b3639753e0c2e159df35ae05e51d2d1f3d0c5e9ea7a712"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave21-f0e7dd3",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave21-f0e7dd3"
+  },
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4393,
+      "REVIEWED FALSE POSITIVES": 14
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4392,
+      "REVIEWED FALSE POSITIVES": 14
+    }
+  },
+  "edits": 8,
+  "groups": 5,
+  "preface_id": 18567,
+  "preface_ref": "cassiodorus.11.praef",
+  "preface_hashes": {
+    "latin_text": "955161f03ca12714732ea8e6aab0a5876e30929acfe9dd8a6da3f315e6f274ee",
+    "english_text": null,
+    "modern_english": "f458c2a6ec259c91de1a566536d5d11fffca61b99693d3dba3b38e0b76e5f124",
+    "recipient_id": "7b4f6f46093c9812bff7745ec3bc0f70d49ad40f18ae3bba91f719f15c0571f7",
+    "subject_summary": "86be9c4685fc25e1585181e6d7f49b69ddde0116cc94e2c274dec20cc01aa984",
+    "quick_summary": "b3d0ec4d03b5481e794fffa1eb86a80c2d5bacf6b4194f0d95303c4b7182aa01",
+    "topics": "02202d28b5d20c89b5462f33da2bc39fb5edbc57d975b2f80fcf0f2d104a0bf7"
+  },
+  "navigation": {
+    "previous": "/letters/cassiodorus/10035/",
+    "preface": "/letters/cassiodorus/11000/",
+    "next": "/letters/cassiodorus/11001/"
+  },
+  "before_live": [
+    {
+      "id": 251,
+      "url": "https://romanletters.org/letters/jerome/92/",
+      "sha256": "641e8de527a19fdc57254a3cd54364cc52f7b0db194058d204b0be64dd36d5f6"
+    },
+    {
+      "id": 2539,
+      "url": "https://romanletters.org/letters/cassiodorus/1/",
+      "sha256": "e4e266235458e4ea5b071c1fdea47328c31e774e24eb8322975eb3fc24712618"
+    },
+    {
+      "id": 2938,
+      "url": "https://romanletters.org/letters/cassiodorus/11005/",
+      "sha256": "d49db8f5adf4ca69533b350cf9ae60de2c829076cdb824d313f112fb7c41f3ab"
+    },
+    {
+      "id": 2973,
+      "url": "https://romanletters.org/letters/cassiodorus/11036/",
+      "sha256": "7f22f9462aaa4a5e4537f1bfd94baa1de5e7943b87ac52a5dfa5f477beb552d6"
+    },
+    {
+      "id": 13488,
+      "url": "https://romanletters.org/letters/cicero_familiares/cic.fam.15.vii/",
+      "sha256": "0f889fcb619b2c8b35841285ef12f7516fd0583c80d5a44721ac2cd829a4b4df"
+    },
+    {
+      "id": 17123,
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-558/",
+      "sha256": "bee6d58ba17b6eff7e6b660ffe655b8c6113744915c8905151917304ae512076"
+    },
+    {
+      "id": 251,
+      "url": "https://scholarly.romanletters.org/letters/jerome/92/",
+      "sha256": "641e8de527a19fdc57254a3cd54364cc52f7b0db194058d204b0be64dd36d5f6"
+    },
+    {
+      "id": 2539,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1/",
+      "sha256": "e4e266235458e4ea5b071c1fdea47328c31e774e24eb8322975eb3fc24712618"
+    },
+    {
+      "id": 2938,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/11005/",
+      "sha256": "d49db8f5adf4ca69533b350cf9ae60de2c829076cdb824d313f112fb7c41f3ab"
+    },
+    {
+      "id": 2973,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/11036/",
+      "sha256": "7f22f9462aaa4a5e4537f1bfd94baa1de5e7943b87ac52a5dfa5f477beb552d6"
+    },
+    {
+      "id": 13488,
+      "url": "https://scholarly.romanletters.org/letters/cicero_familiares/cic.fam.15.vii/",
+      "sha256": "0f889fcb619b2c8b35841285ef12f7516fd0583c80d5a44721ac2cd829a4b4df"
+    },
+    {
+      "id": 17123,
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-558/",
+      "sha256": "bee6d58ba17b6eff7e6b660ffe655b8c6113744915c8905151917304ae512076"
+    }
+  ],
+  "after_summary": "18141 directory indexes, 673 queued exceptions, 9 readers/listings verified.",
+  "after_live": [
+    {
+      "id": 18567,
+      "url": "https://romanletters.org/letters/cassiodorus/11000/",
+      "status": 200,
+      "sha256": "6ea04036bfd06b109f7fb0f1db6f92c078d308a97cc91517732aa13550cfe5e2"
+    },
+    {
+      "id": 2938,
+      "url": "https://romanletters.org/letters/cassiodorus/11005/",
+      "status": 200,
+      "sha256": "4eefc3cc93b3f1206be406620f2ac69ce95ac7728b773af175db179b08b0c2ad"
+    },
+    {
+      "id": 2973,
+      "url": "https://romanletters.org/letters/cassiodorus/11036/",
+      "status": 200,
+      "sha256": "6e63272006999657c3f5638d8c8b667f0ee0f1b42abdbd6ff78dea27fd758a2a"
+    },
+    {
+      "id": 13488,
+      "url": "https://romanletters.org/letters/cicero_familiares/cic.fam.15.vii/",
+      "status": 200,
+      "sha256": "062ae26393ba13a7d2877cc84d38a633af9aee8e520802d0b459da5c1c32b366"
+    },
+    {
+      "id": 17123,
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-558/",
+      "status": 200,
+      "sha256": "9d73665d8043b9043539ce340238275508b283b5153e56632dc455bf9cb22496"
+    },
+    {
+      "id": 251,
+      "url": "https://romanletters.org/letters/jerome/92/",
+      "status": 200,
+      "sha256": "f0bdc960012cbeb38ba3f100ee7b844d0315b7168adb307fe7dd5185ae04e5b7"
+    },
+    {
+      "id": 2939,
+      "url": "https://romanletters.org/letters/cassiodorus/11001/",
+      "status": 200,
+      "sha256": "81f8c67121a35367c2577d2a13d89d945b32aded1f7ffb69adf292a5cb309d92"
+    },
+    {
+      "id": 2539,
+      "url": "https://romanletters.org/letters/cassiodorus/1/",
+      "status": 200,
+      "sha256": "47a59e3faeebcfe5ab7c6350e027a83f9879f287446fbede2151386ffca03c84"
+    },
+    {
+      "id": null,
+      "url": "https://romanletters.org/letters/cassiodorus/",
+      "status": 200,
+      "sha256": "975c390ab41980e052db62fa07850ba19780bda86bcd7bc00f5ea619b9f6102b"
+    },
+    {
+      "id": 18567,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/11000/",
+      "status": 200,
+      "sha256": "6ea04036bfd06b109f7fb0f1db6f92c078d308a97cc91517732aa13550cfe5e2"
+    },
+    {
+      "id": 2938,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/11005/",
+      "status": 200,
+      "sha256": "4eefc3cc93b3f1206be406620f2ac69ce95ac7728b773af175db179b08b0c2ad"
+    },
+    {
+      "id": 2973,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/11036/",
+      "status": 200,
+      "sha256": "6e63272006999657c3f5638d8c8b667f0ee0f1b42abdbd6ff78dea27fd758a2a"
+    },
+    {
+      "id": 13488,
+      "url": "https://scholarly.romanletters.org/letters/cicero_familiares/cic.fam.15.vii/",
+      "status": 200,
+      "sha256": "062ae26393ba13a7d2877cc84d38a633af9aee8e520802d0b459da5c1c32b366"
+    },
+    {
+      "id": 17123,
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-558/",
+      "status": 200,
+      "sha256": "9d73665d8043b9043539ce340238275508b283b5153e56632dc455bf9cb22496"
+    },
+    {
+      "id": 251,
+      "url": "https://scholarly.romanletters.org/letters/jerome/92/",
+      "status": 200,
+      "sha256": "f0bdc960012cbeb38ba3f100ee7b844d0315b7168adb307fe7dd5185ae04e5b7"
+    },
+    {
+      "id": 2939,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/11001/",
+      "status": 200,
+      "sha256": "81f8c67121a35367c2577d2a13d89d945b32aded1f7ffb69adf292a5cb309d92"
+    },
+    {
+      "id": 2539,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/1/",
+      "status": 200,
+      "sha256": "47a59e3faeebcfe5ab7c6350e027a83f9879f287446fbede2151386ffca03c84"
+    },
+    {
+      "id": null,
+      "url": "https://scholarly.romanletters.org/letters/cassiodorus/",
+      "status": 200,
+      "sha256": "975c390ab41980e052db62fa07850ba19780bda86bcd7bc00f5ea619b9f6102b"
+    }
+  ]
+}

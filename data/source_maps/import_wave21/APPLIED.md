@@ -27,3 +27,7 @@ python3 -B "$p/verify_export.py" --live
 For database rollback on a release copy run the apply command with `--root PATH --rollback`. Two preparations yielded the same journal hash. Apply and rollback each changed seven records (five existing letters, one new preface and the collection count). Repeats changed zero. Rollback removed only the inserted row and restored the wave 20 fingerprint, sequence and queues. A deliberately altered L2938 blocked replay. A complete database comparison found exactly the journaled changes.
 
 The scholarly validator returned zero errors and 14 reviewed false positives. Total warnings moved from 4,393 to 4,392. The previous XI.5 and XI.36 name warnings cleared. Jerome 92 adds a length warning because its complete 15,280-character modern English is compared with the 3,204-character earlier synopsis; the catalogue has no Latin for that letter. Step 5 found 673 tracked exceptions and zero untracked, headers, very short translations or duplicate groups above two copies.
+
+## Production
+
+Deployed content `0058c457b7b7c45f996c5e8e44fdab160cb6c3ce` with Node 22.23.5. All 18,140 previous directory indexes survived and the preface added one. Both backups matched all 32,392 wave 20 files. Every one of the 32,393 files in each deployed root matched the new manifest. The 18 live reader and collection responses matched the verified export. The URLs, SHA-256 digests and backup paths are in `deployment.json`.
