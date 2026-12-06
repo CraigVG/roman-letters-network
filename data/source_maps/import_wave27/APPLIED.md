@@ -19,3 +19,7 @@ python3 -B "$packet/apply_wave27.py"
 To roll back the catalogue copy, add `--root PATH --rollback` to the apply command. The rehearsal changed six records on apply and six on rollback, including the derived collection count. Repeats changed zero. Rollback restored the original catalogue fingerprint, queues and SQLite sequence. A stale L15156 prevented the entire transaction, including the insert. Full comparisons across every database table found only the journaled changes.
 
 The scholarly validator reported zero errors, 4,393 warnings and 14 previously reviewed false positives before and after. SQLite integrity and foreign keys passed. The pre-deployment checklist found 673 queued exceptions, zero untracked, zero headers, zero very short translations and zero duplicate groups above two.
+
+## Publication
+
+Content commit `ef90b767fef547e04812c2b0c7ac44ba650dfe8f` passed the Node 22.23.5 production build. The export contains all 18,141 previous directory indexes plus the new Ep. XXIX reader and correspondence index. Each independent backup matched wave 26’s 32,391-file manifest. After rsync, all 32,398 files in each document root matched the verified export. All 16 HTTPS checks returned the expected reader bytes, including the new Ep. XXIX, its neighbors and the collection listing, Augustine 181 and Libanius 969 on each domain. See `deployment.json` for URLs, response digests and backup locations.

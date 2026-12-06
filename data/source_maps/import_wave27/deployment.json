@@ -1,0 +1,216 @@
+{
+  "content_commit": "ef90b767fef547e04812c2b0c7ac44ba650dfe8f",
+  "previous_receipt": "0cc416cf95a01c38b467add8a792c7578c9b4ad6",
+  "verified_utc": "2026-12-06T11:28:58.067718+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32398,
+    "bytes": 1377303369,
+    "sha256": "246393f45897543d473a954d87a611b3eaed4af946682a2dff7783f1da39dc29"
+  },
+  "prior_manifest": {
+    "files": 32391,
+    "bytes": 1377337544,
+    "sha256": "0c71b18c6aa452b39cd4b5645c16a452d3694551c52e14d76be242e5e93173ab"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave27-0cc416c",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave27-0cc416c"
+  },
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4393,
+      "REVIEWED FALSE POSITIVES": 14
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4393,
+      "REVIEWED FALSE POSITIVES": 14
+    }
+  },
+  "new_id": 18568,
+  "innocent_operations": 4,
+  "libanius_id": 15503,
+  "holds": {},
+  "navigation": [
+    25,
+    26,
+    35,
+    27
+  ],
+  "before_summary": "before: 6 readers and listings verified; 18141 routes; 673 queued exceptions, zero untracked.",
+  "after_summary": "after: 8 readers and listings verified; 18143 routes; 673 queued exceptions, zero untracked.",
+  "before_live": [
+    {
+      "id": 6394,
+      "url": "https://romanletters.org/letters/innocent_i/25/",
+      "status": 200,
+      "sha256": "369b17afb65466678f21d3cdd443a45254c4662bb573cb74e07fbb42a8d8c72f"
+    },
+    {
+      "id": 6395,
+      "url": "https://romanletters.org/letters/innocent_i/26/",
+      "status": 200,
+      "sha256": "d70c91063f9f8b412e653294320ef8425525daee2b111a07f6549b3c2888013d"
+    },
+    {
+      "id": 6396,
+      "url": "https://romanletters.org/letters/innocent_i/27/",
+      "status": 200,
+      "sha256": "8118f0ae0ea4f14d7464b8b9e1d5d1d26766557babf27ac581d1dfddb7eb23a3"
+    },
+    {
+      "id": 15156,
+      "url": "https://romanletters.org/letters/augustine_hippo/181/",
+      "status": 200,
+      "sha256": "ace574fd9286672d15bbdd43dec0e4f37d73a71b349e82dc51a6d4af7eb9b856"
+    },
+    {
+      "id": 15503,
+      "url": "https://romanletters.org/letters/libanius/969/",
+      "status": 200,
+      "sha256": "22e30beb47a00716b007cd0212518ff0c2e60dfb6a5ba6987f94f29b5da9466a"
+    },
+    {
+      "id": null,
+      "url": "https://romanletters.org/letters/innocent_i/",
+      "status": 200,
+      "sha256": "53ae4d73335d22c1801ce161eb8988b4691d6d9bf93ac2e9e046ec83dabe42be"
+    },
+    {
+      "id": 6394,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/25/",
+      "status": 200,
+      "sha256": "369b17afb65466678f21d3cdd443a45254c4662bb573cb74e07fbb42a8d8c72f"
+    },
+    {
+      "id": 6395,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/26/",
+      "status": 200,
+      "sha256": "d70c91063f9f8b412e653294320ef8425525daee2b111a07f6549b3c2888013d"
+    },
+    {
+      "id": 6396,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/27/",
+      "status": 200,
+      "sha256": "8118f0ae0ea4f14d7464b8b9e1d5d1d26766557babf27ac581d1dfddb7eb23a3"
+    },
+    {
+      "id": 15156,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/181/",
+      "status": 200,
+      "sha256": "ace574fd9286672d15bbdd43dec0e4f37d73a71b349e82dc51a6d4af7eb9b856"
+    },
+    {
+      "id": 15503,
+      "url": "https://scholarly.romanletters.org/letters/libanius/969/",
+      "status": 200,
+      "sha256": "22e30beb47a00716b007cd0212518ff0c2e60dfb6a5ba6987f94f29b5da9466a"
+    },
+    {
+      "id": null,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/",
+      "status": 200,
+      "sha256": "53ae4d73335d22c1801ce161eb8988b4691d6d9bf93ac2e9e046ec83dabe42be"
+    }
+  ],
+  "after_live": [
+    {
+      "id": 6394,
+      "url": "https://romanletters.org/letters/innocent_i/25/",
+      "status": 200,
+      "sha256": "a43a11ef4f481046cedbd5abb473d9f933af0b69f1fc8cb8a17a3cc7e152c085"
+    },
+    {
+      "id": 6395,
+      "url": "https://romanletters.org/letters/innocent_i/26/",
+      "status": 200,
+      "sha256": "22aa401d242f95b1028eb6dc7a94a3ea1bc7b903a316b3b55caf957dd0de9ff5"
+    },
+    {
+      "id": 6396,
+      "url": "https://romanletters.org/letters/innocent_i/27/",
+      "status": 200,
+      "sha256": "49fc37b5a225bebc203dcad944023790ff8b5dc8d710dc5623867b1b47bb20b0"
+    },
+    {
+      "id": 15156,
+      "url": "https://romanletters.org/letters/augustine_hippo/181/",
+      "status": 200,
+      "sha256": "f6fcd4fe48bd066e18c47d46328e79b61d0f4c158d9c674e9f73a73e9e842270"
+    },
+    {
+      "id": 15503,
+      "url": "https://romanletters.org/letters/libanius/969/",
+      "status": 200,
+      "sha256": "78b1513bc077303a1325f1d41031a1e0221522aab371441ccadcf9af311321ec"
+    },
+    {
+      "id": 18568,
+      "url": "https://romanletters.org/letters/innocent_i/35/",
+      "status": 200,
+      "sha256": "bcb12616c7a3323fd345ead724e3db484804c7b0e87797ff4a77d7a46a13a232"
+    },
+    {
+      "id": null,
+      "url": "https://romanletters.org/letters/innocent_i/",
+      "status": 200,
+      "sha256": "c6f35f144107b9f7fe8d3eab4c5999c288335aa901379fbde3488893b607d199"
+    },
+    {
+      "id": "correspondence",
+      "url": "https://romanletters.org/correspondence/aurelius-and-carthage-council-bishops/innocent-i/",
+      "status": 200,
+      "sha256": "6d8f4cd94d018b75a2d0de9238acb2480320ad3fedff08a31d14452937c51559"
+    },
+    {
+      "id": 6394,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/25/",
+      "status": 200,
+      "sha256": "a43a11ef4f481046cedbd5abb473d9f933af0b69f1fc8cb8a17a3cc7e152c085"
+    },
+    {
+      "id": 6395,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/26/",
+      "status": 200,
+      "sha256": "22aa401d242f95b1028eb6dc7a94a3ea1bc7b903a316b3b55caf957dd0de9ff5"
+    },
+    {
+      "id": 6396,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/27/",
+      "status": 200,
+      "sha256": "49fc37b5a225bebc203dcad944023790ff8b5dc8d710dc5623867b1b47bb20b0"
+    },
+    {
+      "id": 15156,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/181/",
+      "status": 200,
+      "sha256": "f6fcd4fe48bd066e18c47d46328e79b61d0f4c158d9c674e9f73a73e9e842270"
+    },
+    {
+      "id": 15503,
+      "url": "https://scholarly.romanletters.org/letters/libanius/969/",
+      "status": 200,
+      "sha256": "78b1513bc077303a1325f1d41031a1e0221522aab371441ccadcf9af311321ec"
+    },
+    {
+      "id": 18568,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/35/",
+      "status": 200,
+      "sha256": "bcb12616c7a3323fd345ead724e3db484804c7b0e87797ff4a77d7a46a13a232"
+    },
+    {
+      "id": null,
+      "url": "https://scholarly.romanletters.org/letters/innocent_i/",
+      "status": 200,
+      "sha256": "c6f35f144107b9f7fe8d3eab4c5999c288335aa901379fbde3488893b607d199"
+    },
+    {
+      "id": "correspondence",
+      "url": "https://scholarly.romanletters.org/correspondence/aurelius-and-carthage-council-bishops/innocent-i/",
+      "status": 200,
+      "sha256": "6d8f4cd94d018b75a2d0de9238acb2480320ad3fedff08a31d14452937c51559"
+    }
+  ]
+}
