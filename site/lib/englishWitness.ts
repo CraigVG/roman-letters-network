@@ -5,6 +5,7 @@ import wave8 from '../../data/source_maps/import_wave8/english_witnesses.json';
 import wave10 from '../../data/source_maps/import_wave10/english_witnesses.json';
 
 import wave11 from '../../data/source_maps/import_wave11/english_witnesses.json';
+import wave12 from '../../data/source_maps/import_wave12/english_witnesses.json';
 import gregoryFragment from '../../data/source_maps/import_wave11/gregory_fragment.json';
 
 export function gregoryFragmentReference(id: number, original: string | null): string | undefined {
@@ -16,7 +17,7 @@ export function gregoryFragmentReference(id: number, original: string | null): s
 
 export type EnglishWitnessKind = 'project' | 'shuckburgh';
 
-const witnesses: Record<string, { sha256: string; kind: string }> = { ...wave6, ...wave8, ...wave10, ...wave11 };
+const witnesses: Record<string, { sha256: string; kind: string }> = { ...wave6, ...wave8, ...wave10, ...wave11, ...wave12 };
 
 export function englishWitnessKind(id: number, text: string | null): EnglishWitnessKind | undefined {
   const entry = witnesses[id];

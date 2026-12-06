@@ -74,7 +74,7 @@ id,collection,action,modern_present,already_in_quarantine,reason
 714,gregory_great,prepare audited translation from verified witness,False,False,2C#68 L714 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 725,gregory_great,prepare audited translation from verified witness,False,False,2C#71 L725 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 738,gregory_great,prepare audited translation from verified witness,False,True,2C#73 L738 needs retranslation
-739,gregory_great,prepare audited translation from verified witness,False,True,2C#74 L739 needs retranslation
+739,gregory_great,complete audited project translation in english_text,False,True,Wave 12 supplies the full English reply to Felix.
 851,basil_caesarea,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 852,basil_caesarea,prepare audited translation from verified witness,False,True,2C#76 L852 needs retranslation
 853,basil_caesarea,prepare audited translation from verified witness,False,True,2C#77 L853 needs retranslation
