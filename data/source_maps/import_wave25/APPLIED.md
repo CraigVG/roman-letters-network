@@ -19,3 +19,7 @@ python3 -B data/source_maps/import_wave15/apply_wave15.py --packet "$packet"
 Add `--root PATH --rollback` to the apply command to restore a catalogue copy. Two preparations produced the same journal checksum. Rehearsal apply and rollback each changed 66 rows and zero queue files. Repeating either changed zero rows. An altered L6153 Latin field blocked replay. A comparison of all database tables verified exactly 66 changed English fields and 20 changed original-language fields. All old and new values matched the journal, and the entire L6395 row matched wave 24.
 
 SQLite integrity and foreign keys passed. The scholarly validator returned zero errors, 4,392 warnings and 14 previously reviewed false positives before and after. Step 5 found 673 queued exceptions, zero untracked, zero headers, zero very short translations and zero duplicate groups above two.
+
+## Publication
+
+Content commit `53f288311a768bc0c5a45cb84908e3fc73974317` passed the Node 22.23.5 production build. The export retained all 18,141 directory indexes. Each independent backup matched wave 24’s 32,395-file manifest. After rsync, all 32,395 files in each document root matched the verified export. All 134 HTTPS checks returned the expected reader bytes, including all four Isidore headings, Gelasius L6153 and the deferred Innocent L6395 on each domain. See `deployment.json` for URLs, response digests and backup locations.
