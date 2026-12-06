@@ -20,3 +20,7 @@ Run `python3 -B data/source_maps/import_wave13/apply_wave13.py` from the release
 ## Checks
 
 SQLite integrity and foreign keys passed. The scholarly validator returned zero errors, 4,390 warnings and 14 previously reviewed false positives, matching wave 14. Step 5 found 673 tracked exceptions, zero untracked exceptions, zero translation headers, zero very short translations and zero duplicate English groups of more than two. The corpus contains 12,358 records. The independent full read covered all newly supplied translations. Run `python3 -B data/source_maps/import_wave13/verify_export.py --live` after the Node 22 build to verify the rendered witnesses, Pagefind text, browse routes, composite destinations, target anchor and both published copies.
+
+## Publication
+
+Content commit `64ad037d833512ba72cf1ef17e8ca76c5a282aa2` passed the Node 22.23.5 build. All 18,121 prior directory indexes survived, with 19 additional routes. Independent backups for both roots matched all 32,351 wave 14 files. After rsync, each of the 32,393 deployed files in each root matched the export manifest. The 46 HTTPS checks in `deployment.json` returned HTTP 200 and matched the verified HTML byte for byte.

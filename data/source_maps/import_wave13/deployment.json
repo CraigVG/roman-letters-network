@@ -1,0 +1,325 @@
+{
+  "content_commit": "64ad037d833512ba72cf1ef17e8ca76c5a282aa2",
+  "wave14_receipt": "5c60cae09979d3f1130970343c79c289c04bfc27",
+  "verified_utc": "2026-12-06T08:55:46.123278+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32393,
+    "bytes": 1377140247,
+    "sha256": "c003331c0aed18d9e6eb600266a8cc04058c1795945fac264f0904ad211097be"
+  },
+  "prior_manifest": {
+    "files": 32351,
+    "bytes": 1375703222,
+    "sha256": "658e4bc4d73722ed17e395a1e401cdd78e1bfac1e1a13d01d396770536261aa0"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave13-0960ebb",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave13-0960ebb"
+  },
+  "validator": {
+    "before": {
+      "ERRORS": 0,
+      "WARNINGS": 4390,
+      "REVIEWED FALSE POSITIVES": 14
+    },
+    "after": {
+      "ERRORS": 0,
+      "WARNINGS": 4390,
+      "REVIEWED FALSE POSITIVES": 14
+    }
+  },
+  "before_live_matches": {
+    "romanletters.org": [
+      9014,
+      9026,
+      9027,
+      9028
+    ],
+    "scholarly.romanletters.org": [
+      9014,
+      9026,
+      9027,
+      9028
+    ]
+  },
+  "verified": "23 readers verified, 18140 directory indexes, 673 queued missing translations, zero untracked and zero headers.",
+  "live": [
+    {
+      "id": 5425,
+      "url": "https://romanletters.org/letters/symmachus/9014/",
+      "status": 200,
+      "sha256": "8ef613051139afe86e0492fe8534b6da9899c9b0d7763f1657318e805fe0c3e0"
+    },
+    {
+      "id": 5437,
+      "url": "https://romanletters.org/letters/symmachus/9026/",
+      "status": 200,
+      "sha256": "3606e41adc0727acee5d2f02d2411e522433095ce94b89bebb0ca1aa766bc05d"
+    },
+    {
+      "id": 5438,
+      "url": "https://romanletters.org/letters/symmachus/9027/",
+      "status": 200,
+      "sha256": "9d11e7880c20b6c7722983640323e91dcd31af85140ff990c7523cf2dc6ac2b2"
+    },
+    {
+      "id": 5439,
+      "url": "https://romanletters.org/letters/symmachus/9028/",
+      "status": 200,
+      "sha256": "9cfb10d231c884361e11f91b03a4aa201e2fcfaf595976a5993999fdf80b9aba"
+    },
+    {
+      "id": 18548,
+      "url": "https://romanletters.org/letters/symmachus/9068/",
+      "status": 200,
+      "sha256": "53b4f1cff7de42dd79346ba5133c42e81b17d004d42cb12241bfefda18501a8c"
+    },
+    {
+      "id": 18549,
+      "url": "https://romanletters.org/letters/symmachus/9069/",
+      "status": 200,
+      "sha256": "19f2c196c7c2d4fc9234e9b29f0129a1eeeb7f190d39c8f7bb8ea30ea91d5f3e"
+    },
+    {
+      "id": 18550,
+      "url": "https://romanletters.org/letters/symmachus/9070/",
+      "status": 200,
+      "sha256": "077265f41f67ee89387ffbe0bd0df0a56676c597952b2befda6d2f546b329ba3"
+    },
+    {
+      "id": 18551,
+      "url": "https://romanletters.org/letters/symmachus/9071/",
+      "status": 200,
+      "sha256": "504dae8f284ef97c36dc5bca277485c7e2d18a3141111ddd2dba40892727afe1"
+    },
+    {
+      "id": 18552,
+      "url": "https://romanletters.org/letters/symmachus/9072/",
+      "status": 200,
+      "sha256": "d3d8c0653481841270d50fb8dae00df03f02d8f8252c2ef9750013354ff0de38"
+    },
+    {
+      "id": 18553,
+      "url": "https://romanletters.org/letters/symmachus/9073/",
+      "status": 200,
+      "sha256": "53003fe0dc47b1b31f5cea35e28ad980f626107c3055eee5aeac74192136e625"
+    },
+    {
+      "id": 18554,
+      "url": "https://romanletters.org/letters/symmachus/9074/",
+      "status": 200,
+      "sha256": "83c1d0e56347b695e6846b087d37045e88e98d6888f7fca02c28094944b71340"
+    },
+    {
+      "id": 18555,
+      "url": "https://romanletters.org/letters/symmachus/9075/",
+      "status": 200,
+      "sha256": "70bb9e1bd0051eb814a0db7ec826650f4d37e964ca4c2d14f4b961f0135dbf52"
+    },
+    {
+      "id": 18556,
+      "url": "https://romanletters.org/letters/symmachus/9076/",
+      "status": 200,
+      "sha256": "282b5cb3468b569e12537dceecaaebd4b82ffcb98dca714b1506fbf1ea97a2e5"
+    },
+    {
+      "id": 18557,
+      "url": "https://romanletters.org/letters/symmachus/9077/",
+      "status": 200,
+      "sha256": "c411b91aa5464fe76f0f3d0b2ac2a90c9d33f47faa20c6beddeedaa513a3f4db"
+    },
+    {
+      "id": 18558,
+      "url": "https://romanletters.org/letters/symmachus/9078/",
+      "status": 200,
+      "sha256": "f9b083cf6833d29af4c1c5022b15992f1ed1e8b580d2eff39aef59f62b34dca1"
+    },
+    {
+      "id": 18559,
+      "url": "https://romanletters.org/letters/symmachus/9079/",
+      "status": 200,
+      "sha256": "0e19dddf30815dc0a1daded950fb86850b3b57abbbbd797db3603c8d92dc4f48"
+    },
+    {
+      "id": 18560,
+      "url": "https://romanletters.org/letters/symmachus/9080/",
+      "status": 200,
+      "sha256": "1ddc0f73d9fbe1d5a6090ac95affde15d7b56660a747bbf76707d9ab67d8c41d"
+    },
+    {
+      "id": 18561,
+      "url": "https://romanletters.org/letters/symmachus/9081/",
+      "status": 200,
+      "sha256": "52799a8082b0e77d4a89970e335bd3b02c0faec2999d66f1b561efb4b4c489fb"
+    },
+    {
+      "id": 18562,
+      "url": "https://romanletters.org/letters/symmachus/9082/",
+      "status": 200,
+      "sha256": "74058213823e87d776cb71eb1351336b8e047666b74dfb1d48b8695199c0266a"
+    },
+    {
+      "id": 18563,
+      "url": "https://romanletters.org/letters/symmachus/9083/",
+      "status": 200,
+      "sha256": "a885e61a63723b9bcca8bb33bca35f0e1534eedf531283ebe61afc3c88509cde"
+    },
+    {
+      "id": 18564,
+      "url": "https://romanletters.org/letters/symmachus/9084/",
+      "status": 200,
+      "sha256": "6545943e61769fad4fdf389597c89349666c387889c19fc1d3165f89e89f028e"
+    },
+    {
+      "id": 18565,
+      "url": "https://romanletters.org/letters/symmachus/9085/",
+      "status": 200,
+      "sha256": "263acf3a780a09839582b1df7807e90af7cea9b8d77f29744c736d77e61a1dab"
+    },
+    {
+      "id": 18566,
+      "url": "https://romanletters.org/letters/symmachus/9086/",
+      "status": 200,
+      "sha256": "00892929112a1895b2e7294fbf3456d00fd3c49c821c6ee48a9a758bce47e258"
+    },
+    {
+      "id": 5425,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9014/",
+      "status": 200,
+      "sha256": "8ef613051139afe86e0492fe8534b6da9899c9b0d7763f1657318e805fe0c3e0"
+    },
+    {
+      "id": 5437,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9026/",
+      "status": 200,
+      "sha256": "3606e41adc0727acee5d2f02d2411e522433095ce94b89bebb0ca1aa766bc05d"
+    },
+    {
+      "id": 5438,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9027/",
+      "status": 200,
+      "sha256": "9d11e7880c20b6c7722983640323e91dcd31af85140ff990c7523cf2dc6ac2b2"
+    },
+    {
+      "id": 5439,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9028/",
+      "status": 200,
+      "sha256": "9cfb10d231c884361e11f91b03a4aa201e2fcfaf595976a5993999fdf80b9aba"
+    },
+    {
+      "id": 18548,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9068/",
+      "status": 200,
+      "sha256": "53b4f1cff7de42dd79346ba5133c42e81b17d004d42cb12241bfefda18501a8c"
+    },
+    {
+      "id": 18549,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9069/",
+      "status": 200,
+      "sha256": "19f2c196c7c2d4fc9234e9b29f0129a1eeeb7f190d39c8f7bb8ea30ea91d5f3e"
+    },
+    {
+      "id": 18550,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9070/",
+      "status": 200,
+      "sha256": "077265f41f67ee89387ffbe0bd0df0a56676c597952b2befda6d2f546b329ba3"
+    },
+    {
+      "id": 18551,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9071/",
+      "status": 200,
+      "sha256": "504dae8f284ef97c36dc5bca277485c7e2d18a3141111ddd2dba40892727afe1"
+    },
+    {
+      "id": 18552,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9072/",
+      "status": 200,
+      "sha256": "d3d8c0653481841270d50fb8dae00df03f02d8f8252c2ef9750013354ff0de38"
+    },
+    {
+      "id": 18553,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9073/",
+      "status": 200,
+      "sha256": "53003fe0dc47b1b31f5cea35e28ad980f626107c3055eee5aeac74192136e625"
+    },
+    {
+      "id": 18554,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9074/",
+      "status": 200,
+      "sha256": "83c1d0e56347b695e6846b087d37045e88e98d6888f7fca02c28094944b71340"
+    },
+    {
+      "id": 18555,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9075/",
+      "status": 200,
+      "sha256": "70bb9e1bd0051eb814a0db7ec826650f4d37e964ca4c2d14f4b961f0135dbf52"
+    },
+    {
+      "id": 18556,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9076/",
+      "status": 200,
+      "sha256": "282b5cb3468b569e12537dceecaaebd4b82ffcb98dca714b1506fbf1ea97a2e5"
+    },
+    {
+      "id": 18557,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9077/",
+      "status": 200,
+      "sha256": "c411b91aa5464fe76f0f3d0b2ac2a90c9d33f47faa20c6beddeedaa513a3f4db"
+    },
+    {
+      "id": 18558,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9078/",
+      "status": 200,
+      "sha256": "f9b083cf6833d29af4c1c5022b15992f1ed1e8b580d2eff39aef59f62b34dca1"
+    },
+    {
+      "id": 18559,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9079/",
+      "status": 200,
+      "sha256": "0e19dddf30815dc0a1daded950fb86850b3b57abbbbd797db3603c8d92dc4f48"
+    },
+    {
+      "id": 18560,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9080/",
+      "status": 200,
+      "sha256": "1ddc0f73d9fbe1d5a6090ac95affde15d7b56660a747bbf76707d9ab67d8c41d"
+    },
+    {
+      "id": 18561,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9081/",
+      "status": 200,
+      "sha256": "52799a8082b0e77d4a89970e335bd3b02c0faec2999d66f1b561efb4b4c489fb"
+    },
+    {
+      "id": 18562,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9082/",
+      "status": 200,
+      "sha256": "74058213823e87d776cb71eb1351336b8e047666b74dfb1d48b8695199c0266a"
+    },
+    {
+      "id": 18563,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9083/",
+      "status": 200,
+      "sha256": "a885e61a63723b9bcca8bb33bca35f0e1534eedf531283ebe61afc3c88509cde"
+    },
+    {
+      "id": 18564,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9084/",
+      "status": 200,
+      "sha256": "6545943e61769fad4fdf389597c89349666c387889c19fc1d3165f89e89f028e"
+    },
+    {
+      "id": 18565,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9085/",
+      "status": 200,
+      "sha256": "263acf3a780a09839582b1df7807e90af7cea9b8d77f29744c736d77e61a1dab"
+    },
+    {
+      "id": 18566,
+      "url": "https://scholarly.romanletters.org/letters/symmachus/9086/",
+      "status": 200,
+      "sha256": "00892929112a1895b2e7294fbf3456d00fd3c49c821c6ee48a9a758bce47e258"
+    }
+  ]
+}
