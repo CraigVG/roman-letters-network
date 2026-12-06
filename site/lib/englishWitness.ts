@@ -1,9 +1,10 @@
 import { createHash } from 'node:crypto';
-import packet from '../../data/source_maps/import_wave6/english_witnesses.json';
+import wave6 from '../../data/source_maps/import_wave6/english_witnesses.json';
+import wave8 from '../../data/source_maps/import_wave8/english_witnesses.json';
 
 export type EnglishWitnessKind = 'project' | 'shuckburgh';
 
-const witnesses: Record<string, { sha256: string; kind: string }> = packet;
+const witnesses: Record<string, { sha256: string; kind: string }> = { ...wave6, ...wave8 };
 
 export function englishWitnessKind(id: number, text: string | null): EnglishWitnessKind | undefined {
   const entry = witnesses[id];

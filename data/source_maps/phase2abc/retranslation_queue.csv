@@ -551,6 +551,7 @@ id,collection,action,modern_present,already_in_quarantine,reason
 13455,cicero_familiares,prepare audited translation from verified witness,False,True,2B#319 audited retranslation request
 13456,cicero_familiares,prepare audited translation from verified witness,False,True,2B#320 audited retranslation request
 13457,cicero_familiares,prepare audited translation from verified witness,False,True,2B#321 audited retranslation request
+13900,fronto,complete audited translation in english_text,False,False,Wave 8 supplies the full project English and preserves the lacuna.
 14044,ausonius,prepare audited translation from verified witness,False,True,2C#351 L14044 needs retranslation | 2C#352 L14044 needs retranslation
 14485,theodore_studite,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 14583,theodore_studite,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
