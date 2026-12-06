@@ -26,3 +26,7 @@ The catalogue contains 12,339 records. Full-row comparison found exactly 106 cha
 `python3 -B data/source_maps/import_wave11/apply_wave11.py` replays the guarded SQLite transaction. A second replay changed zero database rows and zero queue files. Rebuilding the packet against wave 10 gave the same journal digest. In an isolated rehearsal, `--root PATH --rollback` restored the previous catalogue fingerprint and both queue files byte for byte. An altered L675 English field failed the replay guard. The scholarly validator reported zero errors and 4,389 warnings, down from 4,397. It listed the fourteen previously reviewed findings separately.
 
 After the Node 22 build, `python3 -B data/source_maps/import_wave11/verify_export.py` verifies the 106 changed readers, indexed text, supplementary English attributions, held decisions, route inventory and Gregory cross-reference. Pass `--live` to check 19 HTTPS pages on each domain. Production rollback uses the independent pre-wave-11 document-root backups in the receipt.
+
+## Production verification
+
+The deployed content commit is `e9cbcd3bad0208753fef292490e0725fddc4d609`. Independent backups matched wave 10. Each deployed document root matched the full 32,354-file export manifest. All 38 live HTTPS responses matched the verified export. The four alternate English fields also passed live browser checks in general and scholarly modes. See `deployment.json` for route digests and backup locations.

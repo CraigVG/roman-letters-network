@@ -1,0 +1,222 @@
+{
+  "content_commit": "e9cbcd3bad0208753fef292490e0725fddc4d609",
+  "verified_utc": "2026-12-06T08:07:58.921122+00:00",
+  "node": "22.23.5",
+  "export_manifest": {
+    "files": 32354,
+    "bytes": 1375572348,
+    "sha256": "51e450582865473f98eea604300bb7170a04255a614f3c60c54e76f7602a94dd"
+  },
+  "backups": {
+    "romanletters.org": "/var/www/lateromanletters.org/public_html.bak-wave11-7d5810e",
+    "scholarly.romanletters.org": "/var/www/scholarly.romanletters.org/public_html.bak-wave11-7d5810e"
+  },
+  "validator": {
+    "errors": 0,
+    "warnings": 4389,
+    "prior_warnings": 4397,
+    "reviewed_false_positives": 14
+  },
+  "verified": [
+    "Step 5: 673 queued exceptions, zero untracked and zero headers.",
+    "18121 directory indexes. Verified 106 updated English fields, four project English tab attributions and the Gregory XI.33 reference."
+  ],
+  "live": [
+    {
+      "id": 374,
+      "url": "https://romanletters.org/letters/gregory_great/2051/",
+      "sha256": "388c2b36ae5bb89fa6b6653d7d894f9018ca82e61cc6555eea6bbd756f5c27da"
+    },
+    {
+      "id": 664,
+      "url": "https://romanletters.org/letters/gregory_great/10042/",
+      "sha256": "d1e73ef6045641eb69789793f6c44fa938bc9f517a48d6e52a3f82b66c248421"
+    },
+    {
+      "id": 674,
+      "url": "https://romanletters.org/letters/gregory_great/11032/",
+      "sha256": "d6abd5a45233651e90b705de7c8f38b9f8d747a0a63d88447c729c9ab64a96d3"
+    },
+    {
+      "id": 675,
+      "url": "https://romanletters.org/letters/gregory_great/11033/",
+      "sha256": "af7613774fddaf6b95571134a43ceda5a82a1c59dc8567bf7ae558e85907bbf1"
+    },
+    {
+      "id": 760,
+      "url": "https://romanletters.org/letters/leo_great/28/",
+      "sha256": "64fde6464f54651aba672409f4fa61c870cfb82aa550a324276f137831848ee5"
+    },
+    {
+      "id": 895,
+      "url": "https://romanletters.org/letters/basil_caesarea/83/",
+      "sha256": "cd6c91f504b033b8aa8ffdc7ca214620437614590c1673ffcc2489d9c52ed4be"
+    },
+    {
+      "id": 1088,
+      "url": "https://romanletters.org/letters/basil_caesarea/277/",
+      "sha256": "3c5e984ed00683703f237bd6c5c9c2a0ee3bef1b9cf95d8e4d1f2e036432fdbb"
+    },
+    {
+      "id": 1243,
+      "url": "https://romanletters.org/letters/gregory_nazianzus/51/",
+      "sha256": "d2bc20a30de7666ea616abf26359f35c31e1e1f31666fa8d01ae41a9f2cb4fcb"
+    },
+    {
+      "id": 4741,
+      "url": "https://romanletters.org/letters/sidonius_apollinaris/8009/",
+      "sha256": "aae93e9979a5e39bd2a8dc2d5010d3e2643bba42fb37379b188eaa5588244492"
+    },
+    {
+      "id": 13142,
+      "url": "https://romanletters.org/letters/cicero_familiares/cic.fam.3.x/",
+      "sha256": "79aea946d0822f7a4548bb53b4701344b2b9ef9a9efbc193d6d3c22080e4b196"
+    },
+    {
+      "id": 7206,
+      "url": "https://romanletters.org/letters/chrysostom/1/",
+      "sha256": "c9cdb9bb196065e061b878eaaca44c3dec5a0eb16df3d1c9fcbdac61fa3ad119"
+    },
+    {
+      "id": 14893,
+      "url": "https://romanletters.org/letters/chrysostom/125/",
+      "sha256": "3bc71a4229147f33b05caed71992ca1df0cd45c6c991a605e7c886656bcf2de1"
+    },
+    {
+      "id": 14894,
+      "url": "https://romanletters.org/letters/chrysostom/126/",
+      "sha256": "99bbc6816b01c4cba223dde98b88366a48a914b49e9a83fefe12d9e0a56c1ff1"
+    },
+    {
+      "id": 14898,
+      "url": "https://romanletters.org/letters/chrysostom/130/",
+      "sha256": "7ba6798eaa6bd1ea1412445de1958e91c11e95230120b97c6207ea080d875d69"
+    },
+    {
+      "id": 6491,
+      "url": "https://romanletters.org/letters/synesius_cyrene/5/",
+      "sha256": "55a50fac910273b8ea800a728379cb375dea6f4edf5566a8f24b96320d72bec3"
+    },
+    {
+      "id": 6615,
+      "url": "https://romanletters.org/letters/synesius_cyrene/129/",
+      "sha256": "d11860eaf6b4335b978239588cc061aa8bcb444dcee2e3923a6dc20273cbad75"
+    },
+    {
+      "id": 60,
+      "url": "https://romanletters.org/letters/augustine_hippo/68/",
+      "sha256": "ccfaae3d69a666452bd00266f1efb1303d3e9924954d0ed55a71133fa9b9e0c9"
+    },
+    {
+      "id": 454,
+      "url": "https://romanletters.org/letters/sidonius_apollinaris/10/",
+      "sha256": "dce58f6ee49b205dfa5211e823f2309cbf4aedceefd792adebc4511279d631c0"
+    },
+    {
+      "id": 17541,
+      "url": "https://romanletters.org/letters/isidore_pelusium/new-976/",
+      "sha256": "d695438be0a3f2711a0940e5c7b6fbe9c4fc56b79b32bfef91e6439dffba5aef"
+    },
+    {
+      "id": 374,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/2051/",
+      "sha256": "388c2b36ae5bb89fa6b6653d7d894f9018ca82e61cc6555eea6bbd756f5c27da"
+    },
+    {
+      "id": 664,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/10042/",
+      "sha256": "d1e73ef6045641eb69789793f6c44fa938bc9f517a48d6e52a3f82b66c248421"
+    },
+    {
+      "id": 674,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/11032/",
+      "sha256": "d6abd5a45233651e90b705de7c8f38b9f8d747a0a63d88447c729c9ab64a96d3"
+    },
+    {
+      "id": 675,
+      "url": "https://scholarly.romanletters.org/letters/gregory_great/11033/",
+      "sha256": "af7613774fddaf6b95571134a43ceda5a82a1c59dc8567bf7ae558e85907bbf1"
+    },
+    {
+      "id": 760,
+      "url": "https://scholarly.romanletters.org/letters/leo_great/28/",
+      "sha256": "64fde6464f54651aba672409f4fa61c870cfb82aa550a324276f137831848ee5"
+    },
+    {
+      "id": 895,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/83/",
+      "sha256": "cd6c91f504b033b8aa8ffdc7ca214620437614590c1673ffcc2489d9c52ed4be"
+    },
+    {
+      "id": 1088,
+      "url": "https://scholarly.romanletters.org/letters/basil_caesarea/277/",
+      "sha256": "3c5e984ed00683703f237bd6c5c9c2a0ee3bef1b9cf95d8e4d1f2e036432fdbb"
+    },
+    {
+      "id": 1243,
+      "url": "https://scholarly.romanletters.org/letters/gregory_nazianzus/51/",
+      "sha256": "d2bc20a30de7666ea616abf26359f35c31e1e1f31666fa8d01ae41a9f2cb4fcb"
+    },
+    {
+      "id": 4741,
+      "url": "https://scholarly.romanletters.org/letters/sidonius_apollinaris/8009/",
+      "sha256": "aae93e9979a5e39bd2a8dc2d5010d3e2643bba42fb37379b188eaa5588244492"
+    },
+    {
+      "id": 13142,
+      "url": "https://scholarly.romanletters.org/letters/cicero_familiares/cic.fam.3.x/",
+      "sha256": "79aea946d0822f7a4548bb53b4701344b2b9ef9a9efbc193d6d3c22080e4b196"
+    },
+    {
+      "id": 7206,
+      "url": "https://scholarly.romanletters.org/letters/chrysostom/1/",
+      "sha256": "c9cdb9bb196065e061b878eaaca44c3dec5a0eb16df3d1c9fcbdac61fa3ad119"
+    },
+    {
+      "id": 14893,
+      "url": "https://scholarly.romanletters.org/letters/chrysostom/125/",
+      "sha256": "3bc71a4229147f33b05caed71992ca1df0cd45c6c991a605e7c886656bcf2de1"
+    },
+    {
+      "id": 14894,
+      "url": "https://scholarly.romanletters.org/letters/chrysostom/126/",
+      "sha256": "99bbc6816b01c4cba223dde98b88366a48a914b49e9a83fefe12d9e0a56c1ff1"
+    },
+    {
+      "id": 14898,
+      "url": "https://scholarly.romanletters.org/letters/chrysostom/130/",
+      "sha256": "7ba6798eaa6bd1ea1412445de1958e91c11e95230120b97c6207ea080d875d69"
+    },
+    {
+      "id": 6491,
+      "url": "https://scholarly.romanletters.org/letters/synesius_cyrene/5/",
+      "sha256": "55a50fac910273b8ea800a728379cb375dea6f4edf5566a8f24b96320d72bec3"
+    },
+    {
+      "id": 6615,
+      "url": "https://scholarly.romanletters.org/letters/synesius_cyrene/129/",
+      "sha256": "d11860eaf6b4335b978239588cc061aa8bcb444dcee2e3923a6dc20273cbad75"
+    },
+    {
+      "id": 60,
+      "url": "https://scholarly.romanletters.org/letters/augustine_hippo/68/",
+      "sha256": "ccfaae3d69a666452bd00266f1efb1303d3e9924954d0ed55a71133fa9b9e0c9"
+    },
+    {
+      "id": 454,
+      "url": "https://scholarly.romanletters.org/letters/sidonius_apollinaris/10/",
+      "sha256": "dce58f6ee49b205dfa5211e823f2309cbf4aedceefd792adebc4511279d631c0"
+    },
+    {
+      "id": 17541,
+      "url": "https://scholarly.romanletters.org/letters/isidore_pelusium/new-976/",
+      "sha256": "d695438be0a3f2711a0940e5c7b6fbe9c4fc56b79b32bfef91e6439dffba5aef"
+    }
+  ],
+  "browser": [
+    "L895 /letters/basil_caesarea/83/ passed",
+    "L7206 /letters/chrysostom/1/ passed",
+    "L12227 /letters/cicero_atticus/429/ passed",
+    "L13142 /letters/cicero_familiares/cic.fam.3.x/ passed"
+  ]
+}
