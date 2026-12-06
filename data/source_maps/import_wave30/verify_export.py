@@ -1,4 +1,4 @@
-"""Verify full English and Latin witnesses on all 65 reviewed Hormisdas readers."""
+"""Verify full rendered and indexed witnesses for the wave 30 release or addendum."""
 import argparse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -20,11 +20,11 @@ from apply_wave28 import fingerprint, require, sha
 DOMAINS = ("romanletters.org", "scholarly.romanletters.org")
 
 
-def verify(root, before, live):
+def verify(root, before, live, packet=HERE):
     out = root / "site/out"
     db = sqlite3.connect((root / "data/roman_letters.db").as_uri() + "?mode=ro", uri=True)
     db.row_factory = sqlite3.Row
-    header,*entries = map(json.loads,gzip.open(HERE / "changes.jsonl.gz"))
+    header,*entries = map(json.loads,gzip.open(packet / "changes.jsonl.gz"))
     require(fingerprint(db) == header["before" if before else "after"], "Catalogue fingerprint")
     prior = json.loads(gzip.open(HERE.parent / "import_wave27/changes.jsonl.gz").readline())
     queued = set()
@@ -58,7 +58,8 @@ def verify(root, before, live):
     browse = {r["id"]: r for r in json.loads((out / "data/letters-index.json").read_bytes())["letters"]}
     require(set(browse) == {r[0] for r in db.execute("select id from letters")}, "Browse coverage")
     ids=set(header['audit_ids'])
-    require(len(ids)==65 and {6235,6192}<=ids, 'Hormisdas audit scope')
+    hormisdas_ids=set(json.loads(gzip.open(HERE/'changes.jsonl.gz').readline())['audit_ids'])
+    require(len(hormisdas_ids)==65 and {6235,6192}<=hormisdas_ids and ids==hormisdas_ids|{e['id'] for e in entries}, 'Wave 30 audit scope')
     for i in sorted(ids):
         r=db.execute("select * from letters where id=?",(i,)).fetchone()
         item=browse[i]
@@ -68,7 +69,7 @@ def verify(root, before, live):
         require(indexed==Counter(r[k] for k in ('latin_text','english_text','modern_english') if r[k]),f'Index {route}')
         rendered=[" ".join(html.unescape(re.sub(r"<[^>]+>","",t.replace("</p>"," ").replace("<br>"," "))).split()) for t in re.findall(r'<div class="prose-letter">(.*?)</div>',m,re.S)]
         require(rendered==[" ".join(r[k].split()) for k in ('modern_english','latin_text') if r[k]],f'Rendered witness {route}')
-        require(r['collection']=='hormisdas' and item['c']==r['collection'] and item['n']==r['letter_number'],f'Identity L{i}')
+        require((i not in hormisdas_ids or r['collection']=='hormisdas') and item['c']==r['collection'] and item['n']==r['letter_number'],f'Identity L{i}')
     db.close()
 
     def fetch(pair):
@@ -92,5 +93,6 @@ if __name__ == "__main__":
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--before", action="store_true")
     parser.add_argument("--live", action="store_true")
+    parser.add_argument("--packet",type=Path,default=HERE)
     args = parser.parse_args()
-    print(json.dumps(verify(args.root.resolve(), args.before, args.live), indent=2))
+    print(json.dumps(verify(args.root.resolve(), args.before, args.live, args.packet), indent=2))
