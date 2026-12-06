@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T23:52:57.582Z",
+  "generated": "2026-12-06T01:07:04.472Z",
   "summary": {
     "total_letters_with_distance": 2970,
     "peak_decade": 450,
@@ -259,19 +259,19 @@
     },
     {
       "decade": 590,
-      "avg_distance": 865,
+      "avg_distance": 867,
       "max_distance": 2305,
-      "letter_count": 253,
+      "letter_count": 252,
       "unique_city_pairs": 86,
       "pct_long_distance": 58
     },
     {
       "decade": 600,
-      "avg_distance": 946,
+      "avg_distance": 939,
       "max_distance": 2305,
-      "letter_count": 68,
+      "letter_count": 69,
       "unique_city_pairs": 46,
-      "pct_long_distance": 69
+      "pct_long_distance": 68
     },
     {
       "decade": 610,

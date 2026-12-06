@@ -39,7 +39,7 @@ const SOURCE_LABELS: Record<string, string> = {
   modernized_existing_newadvent: 'Project rendering; earlier English from New Advent / NPNF',
   modernized_existing_livius: 'Project rendering; earlier English from Livius.org',
   modernized_existing_tertullian: 'Project rendering; earlier English from Tertullian.org',
-  roman_letters_project: 'Roman Letters project, translation from the Greek',
+  roman_letters_project: 'Roman Letters project',
   ai_translated: 'AI-assisted translation from original text',
   seeck_ocr_ia: 'Seeck edition OCR from Internet Archive',
   pg78_ocr: 'Patrologia Graeca 78 OCR',

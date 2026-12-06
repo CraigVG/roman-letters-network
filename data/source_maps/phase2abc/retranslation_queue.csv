@@ -362,6 +362,7 @@ id,collection,action,modern_present,already_in_quarantine,reason
 4584,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 4585,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 4587,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+4588,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,Wave 1 recovered original; prepare an audited modern translation
 4589,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 4590,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 4594,theodoret_cyrrhus,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
@@ -411,21 +412,6 @@ id,collection,action,modern_present,already_in_quarantine,reason
 4762,sidonius_apollinaris,prepare audited translation from verified witness,False,True,2C#127 L4762 needs retranslation
 4763,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 4764,sidonius_apollinaris,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-4968,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5064,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5071,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5087,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5093,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5161,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5182,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5186,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5202,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5217,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5283,symmachus,prepare audited translation from verified witness,False,False,2C#140 L5283 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-5284,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5335,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
-5355,symmachus,prepare audited translation from verified witness,False,False,2C#143 L5355 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-5408,symmachus,prepare audited translation from verified witness,False,False,Repaired original; prepare an audited modern translation
 6010,gelasius_i,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 6127,hormisdas,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 6169,gelasius_i,prepare audited translation from verified witness,False,False,2C#175 L6169 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
@@ -436,24 +422,7 @@ id,collection,action,modern_present,already_in_quarantine,reason
 6403,innocent_i,prepare audited translation from verified witness,False,True,2C#180 L6403 needs retranslation
 6429,julian_emperor,prepare audited translation from verified witness,False,False,2C#181 L6429 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 6484,julian_emperor,prepare audited translation from verified witness,False,True,2C#182 L6484 needs retranslation
-6945,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#84 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6946,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#87 CC0 rendering held for project retranslation | 2C#183 L6946 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6947,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#89 CC0 rendering held for project retranslation | 2C#184 L6947 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6948,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#91 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6949,isidore_pelusium,prepare audited translation from verified witness,False,True,2B#93 CC0 rendering held for project retranslation | 2C#185 L6949 needs retranslation
-6950,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#95 CC0 rendering held for project retranslation | 2C#186 L6950 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6951,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#97 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6952,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#99 CC0 rendering held for project retranslation | 2C#187 L6952 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6955,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#105 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6958,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#112 CC0 rendering held for project retranslation | 2C#191 L6958 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6976,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#144 CC0 rendering held for project retranslation | 2C#197 L6976 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 6977,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-6978,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#147 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6979,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#149 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6980,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#151 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6981,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#153 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6982,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#155 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-6983,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#157 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 7119,pelagius_i,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7121,pelagius_i,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7143,pelagius_i,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
@@ -493,6 +462,7 @@ id,collection,action,modern_present,already_in_quarantine,reason
 7191,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7192,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7193,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7194,athanasius_alexandria,prepare audited translation from verified witness,False,False,Wave 1 recovered original; prepare an audited modern translation
 7195,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7196,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7197,athanasius_alexandria,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
@@ -520,6 +490,8 @@ id,collection,action,modern_present,already_in_quarantine,reason
 7682,bede,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7683,bede,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7685,alcuin_york,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+7686,alcuin_york,prepare audited translation from verified witness,False,False,Wave 1 recovered original; prepare an audited modern translation
+7687,alcuin_york,prepare audited translation from verified witness,False,False,Wave 1 recovered original; prepare an audited modern translation
 7699,desiderius_cahors,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7702,desiderius_cahors,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7706,desiderius_cahors,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
@@ -540,18 +512,16 @@ id,collection,action,modern_present,already_in_quarantine,reason
 7755,chrysostom,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 7756,chrysostom,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 8577,libanius,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-8579,isidore_pelusium,prepare audited translation from verified witness,False,False,2B#178 CC0 rendering held for project retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-8616,isidore_pelusium,prepare audited translation from verified witness,False,False,2C#205 L8616 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
-8703,isidore_pelusium,prepare audited translation from verified witness,False,False,2C#206 L8703 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 8709,isidore_pelusium,review canonical L9004 before translating alias,True,False,Source changed; review surviving English against the canonical witness
 8712,isidore_pelusium,review canonical L9008 before translating alias,True,False,Source changed; review surviving English against the canonical witness
-8758,isidore_pelusium,prepare audited translation from verified witness,False,False,2C#209 L8758 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 9156,braulio_zaragoza,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 9158,braulio_zaragoza,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 9160,braulio_zaragoza,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 9201,epistulae_austrasicae,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 9204,epistulae_austrasicae,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 9205,epistulae_austrasicae,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9207,epistulae_austrasicae,prepare audited translation from verified witness,False,False,Wave 1 recovered original; prepare an audited modern translation
+9214,epistulae_austrasicae,prepare audited translation from verified witness,False,False,Wave 1 recovered original; prepare an audited modern translation
 9249,epistulae_wisigothicae,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 9250,epistulae_wisigothicae,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 9305,pope_hilary,prepare audited translation from verified witness,False,True,Repaired original; prepare an audited modern translation
@@ -578,6 +548,7 @@ id,collection,action,modern_present,already_in_quarantine,reason
 9440,faustus_riez,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 9441,faustus_riez,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
 9449,epistulae_merowingici,prepare audited translation from verified witness,False,False,2A recovered witness; prepare an audited modern translation
+9469,epistulae_wisigothicae,prepare audited translation from verified witness,False,False,Wave 1 recovered original; prepare an audited modern translation
 9482,pope_hilary,prepare audited translation from verified witness,False,False,2C#242 L9482 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 9525,venantius_fortunatus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 9575,venantius_fortunatus,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
@@ -727,14 +698,11 @@ id,collection,action,modern_present,already_in_quarantine,reason
 16555,nilus_ancyra,catalogue only; do not translate editorial material,False,False,Previous modern body withdrawn; consult the catalogue disposition before translating
 16902,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 16960,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-16966,isidore_pelusium,prepare audited translation from verified witness,False,True,2C#365 L16966 needs retranslation
 16993,isidore_pelusium,catalogue only; do not translate editorial material,False,False,2C#366 L16993 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 17064,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-17076,isidore_pelusium,prepare audited translation from verified witness,False,False,2C#369 L17076 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 17078,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 17156,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 17246,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
-17339,isidore_pelusium,prepare audited translation from verified witness,False,False,2C#376 L17339 needs retranslation | Previous modern body withdrawn; consult the catalogue disposition before translating
 17499,isidore_pelusium,review surviving translation against repaired source,True,False,Source changed; review surviving English against the canonical witness
 17931,isidore_pelusium,catalogue only; do not translate editorial material,False,False,Previous modern body withdrawn; consult the catalogue disposition before translating
 17933,isidore_pelusium,catalogue only; do not translate editorial material,False,False,Previous modern body withdrawn; consult the catalogue disposition before translating
